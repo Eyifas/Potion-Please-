@@ -1,0 +1,77 @@
+POTION PLEASE!
+
+Game Design Document
+
+1. High Concept
+
+Potion Please! is a relaxing 2D simulation game where the player runs an alchemy shop, collects ingredients, prepares potions, and earns money by serving fantasy customers.
+
+2. Core Loops
+
+Customers request a potion or describe a problem. The player finds the appropriate recipe, collects ingredients, prepares the potion, and delivers it to the customer.
+
+Core Loop: Receive Order → Check Recipe → Collect Ingredients → Prepare Potion → Deliver Potion → Next Customer
+
+3. MVP (Minimum Viable Product)
+
+Controls and Mechanics
+
+Mouse-based controls.
+
+Room navigation using arrow buttons.
+
+Click-to-collect ingredients.
+
+Interactive recipe book and basket.
+
+Potion preparation through mixing, boiling, and crushing.
+
+Minimum Content
+
+3 customer types: vampire, villager, and werewolf.
+
+3 rooms: reception, ingredient, and brewing rooms.
+
+At least 8 ingredients and 4 potion recipes.
+
+Unlimited ingredients, money, and scoring system.
+
+Data Structures
+
+Stack: Ingredient basket and removing the last added ingredient.
+
+Queue: Customer order management.
+
+Singly Linked List: Sequential potion preparation steps.
+
+Doubly Linked List: Forward and backward recipe book navigation.
+
+4. Win / Lose Conditions
+
+Win: No fixed win condition. Players earn money and points by completing orders.
+
+Lose: No fixed lose condition. Incorrect potions waste ingredients, and customers react humorously before leaving without paying.
+
+5. Visual and Auditory Style
+
+Visual Style: Stylized 2D cartoon with a dark fantasy atmosphere.
+
+Color Palette: Dark purple, navy blue, dark green, burgundy, and warm candlelight tones.
+
+Music: Relaxing medieval-inspired music with mysterious fantasy elements.
+
+Sound Effects: Cauldron bubbling, page turning, ingredient collection, coins, doorbells, and potion explosions.
+
+6. Out of Box (Out of Scope)
+
+Time rewind mechanics.
+
+Open-world exploration and combat.
+
+Multiplayer and character customization.
+
+Advanced economy and ingredient purchasing.
+
+Shop upgrades and day/night cycle.
+
+Complex story, quests, pathfinding, and NPC AI.
