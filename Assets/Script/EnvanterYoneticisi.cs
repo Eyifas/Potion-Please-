@@ -51,4 +51,14 @@ public class EnvanterYoneticisi : MonoBehaviour
          EnvanteriGuncelle();
       }   
     }
+
+    public Malzeme MalzemeyiGetir(int indeks)
+    {
+      if(indeks < malzemeler.Length && indeks >= 0 )
+      {
+         return malzemeler[indeks];
+      }
+      
+      return null;
+    }
 }
