@@ -4,6 +4,8 @@ public class TarifDugumu
 
     public TarifDugumu onceki;
     public TarifDugumu sonraki;
+    public IksirAdimlari ilkAdim;
+    public string[] gerekliMalzemeler;
 
     public TarifDugumu(string ad)
     {
