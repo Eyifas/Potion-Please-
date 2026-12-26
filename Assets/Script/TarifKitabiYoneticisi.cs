@@ -7,8 +7,10 @@ public class TarifKitabiYoneticisi : MonoBehaviour
     public IksirYoneticisi iksirYoneticisi;
     public TMP_Text tarifBasligi;
 
+    private CiftBagliTarifListesi tarifler =
+        new CiftBagliTarifListesi();
+
     private TarifDugumu aktifTarif;
-    private TarifDugumu ilkTarif;
 
     private void Start()
     {
@@ -28,60 +30,96 @@ public class TarifKitabiYoneticisi : MonoBehaviour
 
     private void TarifleriOlustur()
     {
-        TarifDugumu tarif1 = new TarifDugumu("Saglik Iksiri");
-        TarifDugumu tarif2 = new TarifDugumu("Guc Iksiri");
-        TarifDugumu tarif3 = new TarifDugumu("Uyku Iksiri");
+        TarifEkle(
+            "Saglik Iksiri",
+            new string[] { "Mantar", "Bitki" },
+            new string[] { "Ezme", "Karistirma", "Kaynatma" }
+        );
 
-        tarif1.gerekliMalzemeler = new string[] { "Mantar", "Bitki" };
-        tarif2.gerekliMalzemeler = new string[] { "Mantar", "Mantar" };
-        tarif3.gerekliMalzemeler = new string[] { "Bitki", "Bitki" };
+        TarifEkle(
+            "Guc Iksiri",
+            new string[] { "Mantar", "Mantar" },
+            new string[] { "Ezme", "Kaynatma" }
+        );
 
-        IksirAdimlari adim1 = new IksirAdimlari("Ezme");
-        IksirAdimlari adim2 = new IksirAdimlari("Karistirma");
-        IksirAdimlari adim3 = new IksirAdimlari("Kaynatma");
+        TarifEkle(
+            "Uyku Iksiri",
+            new string[] { "Bitki", "Bitki" },
+            new string[] { "Karistirma", "Kaynatma" }
+        );
 
-        adim1.sonraki = adim2;
-        adim2.sonraki = adim3;
+        TarifEkle(
+            "Hiz Iksiri",
+            new string[] { "Mantar", "Bitki", "Bitki" },
+            new string[] { "Ezme", "Karistirma" }
+        );
 
-        tarif1.ilkAdim = adim1;
-
-        tarif1.sonraki = tarif2;
-        tarif2.onceki = tarif1;
-
-        tarif2.sonraki = tarif3;
-        tarif3.onceki = tarif2;
-
-        aktifTarif = tarif1;
-        ilkTarif = tarif1;
+        aktifTarif = tarifler.IlkTarif;
 
         TarifiGuncelle();
     }
 
+    private void TarifEkle(string ad, string[] malzemeler,
+                           string[] islemler)
+    {
+        TarifDugumu yeniTarif = tarifler.Ekle(ad);
+
+        yeniTarif.gerekliMalzemeler = malzemeler;
+        yeniTarif.ilkAdim = AdimlariOlustur(islemler);
+    }
+
+    private IksirAdimlari AdimlariOlustur(string[] islemler)
+    {
+        IksirAdimlari ilkAdim = null;
+        IksirAdimlari sonAdim = null;
+
+        for (int i = 0; i < islemler.Length; i++)
+        {
+            IksirAdimlari yeniAdim =
+                new IksirAdimlari(islemler[i]);
+
+            if (ilkAdim == null)
+            {
+                ilkAdim = yeniAdim;
+                sonAdim = yeniAdim;
+            }
+            else
+            {
+                sonAdim.sonraki = yeniAdim;
+                sonAdim = yeniAdim;
+            }
+        }
+
+        return ilkAdim;
+    }
+
     public TarifDugumu IlkTarifiGetir()
     {
-        return ilkTarif;
+        return tarifler.IlkTarif;
     }
 
     public void SonrakiTarif()
     {
-       if (aktifTarif.sonraki != null)
-       {
-          aktifTarif = aktifTarif.sonraki;
-          TarifiGuncelle();
-       }
+        if (aktifTarif != null &&
+            aktifTarif.sonraki != null)
+        {
+            aktifTarif = aktifTarif.sonraki;
+            TarifiGuncelle();
+        }
     }
 
     public void OncekiTarif()
     {
-      if (aktifTarif.onceki != null)
-      {
-         aktifTarif = aktifTarif.onceki;
-         TarifiGuncelle();
-      }
+        if (aktifTarif != null &&
+            aktifTarif.onceki != null)
+        {
+            aktifTarif = aktifTarif.onceki;
+            TarifiGuncelle();
+        }
     }
 
     private void TarifiGuncelle()
     {
-      tarifBasligi.text = aktifTarif.tarifAdi;
+        tarifBasligi.text = aktifTarif.tarifAdi;
     }
 }

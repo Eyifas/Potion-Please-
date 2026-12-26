@@ -1,4 +1,6 @@
 using UnityEngine;
+using UnityEngine.UI;
+using TMPro;
 
 public class IksirYoneticisi : MonoBehaviour
 {
@@ -8,13 +10,27 @@ public class IksirYoneticisi : MonoBehaviour
     public KazanYoneticisi kazanYoneticisi;
     public TarifKitabiYoneticisi tarifKitabiYoneticisi;
 
+    public Image hazirIksirGorseli;
+    public TMP_Text hazirIksirYazisi;
+
     private string hazirlananIksirAdi;
+
+    private void Start()
+    {
+        HazirIksiriGuncelle();
+    }
 
     public void IslemYap(string yapilanIslem)
     {
         if (yapilanIslem == "Sisele")
         {
             IksiriTamamla();
+            return;
+        }
+
+        if (kazanYoneticisi == null || kazanYoneticisi.KazanBosMu())
+        {
+            Debug.Log("Kazan bos!");
             return;
         }
 
@@ -66,8 +82,16 @@ public class IksirYoneticisi : MonoBehaviour
             return;
         }
 
+        if (!string.IsNullOrEmpty(hazirlananIksirAdi))
+        {
+            Debug.Log("Once hazir iksiri teslim et!");
+            return;
+        }
+
         if (kazanYoneticisi.KazanBosMu())
         {
+            IslemleriSifirla();
+
             Debug.Log("Kazan bos!");
             return;
         }
@@ -85,15 +109,12 @@ public class IksirYoneticisi : MonoBehaviour
 
         while (kontrolEdilenTarif != null)
         {
-            bool malzemelerDogru = kazanYoneticisi.MalzemelerDogruMu(
-                kontrolEdilenTarif.gerekliMalzemeler);
+            bool malzemelerDogru =
+                kazanYoneticisi.MalzemelerDogruMu(
+                    kontrolEdilenTarif.gerekliMalzemeler);
 
-            bool islemlerDogru = IslemlerDogruMu(
-                kontrolEdilenTarif.ilkAdim);
-
-            Debug.Log(kontrolEdilenTarif.tarifAdi
-                + " | Malzemeler: " + malzemelerDogru
-                + " | Islemler: " + islemlerDogru);
+            bool islemlerDogru =
+                IslemlerDogruMu(kontrolEdilenTarif.ilkAdim);
 
             if (malzemelerDogru && islemlerDogru)
             {
@@ -107,8 +128,40 @@ public class IksirYoneticisi : MonoBehaviour
         Debug.Log("Uretilen iksir: " + hazirlananIksirAdi);
 
         kazanYoneticisi.KazaniTemizle();
+        IslemleriSifirla();
+        HazirIksiriGuncelle();
+    }
 
+    public void IslemleriSifirla()
+    {
         ilkYapilanAdim = null;
         sonYapilanAdim = null;
+    }
+
+    public string HazirIksiriAl()
+    {
+        string alinanIksir = hazirlananIksirAdi;
+
+        hazirlananIksirAdi = null;
+
+        HazirIksiriGuncelle();
+
+        return alinanIksir;
+    }
+
+    private void HazirIksiriGuncelle()
+    {
+        bool iksirVar = !string.IsNullOrEmpty(hazirlananIksirAdi);
+
+        if (hazirIksirGorseli != null)
+        {
+            hazirIksirGorseli.enabled = iksirVar;
+        }
+
+        if (hazirIksirYazisi != null)
+        {
+            hazirIksirYazisi.text =
+                iksirVar ? hazirlananIksirAdi : "Hazir iksir yok";
+        }
     }
 }

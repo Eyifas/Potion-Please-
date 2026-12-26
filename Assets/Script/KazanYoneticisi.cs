@@ -1,32 +1,39 @@
 using UnityEngine;
-using System.Collections.Generic;
 
 public class KazanYoneticisi : MonoBehaviour
 {
-    private Stack<Malzeme> kazandakiMalzemeler =
-        new Stack<Malzeme>();
+    private DiziYigini<Malzeme> kazandakiMalzemeler =
+        new DiziYigini<Malzeme>();
 
     public EnvanterYoneticisi envanterYoneticisi;
+    public IksirYoneticisi iksirYoneticisi;
 
     public void KazanaMalzemeEkle(Malzeme yeniMalzeme)
     {
         if (yeniMalzeme != null)
         {
-            kazandakiMalzemeler.Push(yeniMalzeme);
+            kazandakiMalzemeler.Ekle(yeniMalzeme);
         }
     }
 
     public void SonMalzemeyiGeriAl()
     {
-        if (kazandakiMalzemeler.Count > 0)
+        if (kazandakiMalzemeler.ElemanSayisi > 0)
         {
-            Malzeme sonMalzeme = kazandakiMalzemeler.Peek();
+            Malzeme sonMalzeme =
+                kazandakiMalzemeler.SonElemaniGetir();
 
-            bool eklendi = envanterYoneticisi.MalzemeEkle(sonMalzeme);
+            bool eklendi =
+                envanterYoneticisi.MalzemeEkle(sonMalzeme);
 
-            if (eklendi == true)
+            if (eklendi)
             {
-                kazandakiMalzemeler.Pop();
+                kazandakiMalzemeler.Cikar();
+
+                if (iksirYoneticisi != null)
+                {
+                    iksirYoneticisi.IslemleriSifirla();
+                }
             }
         }
     }
@@ -34,15 +41,18 @@ public class KazanYoneticisi : MonoBehaviour
     public bool MalzemelerDogruMu(string[] gerekliMalzemeler)
     {
         if (gerekliMalzemeler == null ||
-            kazandakiMalzemeler.Count != gerekliMalzemeler.Length)
+            kazandakiMalzemeler.ElemanSayisi != gerekliMalzemeler.Length)
         {
             return false;
         }
 
         bool[] eslesenler = new bool[gerekliMalzemeler.Length];
 
-        foreach (Malzeme malzeme in kazandakiMalzemeler)
+        for (int j = 0; j < kazandakiMalzemeler.ElemanSayisi; j++)
         {
+            Malzeme malzeme =
+                kazandakiMalzemeler.ElemaniGetir(j);
+
             if (malzeme == null)
             {
                 return false;
@@ -72,11 +82,11 @@ public class KazanYoneticisi : MonoBehaviour
 
     public void KazaniTemizle()
     {
-        kazandakiMalzemeler.Clear();
+        kazandakiMalzemeler.Temizle();
     }
 
     public bool KazanBosMu()
     {
-        return kazandakiMalzemeler.Count == 0;
+        return kazandakiMalzemeler.ElemanSayisi == 0;
     }
 }

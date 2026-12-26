@@ -3,11 +3,22 @@ using UnityEngine;
 public class IksirAraci : MonoBehaviour
 {
     public string islemAdi;
+
     public IksirYoneticisi iksirYoneticisi;
+    public HavanYoneticisi havanYoneticisi;
 
     public void OnMouseDown()
     {
-      iksirYoneticisi.IslemYap(islemAdi);
-      Debug.Log("Tiklanan arac: " + islemAdi);
+        if (islemAdi == "Ezme")
+        {
+            if (havanYoneticisi != null)
+            {
+                havanYoneticisi.MalzemeyiEz();
+            }
+        }
+        else
+        {
+            iksirYoneticisi.IslemYap(islemAdi);
+        }
     }
 }
