@@ -35,10 +35,17 @@ public class MusteriYoneticisi : MonoBehaviour
 
     private void MusterileriOlustur()
     {
-        musteriler.Ekle(new Musteri("Vampir", "Saglik Iksiri", 0));
-        musteriler.Ekle(new Musteri("Köylü", "Uyku Iksiri", 1));
-        musteriler.Ekle(new Musteri("Kurt Adam", "Guc Iksiri", 2));
-        musteriler.Ekle(new Musteri("Köylü", "Hiz Iksiri", 1));
+        musteriler.Ekle(
+            new Musteri("Vampir", "Uyku Iksiri", 0));
+
+        musteriler.Ekle(
+            new Musteri("Köylü", "Gorunmezlik Iksiri", 1));
+
+        musteriler.Ekle(
+            new Musteri("Kurt Adam", "Saglik Iksiri", 2));
+
+        musteriler.Ekle(
+            new Musteri("Köylü", "Lanet Cozucu Iksir", 1));
     }
 
     private void MusteriyiGoster()

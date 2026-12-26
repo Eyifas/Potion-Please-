@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="9" result="Passed" total="9" passed="9" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-12-26 21:11:17Z" end-time="2026-12-26 21:11:17Z" duration="0.0672348">
+  <test-suite type="TestSuite" id="1020" name="Potion Please!" fullname="Potion Please!" runstate="Runnable" testcasecount="9" result="Passed" start-time="2026-12-26 21:11:17Z" end-time="2026-12-26 21:11:17Z" duration="0.067235" total="9" passed="9" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="EditMode" />
+    </properties>
+    <test-suite type="Assembly" id="1011" name="Tests.dll" fullname="/Users/safiyedemirtas/Desktop/Potion Please!/Potion Please!/Library/ScriptAssemblies/Tests.dll" runstate="Runnable" testcasecount="9" result="Passed" start-time="2026-12-26 21:11:17Z" end-time="2026-12-26 21:11:17Z" duration="0.052285" total="9" passed="9" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="44165" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="EditMode" />
+        <property name="EditorOnly" value="True" />
+      </properties>
+      <test-suite type="TestFixture" id="1001" name="VeriYapisiTestleri" fullname="VeriYapisiTestleri" classname="VeriYapisiTestleri" runstate="Runnable" testcasecount="9" result="Passed" start-time="2026-12-26 21:11:17Z" end-time="2026-12-26 21:11:17Z" duration="0.049729" total="9" passed="9" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-case id="1009" name="CiftBagliListe_ReferansKontrolu" fullname="VeriYapisiTestleri.CiftBagliListe_ReferansKontrolu" methodname="CiftBagliListe_ReferansKontrolu" classname="VeriYapisiTestleri" runstate="Runnable" seed="386257103" result="Passed" start-time="2026-12-26 21:11:17Z" end-time="2026-12-26 21:11:17Z" duration="0.018309" asserts="0">
+          <properties>
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+        </test-case>
+        <test-case id="1008" name="Kuyruk_BosKontrolu" fullname="VeriYapisiTestleri.Kuyruk_BosKontrolu" methodname="Kuyruk_BosKontrolu" classname="VeriYapisiTestleri" runstate="Runnable" seed="873010703" result="Passed" start-time="2026-12-26 21:11:17Z" end-time="2026-12-26 21:11:17Z" duration="0.003178" asserts="0">
+          <properties>
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+        </test-case>
+        <test-case id="1007" name="Kuyruk_DaireselGecisVeKapasite" fullname="VeriYapisiTestleri.Kuyruk_DaireselGecisVeKapasite" methodname="Kuyruk_DaireselGecisVeKapasite" classname="VeriYapisiTestleri" runstate="Runnable" seed="849337076" result="Passed" start-time="2026-12-26 21:11:17Z" end-time="2026-12-26 21:11:17Z" duration="0.000339" asserts="0">
+          <properties>
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+        </test-case>
+        <test-case id="1006" name="Kuyruk_IlkGirenIlkCikar" fullname="VeriYapisiTestleri.Kuyruk_IlkGirenIlkCikar" methodname="Kuyruk_IlkGirenIlkCikar" classname="VeriYapisiTestleri" runstate="Runnable" seed="150884538" result="Passed" start-time="2026-12-26 21:11:17Z" end-time="2026-12-26 21:11:17Z" duration="0.000172" asserts="0">
+          <properties>
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+        </test-case>
+        <test-case id="1010" name="TekBagliListe_AdimBaglantilari" fullname="VeriYapisiTestleri.TekBagliListe_AdimBaglantilari" methodname="TekBagliListe_AdimBaglantilari" classname="VeriYapisiTestleri" runstate="Runnable" seed="136767570" result="Passed" start-time="2026-12-26 21:11:17Z" end-time="2026-12-26 21:11:17Z" duration="0.000163" asserts="0">
+          <properties>
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+        </test-case>
+        <test-case id="1004" name="Yigin_BosKontrolu" fullname="VeriYapisiTestleri.Yigin_BosKontrolu" methodname="Yigin_BosKontrolu" classname="VeriYapisiTestleri" runstate="Runnable" seed="1610310027" result="Passed" start-time="2026-12-26 21:11:17Z" end-time="2026-12-26 21:11:17Z" duration="0.000548" asserts="0">
+          <properties>
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+        </test-case>
+        <test-case id="1003" name="Yigin_KapasiteBuyutme" fullname="VeriYapisiTestleri.Yigin_KapasiteBuyutme" methodname="Yigin_KapasiteBuyutme" classname="VeriYapisiTestleri" runstate="Runnable" seed="566913717" result="Passed" start-time="2026-12-26 21:11:17Z" end-time="2026-12-26 21:11:17Z" duration="0.000298" asserts="0">
+          <properties>
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+        </test-case>
+        <test-case id="1002" name="Yigin_SonGirenIlkCikar" fullname="VeriYapisiTestleri.Yigin_SonGirenIlkCikar" methodname="Yigin_SonGirenIlkCikar" classname="VeriYapisiTestleri" runstate="Runnable" seed="1920378102" result="Passed" start-time="2026-12-26 21:11:17Z" end-time="2026-12-26 21:11:17Z" duration="0.000178" asserts="0">
+          <properties>
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+        </test-case>
+        <test-case id="1005" name="Yigin_Temizleme" fullname="VeriYapisiTestleri.Yigin_Temizleme" methodname="Yigin_Temizleme" classname="VeriYapisiTestleri" runstate="Runnable" seed="136553491" result="Passed" start-time="2026-12-26 21:11:17Z" end-time="2026-12-26 21:11:17Z" duration="0.000189" asserts="0">
+          <properties>
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <output><![CDATA[Saving results to: /Users/safiyedemirtas/Library/Application Support/DefaultCompany/Potion Please!/TestResults.xml
+]]></output>
+        </test-case>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

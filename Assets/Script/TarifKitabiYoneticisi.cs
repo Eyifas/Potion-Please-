@@ -5,7 +5,10 @@ public class TarifKitabiYoneticisi : MonoBehaviour
 {
     public GameObject tarifKitabi;
     public IksirYoneticisi iksirYoneticisi;
+
     public TMP_Text tarifBasligi;
+    public TMP_Text tarifMalzemeleri;
+    public TMP_Text tarifIslemleri;
 
     private CiftBagliTarifListesi tarifler =
         new CiftBagliTarifListesi();
@@ -31,27 +34,27 @@ public class TarifKitabiYoneticisi : MonoBehaviour
     private void TarifleriOlustur()
     {
         TarifEkle(
-            "Saglik Iksiri",
-            new string[] { "Mantar", "Bitki" },
-            new string[] { "Ezme", "Karistirma", "Kaynatma" }
+            "Gorunmezlik Iksiri",
+            new string[] { "Gece Zambagi", "Karga Tuyu", "Peri Tozu" },
+            new string[] { "Ezme", "Karistirma" }
         );
 
         TarifEkle(
-            "Guc Iksiri",
-            new string[] { "Mantar", "Mantar" },
+            "Lanet Cozucu Iksir",
+            new string[] { "Kaya Tuzu", "Ejderha Pulu", "Karga Tuyu" },
             new string[] { "Ezme", "Kaynatma" }
         );
 
         TarifEkle(
             "Uyku Iksiri",
-            new string[] { "Bitki", "Bitki" },
+            new string[] { "Lavanta", "Gece Zambagi" },
             new string[] { "Karistirma", "Kaynatma" }
         );
 
         TarifEkle(
-            "Hiz Iksiri",
-            new string[] { "Mantar", "Bitki", "Bitki" },
-            new string[] { "Ezme", "Karistirma" }
+            "Saglik Iksiri",
+            new string[] { "Mantar", "Sifali Ot", "Ejderha Pulu" },
+            new string[] { "Ezme", "Karistirma", "Kaynatma" }
         );
 
         aktifTarif = tarifler.IlkTarif;
@@ -120,6 +123,59 @@ public class TarifKitabiYoneticisi : MonoBehaviour
 
     private void TarifiGuncelle()
     {
+        if (aktifTarif == null)
+        {
+            return;
+        }
+
         tarifBasligi.text = aktifTarif.tarifAdi;
+
+        if (tarifMalzemeleri != null)
+        {
+            string malzemeMetni = "Malzemeler\n\n";
+
+            for (int i = 0;
+                 i < aktifTarif.gerekliMalzemeler.Length;
+                 i++)
+            {
+                malzemeMetni += "- " +
+                    aktifTarif.gerekliMalzemeler[i] + "\n";
+            }
+
+            tarifMalzemeleri.text = malzemeMetni;
+        }
+
+        if (tarifIslemleri != null)
+        {
+            string islemMetni = "Hazırlanışı\n\n";
+
+            IksirAdimlari adim = aktifTarif.ilkAdim;
+
+            if (adim != null && adim.islemAdi == "Ezme")
+            {
+                islemMetni +=
+                    "Malzemeleri havana yerleştir.\n\n";
+            }
+            else
+            {
+                islemMetni +=
+                    "Malzemeleri kazana yerleştir.\n\n";
+            }
+
+            int adimSayisi = 1;
+
+            while (adim != null)
+            {
+                islemMetni += adimSayisi + ". " +
+                    adim.islemAdi + "\n";
+
+                adim = adim.sonraki;
+                adimSayisi++;
+            }
+
+            islemMetni += adimSayisi + ". Şişele";
+
+            tarifIslemleri.text = islemMetni;
+        }
     }
 }
