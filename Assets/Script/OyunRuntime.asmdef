@@ -4,7 +4,8 @@
     "references": [
         "VeriYapilari",
         "Unity.ugui",
-        "Unity.TextMeshPro"
+        "Unity.TextMeshPro",
+        "Simulasyon"
     ],
     "includePlatforms": [],
     "excludePlatforms": [],

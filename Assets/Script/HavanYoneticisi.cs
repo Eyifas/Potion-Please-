@@ -2,8 +2,7 @@ using UnityEngine;
 
 public class HavanYoneticisi : MonoBehaviour
 {
-    private DiziYigini<Malzeme> havandakiMalzemeler =
-        new DiziYigini<Malzeme>();
+    private readonly HavanModeli<Malzeme> model = new HavanModeli<Malzeme>();
 
     public KazanYoneticisi kazanYoneticisi;
     public IksirYoneticisi iksirYoneticisi;
@@ -22,8 +21,6 @@ public class HavanYoneticisi : MonoBehaviour
 
     public Sprite tozGorseli;
 
-    private bool ezildi;
-    private bool eziliyor;
 
     private void Start()
     {
@@ -32,94 +29,45 @@ public class HavanYoneticisi : MonoBehaviour
 
     public bool HavanaMalzemeEkle(Malzeme yeniMalzeme)
     {
-        if (yeniMalzeme == null ||
-            yeniMalzeme.TozMu() ||
-            ezildi ||
-            eziliyor ||
-            havandakiMalzemeler.ElemanSayisi >= havanKapasitesi)
-        {
-            return false;
-        }
-
-        havandakiMalzemeler.Ekle(yeniMalzeme);
-
-        return true;
+        return yeniMalzeme != null && !yeniMalzeme.TozMu() &&
+            model.Ekle(yeniMalzeme, havanKapasitesi);
     }
 
-    public bool EzmeyiBaslat()
-    {
-        if (havandakiMalzemeler.ElemanSayisi == 0 ||
-            ezildi || eziliyor)
-        {
-            return false;
-        }
-
-        eziliyor = true;
-
-        return true;
-    }
+    public bool EzmeyiBaslat() => model.EzmeyiBaslat();
 
     public void MalzemeyiEz()
     {
-        eziliyor = false;
-
-        if (havandakiMalzemeler.ElemanSayisi == 0)
+        if (model.MalzemeyiEz())
         {
-            return;
+            HavaniGuncelle();
+            Debug.Log("Malzemeler ezildi!");
         }
-
-        ezildi = true;
-
-        HavaniGuncelle();
-
-        Debug.Log("Malzemeler ezildi!");
     }
 
-    public void EzmeyiIptalEt()
-    {
-        eziliyor = false;
-    }
+    public void EzmeyiIptalEt() => model.EzmeyiIptalEt();
 
     public void TozuAl()
     {
-        if (!ezildi || eziliyor ||
-            envanterYoneticisi == null)
-        {
-            return;
-        }
+        if (envanterYoneticisi == null) return;
+        Malzeme[] icerik = model.TozIceriginiGetir();
+        if (icerik == null) return;
 
         GameObject tozObjesi = new GameObject("Ezilmis Karisim");
-
         tozObjesi.transform.SetParent(transform, false);
-
         Malzeme toz = tozObjesi.AddComponent<Malzeme>();
-
         toz.malzemeAdi = "Ezilmis Karisim";
         toz.malzemeGorseli = tozGorseli;
-
-        toz.tozIcerigi =
-            new Malzeme[havandakiMalzemeler.ElemanSayisi];
-
-        for (int i = 0; i < havandakiMalzemeler.ElemanSayisi; i++)
-        {
-            toz.tozIcerigi[i] =
-                havandakiMalzemeler.ElemaniGetir(i);
-        }
+        toz.tozIcerigi = icerik;
 
         if (envanterYoneticisi.MalzemeEkle(toz))
         {
-            havandakiMalzemeler.Temizle();
-
-            ezildi = false;
-
+            model.TozAlindi();
             HavaniGuncelle();
-
             Debug.Log("Toz envantere eklendi!");
         }
         else
         {
             Destroy(tozObjesi);
-
             Debug.Log("Envanter dolu!");
         }
     }
@@ -153,22 +101,8 @@ public class HavanYoneticisi : MonoBehaviour
 
     public void SonMalzemeyiGeriAl()
     {
-        if (ezildi || eziliyor ||
-            envanterYoneticisi == null)
-        {
-            return;
-        }
-
-        if (havandakiMalzemeler.ElemanSayisi > 0)
-        {
-            Malzeme sonMalzeme =
-                havandakiMalzemeler.SonElemaniGetir();
-
-            if (envanterYoneticisi.MalzemeEkle(sonMalzeme))
-            {
-                havandakiMalzemeler.Cikar();
-            }
-        }
+        if (envanterYoneticisi != null)
+            model.SonMalzemeyiGeriAl(envanterYoneticisi.MalzemeEkle);
     }
 
     private void HavaniGuncelle()
@@ -176,13 +110,13 @@ public class HavanYoneticisi : MonoBehaviour
         if (havanGorseli != null)
         {
             havanGorseli.sprite =
-                ezildi ? doluHavan : bosHavan;
+                model.Ezildi ? doluHavan : bosHavan;
         }
 
         if (havanOnKatmanGorseli != null)
         {
             havanOnKatmanGorseli.sprite =
-                ezildi ? doluHavanOnKatman : bosHavanOnKatman;
+                model.Ezildi ? doluHavanOnKatman : bosHavanOnKatman;
         }
     }
 }

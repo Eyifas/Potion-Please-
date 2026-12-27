@@ -4,8 +4,7 @@ using TMPro;
 
 public class IksirYoneticisi : MonoBehaviour
 {
-    private IksirAdimlari ilkYapilanAdim;
-    private IksirAdimlari sonYapilanAdim;
+    private readonly IksirSimulasyonu simulasyon = new IksirSimulasyonu();
 
     public KazanYoneticisi kazanYoneticisi;
     public TarifKitabiYoneticisi tarifKitabiYoneticisi;
@@ -20,7 +19,7 @@ public class IksirYoneticisi : MonoBehaviour
     public Sprite lanetCozucuIksirGorseli;
     public Sprite hataliIksirGorseli;
 
-    private string hazirlananIksirAdi;
+    private string hazirlananIksirAdi => simulasyon.HazirlananIksirAdi;
 
     private void Start()
     {
@@ -41,44 +40,8 @@ public class IksirYoneticisi : MonoBehaviour
             return;
         }
 
-        IksirAdimlari yeniAdim = new IksirAdimlari(yapilanIslem);
-
-        if (ilkYapilanAdim == null)
-        {
-            ilkYapilanAdim = yeniAdim;
-            sonYapilanAdim = yeniAdim;
-        }
-        else
-        {
-            sonYapilanAdim.sonraki = yeniAdim;
-            sonYapilanAdim = yeniAdim;
-        }
-
+        simulasyon.IslemEkle(yapilanIslem);
         Debug.Log("Yapilan islem: " + yapilanIslem);
-    }
-
-    private bool IslemlerDogruMu(IksirAdimlari beklenenIlkAdim)
-    {
-        if (beklenenIlkAdim == null)
-        {
-            return false;
-        }
-
-        IksirAdimlari beklenen = beklenenIlkAdim;
-        IksirAdimlari yapilan = ilkYapilanAdim;
-
-        while (beklenen != null && yapilan != null)
-        {
-            if (beklenen.islemAdi != yapilan.islemAdi)
-            {
-                return false;
-            }
-
-            beklenen = beklenen.sonraki;
-            yapilan = yapilan.sonraki;
-        }
-
-        return beklenen == null && yapilan == null;
     }
 
     public void IksiriTamamla()
@@ -112,25 +75,8 @@ public class IksirYoneticisi : MonoBehaviour
             return;
         }
 
-        hazirlananIksirAdi = "Hatali Iksir";
-
-        while (kontrolEdilenTarif != null)
-        {
-            bool malzemelerDogru =
-                kazanYoneticisi.MalzemelerDogruMu(
-                    kontrolEdilenTarif.gerekliMalzemeler);
-
-            bool islemlerDogru =
-                IslemlerDogruMu(kontrolEdilenTarif.ilkAdim);
-
-            if (malzemelerDogru && islemlerDogru)
-            {
-                hazirlananIksirAdi = kontrolEdilenTarif.tarifAdi;
-                break;
-            }
-
-            kontrolEdilenTarif = kontrolEdilenTarif.sonraki;
-        }
+        simulasyon.IksiriOlustur(kontrolEdilenTarif,
+            kazanYoneticisi.MalzemelerDogruMu);
 
         Debug.Log("Uretilen iksir: " + hazirlananIksirAdi);
 
@@ -139,20 +85,12 @@ public class IksirYoneticisi : MonoBehaviour
         HazirIksiriGuncelle();
     }
 
-    public void IslemleriSifirla()
-    {
-        ilkYapilanAdim = null;
-        sonYapilanAdim = null;
-    }
+    public void IslemleriSifirla() => simulasyon.IslemleriSifirla();
 
     public string HazirIksiriAl()
     {
-        string alinanIksir = hazirlananIksirAdi;
-
-        hazirlananIksirAdi = null;
-
+        string alinanIksir = simulasyon.HazirIksiriAl();
         HazirIksiriGuncelle();
-
         return alinanIksir;
     }
 
