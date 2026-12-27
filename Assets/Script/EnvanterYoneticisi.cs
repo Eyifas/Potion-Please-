@@ -32,7 +32,7 @@ public class EnvanterYoneticisi : MonoBehaviour
       {
          if(malzemeler[i] !=null)
          {
-            malzemeGorselleri[i].sprite = malzemeler[i].malzemeGorseli;
+            malzemeGorselleri[i].sprite = malzemeler[i].MalzemeGorseli;
             malzemeGorselleri[i].enabled = true;
          }
          else

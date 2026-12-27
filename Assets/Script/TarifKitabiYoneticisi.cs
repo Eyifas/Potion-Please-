@@ -6,6 +6,7 @@ public class TarifKitabiYoneticisi : MonoBehaviour
 {
     public GameObject tarifKitabi;
     public IksirYoneticisi iksirYoneticisi;
+    [SerializeField] private OyunVerileri oyunVerileri;
 
     public TMP_Text tarifBasligi;
     public TMP_Text tarifMalzemeleri;
@@ -14,10 +15,10 @@ public class TarifKitabiYoneticisi : MonoBehaviour
 
     public Image tarifIksirGorseli;
 
-    public Sprite gorunmezlikIksiri;
-    public Sprite lanetCozucuIksir;
-    public Sprite uykuIksiri;
-    public Sprite saglikIksiri;
+    [HideInInspector] public Sprite gorunmezlikIksiri;
+    [HideInInspector] public Sprite lanetCozucuIksir;
+    [HideInInspector] public Sprite uykuIksiri;
+    [HideInInspector] public Sprite saglikIksiri;
 
     private CiftBagliTarifListesi tarifler =
         new CiftBagliTarifListesi();
@@ -42,33 +43,37 @@ public class TarifKitabiYoneticisi : MonoBehaviour
 
     private void TarifleriOlustur()
     {
-        TarifEkle(
-            "Gorunmezlik Iksiri",
-            new string[] { "Gece Zambagi", "Karga Tuyu", "Peri Tozu" },
-            new string[] { "Ezme", "Karistirma" }
-        );
+        if (oyunVerileri == null)
+            oyunVerileri = OyunVerileri.Yukle();
 
-        TarifEkle(
-            "Lanet Cozucu Iksir",
-            new string[] { "Kaya Tuzu", "Ejderha Pulu", "Karga Tuyu" },
-            new string[] { "Ezme", "Kaynatma" }
-        );
+        if (oyunVerileri == null || oyunVerileri.Tarifler == null)
+        {
+            Debug.LogError("Oyun veri asset'i bulunamadi!");
+            return;
+        }
 
-        TarifEkle(
-            "Uyku Iksiri",
-            new string[] { "Lavanta", "Gece Zambagi" },
-            new string[] { "Karistirma", "Kaynatma" }
-        );
+        tarifler = new CiftBagliTarifListesi();
 
-        TarifEkle(
-            "Saglik Iksiri",
-            new string[] { "Mantar", "Sifali Ot", "Ejderha Pulu" },
-            new string[] { "Ezme", "Karistirma", "Kaynatma" }
-        );
+        foreach (TarifTanimi tanim in oyunVerileri.Tarifler)
+        {
+            if (tanim == null) continue;
+            TarifEkle(tanim.TarifAdi, tanim.GerekliMalzemeler, tanim.Islemler);
+        }
 
         aktifTarif = tarifler.IlkTarif;
-
         TarifiGuncelle();
+    }
+
+    public TarifTanimi TarifTaniminiGetir(string ad)
+    {
+        return oyunVerileri != null ? oyunVerileri.TarifiBul(ad) : null;
+    }
+
+    private string MalzemeGorunenAdi(string ad)
+    {
+        MalzemeTanimi tanim = oyunVerileri != null ?
+            oyunVerileri.MalzemeyiBul(ad) : null;
+        return tanim != null ? tanim.GorunenAd : MalzemeAdiIngilizce(ad);
     }
 
     private void TarifEkle(string ad, string[] malzemeler,
@@ -76,7 +81,7 @@ public class TarifKitabiYoneticisi : MonoBehaviour
     {
         TarifDugumu yeniTarif = tarifler.Ekle(ad);
 
-        yeniTarif.gerekliMalzemeler = malzemeler;
+        yeniTarif.gerekliMalzemeler = (string[])malzemeler.Clone();
         yeniTarif.ilkAdim = AdimlariOlustur(islemler);
     }
 
@@ -139,8 +144,9 @@ public class TarifKitabiYoneticisi : MonoBehaviour
 
         if (tarifBasligi != null)
         {
-            tarifBasligi.text =
-                IksirAdiIngilizce(aktifTarif.tarifAdi);
+            TarifTanimi tanim = TarifTaniminiGetir(aktifTarif.tarifAdi);
+            tarifBasligi.text = tanim != null ?
+                tanim.GorunenAd : IksirAdiIngilizce(aktifTarif.tarifAdi);
         }
 
         if (tarifMalzemeleri != null)
@@ -152,7 +158,7 @@ public class TarifKitabiYoneticisi : MonoBehaviour
                  i++)
             {
                 malzemeMetni += "- " +
-                    MalzemeAdiIngilizce(
+                    MalzemeGorunenAdi(
                         aktifTarif.gerekliMalzemeler[i]) + "\n";
             }
 
@@ -277,47 +283,9 @@ public class TarifKitabiYoneticisi : MonoBehaviour
 
     private void IksirGorseliniGuncelle()
     {
-        Sprite gorsel = null;
-        string aciklama = "";
-
-        switch (aktifTarif.tarifAdi)
-        {
-            case "Gorunmezlik Iksiri":
-
-                gorsel = gorunmezlikIksiri;
-
-                aciklama =
-                    "Perfect for avoiding awkward conversations.";
-
-                break;
-
-            case "Lanet Cozucu Iksir":
-
-                gorsel = lanetCozucuIksir;
-
-                aciklama =
-                    "Because not every curse is a family tradition.";
-
-                break;
-
-            case "Uyku Iksiri":
-
-                gorsel = uykuIksiri;
-
-                aciklama =
-                    "Even creatures of the night need their beauty sleep.";
-
-                break;
-
-            case "Saglik Iksiri":
-
-                gorsel = saglikIksiri;
-
-                aciklama =
-                    "For wounds, bruises and unfortunate full moons.";
-
-                break;
-        }
+        TarifTanimi tanim = TarifTaniminiGetir(aktifTarif.tarifAdi);
+        Sprite gorsel = tanim != null ? tanim.Gorsel : null;
+        string aciklama = tanim != null ? tanim.Aciklama : "";
 
         if (tarifIksirGorseli != null)
         {
@@ -326,8 +294,6 @@ public class TarifKitabiYoneticisi : MonoBehaviour
         }
 
         if (tarifAciklamasi != null)
-        {
             tarifAciklamasi.text = aciklama;
-        }
     }
 }

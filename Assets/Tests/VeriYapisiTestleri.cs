@@ -137,4 +137,73 @@ public class VeriYapisiTestleri
         Assert.AreEqual(adim3, adim2.sonraki);
         Assert.IsNull(adim3.sonraki);
     }
+
+    [Test]
+    public void OncelikKuyrugu_OnceligeGoreCikar()
+    {
+        OncelikKuyrugu<string> kuyruk =
+            new OncelikKuyrugu<string>();
+
+        kuyruk.Ekle("Kurt Adam", 2);
+        kuyruk.Ekle("Vampir", 1);
+        kuyruk.Ekle("Koylu", 3);
+
+        Assert.AreEqual("Vampir", kuyruk.IlkElemaniGetir());
+        Assert.AreEqual(3, kuyruk.ElemanSayisi);
+
+        Assert.AreEqual("Vampir", kuyruk.Cikar());
+        Assert.AreEqual("Kurt Adam", kuyruk.Cikar());
+        Assert.AreEqual("Koylu", kuyruk.Cikar());
+    }
+
+    [Test]
+    public void OncelikKuyrugu_EsitOncelikteFIFO()
+    {
+        OncelikKuyrugu<string> kuyruk =
+            new OncelikKuyrugu<string>();
+
+        kuyruk.Ekle("Vampir", 1);
+        kuyruk.Ekle("Koylu", 1);
+        kuyruk.Ekle("Kurt Adam", 1);
+
+        Assert.AreEqual("Vampir", kuyruk.Cikar());
+        Assert.AreEqual("Koylu", kuyruk.Cikar());
+        Assert.AreEqual("Kurt Adam", kuyruk.Cikar());
+    }
+
+    [Test]
+    public void OncelikKuyrugu_KapasiteBuyutme()
+    {
+        OncelikKuyrugu<int> kuyruk =
+            new OncelikKuyrugu<int>();
+
+        for (int i = 20; i > 0; i--)
+        {
+            kuyruk.Ekle(i, i);
+        }
+
+        Assert.AreEqual(20, kuyruk.ElemanSayisi);
+
+        for (int i = 1; i <= 20; i++)
+        {
+            Assert.AreEqual(i, kuyruk.Cikar());
+        }
+
+        Assert.AreEqual(0, kuyruk.ElemanSayisi);
+    }
+
+    [Test]
+    public void OncelikKuyrugu_BosKontrolu()
+    {
+        OncelikKuyrugu<int> kuyruk =
+            new OncelikKuyrugu<int>();
+
+        Assert.Throws<InvalidOperationException>(
+            () => kuyruk.Cikar()
+        );
+
+        Assert.Throws<InvalidOperationException>(
+            () => kuyruk.IlkElemaniGetir()
+        );
+    }
 }

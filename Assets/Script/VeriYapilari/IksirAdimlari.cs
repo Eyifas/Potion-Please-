@@ -1,5 +1,3 @@
-using UnityEngine;
-
 public class IksirAdimlari
 {
    public string islemAdi;

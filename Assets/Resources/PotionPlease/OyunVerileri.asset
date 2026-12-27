@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 70a52368975aa43c6b50939a62037ad6, type: 3}
+  m_Name: OyunVerileri
+  m_EditorClassIdentifier: OyunRuntime::OyunVerileri
+  tarifler:
+  - {fileID: 11400000, guid: 419efd55e981c4b26b0736e89e30c2ec, type: 2}
+  - {fileID: 11400000, guid: 8c6c96aebf18246f3b5691cede58b060, type: 2}
+  - {fileID: 11400000, guid: 512482bf2a08c4b788fb300111a092d4, type: 2}
+  - {fileID: 11400000, guid: b205351dc7a5b45b39a25b004b97cdc3, type: 2}
+  malzemeler:
+  - {fileID: 11400000, guid: 420c01c4533cb4338ae9c09e39a58c0d, type: 2}
+  - {fileID: 11400000, guid: 71e2724c9b8624488a8d5c12f79aced9, type: 2}
+  - {fileID: 11400000, guid: 03d08f8b221d940ae9c789a1e3755395, type: 2}
+  - {fileID: 11400000, guid: 393336116335a4450bb8eab07d91749b, type: 2}
+  - {fileID: 11400000, guid: fda69c9c6c25e4f3baab865fe4edbb5a, type: 2}
+  - {fileID: 11400000, guid: f1597327ab2684b2da927eb1f4164133, type: 2}
+  - {fileID: 11400000, guid: 2c5d3f46bf81649b08c53b7a0b7ac246, type: 2}
+  - {fileID: 11400000, guid: 43bd35b2d7e3643ff94d7049833b0743, type: 2}
+  normalMusteriler:
+  - {fileID: 11400000, guid: 9b1fc4de89966464abf0b817fa9a8ed3, type: 2}
+  - {fileID: 11400000, guid: 2aa0e3322a9524a3fa282ff6c5bd6c47, type: 2}
+  - {fileID: 11400000, guid: 0d73de3c3c478444dad75482a48128f9, type: 2}
+  - {fileID: 11400000, guid: c52a40e8fd34347609ad4806f928dcf8, type: 2}
+  acilMusteriler:
+  - {fileID: 11400000, guid: 5990b74389dee4d329b560c9bb1ffcc6, type: 2}
+  - {fileID: 11400000, guid: 051041976670e4d159c8964051b47253, type: 2}

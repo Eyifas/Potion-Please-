@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c305ddeb04c0b466a84b0bc7dc5ff3b3, type: 3}
+  m_Name: 06_AcilVampir
+  m_EditorClassIdentifier: OyunRuntime::MusteriTanimi
+  musteriAdi: Vampir
+  istenenTarif: {fileID: 11400000, guid: 512482bf2a08c4b788fb300111a092d4, type: 2}
+  gorselIndeksi: 0
+  oncelik: 1
+  siparisRepligi: Emergency! The sun is rising! A Sleep Potion, quickly!
+  dogruReplik: Finally, I'll sleep like the dead!
+  yanlisReplik: Are you trying to kill me? Again?

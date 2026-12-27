@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e7623b845dfe246d1938d335d9bc1831, type: 3}
+  m_Name: Ejderha_Pulu
+  m_EditorClassIdentifier: OyunRuntime::MalzemeTanimi
+  malzemeAdi: Ejderha Pulu
+  gorunenAd: Dragon Scale
+  malzemeGorseli: {fileID: -1663817785835122242, guid: 5ce42f40eab00484aaaf985d9cb1fa55, type: 3}

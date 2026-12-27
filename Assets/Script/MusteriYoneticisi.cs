@@ -7,6 +7,16 @@ public class MusteriYoneticisi : MonoBehaviour
     private DaireselKuyruk<Musteri> musteriler =
         new DaireselKuyruk<Musteri>();
 
+    private OncelikKuyrugu<Musteri> acilMusteriler =
+        new OncelikKuyrugu<Musteri>();
+
+    [SerializeField] private OyunVerileri oyunVerileri;
+
+    private Musteri secilenMusteri;
+
+    private bool aktifMusteriAcil;
+    private int normalMusteriSayisi;
+
     public GameObject[] musteriGorselleri;
     public GameObject[] mutluMusteriGorselleri;
     public GameObject[] kizginMusteriGorselleri;
@@ -37,6 +47,7 @@ public class MusteriYoneticisi : MonoBehaviour
         }
 
         MusterileriOlustur();
+        SiradakiMusteriyiSec();
         MusteriyiGoster();
         ParaPuaniGuncelle();
 
@@ -48,17 +59,55 @@ public class MusteriYoneticisi : MonoBehaviour
 
     private void MusterileriOlustur()
     {
-        musteriler.Ekle(
-            new Musteri("Vampir", "Uyku Iksiri", 0));
+        if (oyunVerileri == null)
+            oyunVerileri = OyunVerileri.Yukle();
 
-        musteriler.Ekle(
-            new Musteri("Köylü", "Gorunmezlik Iksiri", 1));
+        if (oyunVerileri == null || oyunVerileri.NormalMusteriler == null)
+        {
+            Debug.LogError("Musteri veri asset'i bulunamadi!");
+            return;
+        }
 
-        musteriler.Ekle(
-            new Musteri("Kurt Adam", "Saglik Iksiri", 2));
+        foreach (MusteriTanimi tanim in oyunVerileri.NormalMusteriler)
+        {
+            if (tanim == null) continue;
+            Musteri musteri = tanim.MusteriOlustur();
+            if (musteri != null)
+                musteriler.Ekle(musteri);
+        }
+    }
 
-        musteriler.Ekle(
-            new Musteri("Köylü", "Lanet Cozucu Iksir", 1));
+    private void AcilMusterileriOlustur()
+    {
+        if (oyunVerileri == null || oyunVerileri.AcilMusteriler == null)
+            return;
+
+        foreach (MusteriTanimi tanim in oyunVerileri.AcilMusteriler)
+        {
+            if (tanim == null) continue;
+            Musteri musteri = tanim.MusteriOlustur();
+            if (musteri != null)
+                acilMusteriler.Ekle(musteri, tanim.Oncelik);
+        }
+    }
+
+    private void SiradakiMusteriyiSec()
+    {
+        if (acilMusteriler.ElemanSayisi > 0)
+        {
+            secilenMusteri = acilMusteriler.IlkElemaniGetir();
+            aktifMusteriAcil = true;
+        }
+        else if (musteriler.ElemanSayisi > 0)
+        {
+            secilenMusteri = musteriler.IlkElemaniGetir();
+            aktifMusteriAcil = false;
+        }
+        else
+        {
+            secilenMusteri = null;
+            aktifMusteriAcil = false;
+        }
     }
 
     private void MusteriyiGoster()
@@ -88,67 +137,12 @@ public class MusteriYoneticisi : MonoBehaviour
 
     private string SiparisRepligiGetir(Musteri musteri)
     {
-        switch (musteri.istenenIksir)
-        {
-            case "Uyku Iksiri":
-
-                return "I haven't slept in 300 years. " +
-                       "A Sleep Potion, please.";
-
-            case "Gorunmezlik Iksiri":
-
-                return "My neighbors are unbearable. " +
-                       "An Invisibility Potion, please.";
-
-            case "Saglik Iksiri":
-
-                return "Rough full moon last night. " +
-                       "I need a Healing Potion.";
-
-            case "Lanet Cozucu Iksir":
-
-                return "My mother-in-law cursed me. " +
-                       "A Curse-Breaking Potion, please.";
-
-            default:
-                return "A potion, please!";
-        }
+        return musteri.siparisRepligi;
     }
 
-    private string TepkiRepligiGetir(
-        Musteri musteri, bool dogruIksir)
+    private string TepkiRepligiGetir(Musteri musteri, bool dogruIksir)
     {
-        switch (musteri.istenenIksir)
-        {
-            case "Uyku Iksiri":
-
-                return dogruIksir
-                    ? "Finally, I'll sleep like the dead!"
-                    : "Are you trying to kill me? Again?";
-
-            case "Gorunmezlik Iksiri":
-
-                return dogruIksir
-                    ? "Finally, some peace and quiet!"
-                    : "Oh, what a brilliant alchemist you are!";
-
-            case "Saglik Iksiri":
-
-                return dogruIksir
-                    ? "Good as new! Awooo!"
-                    : "You know I could kill you, right?";
-
-            case "Lanet Cozucu Iksir":
-
-                return dogruIksir
-                    ? "Much better! Now I just need a new mother-in-law."
-                    : "Congratulations. I think I'm cursed twice.";
-
-            default:
-                return dogruIksir
-                    ? "Thank you!"
-                    : "This is not what I ordered!";
-        }
+        return dogruIksir ? musteri.dogruReplik : musteri.yanlisReplik;
     }
 
     private void GorselleriGizle(GameObject[] gorseller)
@@ -215,12 +209,7 @@ public class MusteriYoneticisi : MonoBehaviour
 
     public Musteri AktifMusteriyiGetir()
     {
-        if (musteriler.ElemanSayisi > 0)
-        {
-            return musteriler.IlkElemaniGetir();
-        }
-
-        return null;
+        return secilenMusteri;
     }
 
     public void IksiriTeslimEt()
@@ -361,14 +350,33 @@ public class MusteriYoneticisi : MonoBehaviour
     [ContextMenu("Sonraki Musteri")]
     public void SonrakiMusteri()
     {
-        if (musteriler.ElemanSayisi > 0)
+        if (secilenMusteri == null)
+        {
+            return;
+        }
+
+        if (aktifMusteriAcil)
+        {
+            acilMusteriler.Cikar();
+        }
+        else
         {
             Musteri ayrilanMusteri = musteriler.Cikar();
 
             musteriler.Ekle(ayrilanMusteri);
 
-            MusteriyiGoster();
+            normalMusteriSayisi++;
+
+            if (normalMusteriSayisi >= 4)
+            {
+                AcilMusterileriOlustur();
+
+                normalMusteriSayisi = 0;
+            }
         }
+
+        SiradakiMusteriyiSec();
+        MusteriyiGoster();
     }
 
     private void ParaPuaniGuncelle()

@@ -315,6 +315,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d0ce50399b01c4ddb9fd83a206f76daa, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MusteriYoneticisi
+  oyunVerileri: {fileID: 11400000, guid: 492a0bf7fc3ae4d23925d420f16caba9, type: 2}
   musteriGorselleri:
   - {fileID: 25715761}
   - {fileID: 1798529285}
@@ -1506,6 +1507,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::TarifKitabiYoneticisi
   tarifKitabi: {fileID: 70783988}
   iksirYoneticisi: {fileID: 1108212688}
+  oyunVerileri: {fileID: 11400000, guid: 492a0bf7fc3ae4d23925d420f16caba9, type: 2}
   tarifBasligi: {fileID: 760985078}
   tarifMalzemeleri: {fileID: 181883010}
   tarifIslemleri: {fileID: 1465140028}
@@ -3121,7 +3123,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!224 &621435402
 RectTransform:
   m_ObjectHideFlags: 0
@@ -5338,6 +5340,10 @@ PrefabInstance:
     m_TransformParent: {fileID: 413381289}
     m_Modifications:
     - target: {fileID: 143493682222838125, guid: d4ca55ebfe4464bdb93b7f44b55111f6, type: 3}
+      propertyPath: tanim
+      value: 
+      objectReference: {fileID: 11400000, guid: fda69c9c6c25e4f3baab865fe4edbb5a, type: 2}
+    - target: {fileID: 143493682222838125, guid: d4ca55ebfe4464bdb93b7f44b55111f6, type: 3}
       propertyPath: malzemeAdi
       value: Ejderha Pulu
       objectReference: {fileID: 0}
@@ -5526,6 +5532,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f7850c566ca6d4cfbae044ac186ec5c7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Malzeme
+  tanim: {fileID: 11400000, guid: 43bd35b2d7e3643ff94d7049833b0743, type: 2}
   malzemeAdi: Sifali Ot
   malzemeGorseli: {fileID: 21300000, guid: 936702a707c324abf8ec7542a3c42e5f, type: 3}
   envanterYoneticisi: {fileID: 584105382}
@@ -6649,6 +6656,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f7850c566ca6d4cfbae044ac186ec5c7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Malzeme
+  tanim: {fileID: 11400000, guid: 420c01c4533cb4338ae9c09e39a58c0d, type: 2}
   malzemeAdi: Gece Zambagi
   malzemeGorseli: {fileID: 21300000, guid: a97af6b8e2a254568a35ee520ccbdeaa, type: 3}
   envanterYoneticisi: {fileID: 584105382}
@@ -7369,6 +7377,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f7850c566ca6d4cfbae044ac186ec5c7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Malzeme
+  tanim: {fileID: 11400000, guid: 71e2724c9b8624488a8d5c12f79aced9, type: 2}
   malzemeAdi: Karga Tuyu
   malzemeGorseli: {fileID: -4099791380416949719, guid: 4dd999f1b07d94648a092b74a771d13c, type: 3}
   envanterYoneticisi: {fileID: 584105382}
@@ -8713,6 +8722,10 @@ PrefabInstance:
     m_TransformParent: {fileID: 413381289}
     m_Modifications:
     - target: {fileID: 143493682222838125, guid: d4ca55ebfe4464bdb93b7f44b55111f6, type: 3}
+      propertyPath: tanim
+      value: 
+      objectReference: {fileID: 11400000, guid: 393336116335a4450bb8eab07d91749b, type: 2}
+    - target: {fileID: 143493682222838125, guid: d4ca55ebfe4464bdb93b7f44b55111f6, type: 3}
       propertyPath: malzemeAdi
       value: Kaya Tuzu
       objectReference: {fileID: 0}
@@ -9210,6 +9223,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f7850c566ca6d4cfbae044ac186ec5c7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Malzeme
+  tanim: {fileID: 11400000, guid: f1597327ab2684b2da927eb1f4164133, type: 2}
   malzemeAdi: Lavanta
   malzemeGorseli: {fileID: 6111471828180852030, guid: 31022a5258f804c74b31116e5c90d699, type: 3}
   envanterYoneticisi: {fileID: 584105382}
@@ -9707,6 +9721,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 413381289}
     m_Modifications:
+    - target: {fileID: 143493682222838125, guid: d4ca55ebfe4464bdb93b7f44b55111f6, type: 3}
+      propertyPath: tanim
+      value: 
+      objectReference: {fileID: 11400000, guid: 03d08f8b221d940ae9c789a1e3755395, type: 2}
     - target: {fileID: 143493682222838125, guid: d4ca55ebfe4464bdb93b7f44b55111f6, type: 3}
       propertyPath: malzemeAdi
       value: Peri Tozu
@@ -10560,6 +10578,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 413381289}
     m_Modifications:
+    - target: {fileID: 143493682222838125, guid: d4ca55ebfe4464bdb93b7f44b55111f6, type: 3}
+      propertyPath: tanim
+      value: 
+      objectReference: {fileID: 11400000, guid: 2c5d3f46bf81649b08c53b7a0b7ac246, type: 2}
     - target: {fileID: 143493682222838125, guid: d4ca55ebfe4464bdb93b7f44b55111f6, type: 3}
       propertyPath: malzemeGorseli
       value: 

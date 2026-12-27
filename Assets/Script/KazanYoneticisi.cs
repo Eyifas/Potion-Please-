@@ -63,7 +63,7 @@ public class KazanYoneticisi : MonoBehaviour
             for (int i = 0; i < gerekliMalzemeler.Length; i++)
             {
                 if (!eslesenler[i] &&
-                    malzeme.malzemeAdi == gerekliMalzemeler[i])
+                    malzeme.MalzemeAdi == gerekliMalzemeler[i])
                 {
                     eslesenler[i] = true;
                     bulundu = true;
