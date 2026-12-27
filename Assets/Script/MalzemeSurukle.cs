@@ -42,41 +42,38 @@ public class MalzemeSurukle : MonoBehaviour,
         Malzeme suruklenenMalzeme =
             envanterYoneticisi.MalzemeyiGetir(kutucukIndeksi);
 
-        Debug.Log(
-            "Havan alani: " + (havanAlani != null) +
-            " | Aktif: " + (havanAlani != null && havanAlani.isActiveAndEnabled) +
-            " | Algilandi: " + (havanAlani != null && havanAlani.OverlapPoint(birakmaKonumu)) +
-            " | Yonetici: " + (havanYoneticisi != null) +
-            " | Malzeme: " + (suruklenenMalzeme != null)
-        );
-
         if (suruklenenMalzeme != null)
         {
             if (havanAlani != null &&
                 havanAlani.isActiveAndEnabled &&
                 havanAlani.OverlapPoint(birakmaKonumu))
             {
-                Debug.Log("Havan algilandi!");
-
                 if (havanYoneticisi != null &&
                     havanYoneticisi.HavanaMalzemeEkle(suruklenenMalzeme))
                 {
                     envanterYoneticisi.MalzemeCikar(kutucukIndeksi);
-                }
-                else
-                {
-                    Debug.Log("Havana malzeme eklenemedi!");
                 }
             }
             else if (kazanAlani != null &&
                      kazanAlani.isActiveAndEnabled &&
                      kazanAlani.OverlapPoint(birakmaKonumu))
             {
-                kazanYoneticisi.KazanaMalzemeEkle(suruklenenMalzeme);
+                if (suruklenenMalzeme.TozMu())
+                {
+                    if (havanYoneticisi != null &&
+                        havanYoneticisi.TozuKazanaAktar(suruklenenMalzeme))
+                    {
+                        envanterYoneticisi.MalzemeCikar(kutucukIndeksi);
 
-                envanterYoneticisi.MalzemeCikar(kutucukIndeksi);
+                        Destroy(suruklenenMalzeme.gameObject);
+                    }
+                }
+                else if (kazanYoneticisi != null)
+                {
+                    kazanYoneticisi.KazanaMalzemeEkle(suruklenenMalzeme);
 
-                Debug.Log("Malzeme kazana birakildi!");
+                    envanterYoneticisi.MalzemeCikar(kutucukIndeksi);
+                }
             }
         }
 

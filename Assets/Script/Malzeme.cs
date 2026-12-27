@@ -6,9 +6,19 @@ public class Malzeme : MonoBehaviour
     public Sprite malzemeGorseli;
     public EnvanterYoneticisi envanterYoneticisi;
 
+    [HideInInspector]
+    public Malzeme[] tozIcerigi;
+
+    public bool TozMu()
+    {
+        return tozIcerigi != null && tozIcerigi.Length > 0;
+    }
+
     private void OnMouseDown()
     {
-      Debug.Log("malzeme eklendi" + malzemeAdi);
-      envanterYoneticisi.MalzemeEkle(this);
+        if (envanterYoneticisi != null && !TozMu())
+        {
+            envanterYoneticisi.MalzemeEkle(this);
+        }
     }
 }

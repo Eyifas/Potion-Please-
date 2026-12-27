@@ -8,6 +8,9 @@ public class MusteriYoneticisi : MonoBehaviour
         new DaireselKuyruk<Musteri>();
 
     public GameObject[] musteriGorselleri;
+    public GameObject[] mutluMusteriGorselleri;
+    public GameObject[] kizginMusteriGorselleri;
+
     public TMP_Text siparisYazisi;
 
     public IksirYoneticisi iksirYoneticisi;
@@ -16,7 +19,7 @@ public class MusteriYoneticisi : MonoBehaviour
     public TMP_Text paraPuanYazisi;
     public TMP_Text sonucYazisi;
 
-    public float ayrilmaSuresi = 2f;
+    public float ayrilmaSuresi = 3f;
 
     private int para = 0;
     private bool musteriAyriliyor = false;
@@ -52,22 +55,87 @@ public class MusteriYoneticisi : MonoBehaviour
     {
         Musteri aktifMusteri = AktifMusteriyiGetir();
 
+        TumMusterileriGizle();
+
         if (aktifMusteri == null)
         {
             return;
         }
 
-        for (int i = 0; i < musteriGorselleri.Length; i++)
+        GorseliGoster(
+            musteriGorselleri,
+            aktifMusteri.gorselIndeksi
+        );
+
+        if (siparisYazisi != null)
         {
-            musteriGorselleri[i].SetActive(
-                i == aktifMusteri.gorselIndeksi
-            );
+            siparisYazisi.text =
+                aktifMusteri.musteriAdi +
+                ": " +
+                aktifMusteri.istenenIksir +
+                " istiyorum!";
+        }
+    }
+
+    private void GorselleriGizle(GameObject[] gorseller)
+    {
+        if (gorseller == null)
+        {
+            return;
         }
 
-        siparisYazisi.text = aktifMusteri.musteriAdi +
-                            ": " +
-                            aktifMusteri.istenenIksir +
-                            " istiyorum!";
+        for (int i = 0; i < gorseller.Length; i++)
+        {
+            if (gorseller[i] != null)
+            {
+                gorseller[i].SetActive(false);
+            }
+        }
+    }
+
+    private void TumMusterileriGizle()
+    {
+        GorselleriGizle(musteriGorselleri);
+        GorselleriGizle(mutluMusteriGorselleri);
+        GorselleriGizle(kizginMusteriGorselleri);
+    }
+
+    private bool GorseliGoster(GameObject[] gorseller, int indeks)
+    {
+        if (gorseller == null ||
+            indeks < 0 ||
+            indeks >= gorseller.Length ||
+            gorseller[indeks] == null)
+        {
+            return false;
+        }
+
+        gorseller[indeks].SetActive(true);
+
+        return true;
+    }
+
+    private void MusteriTepkisiniGoster(bool dogruIksir)
+    {
+        Musteri aktifMusteri = AktifMusteriyiGetir();
+
+        if (aktifMusteri == null)
+        {
+            return;
+        }
+
+        TumMusterileriGizle();
+
+        GameObject[] tepkiGorselleri =
+            dogruIksir ? mutluMusteriGorselleri :
+                         kizginMusteriGorselleri;
+
+        if (!GorseliGoster(
+            tepkiGorselleri, aktifMusteri.gorselIndeksi))
+        {
+            GorseliGoster(
+                musteriGorselleri, aktifMusteri.gorselIndeksi);
+        }
     }
 
     public Musteri AktifMusteriyiGetir()
@@ -111,11 +179,21 @@ public class MusteriYoneticisi : MonoBehaviour
 
         if (string.IsNullOrEmpty(teslimEdilenIksir))
         {
-            SonucGoster("Hazir iksirin yok!");
+            SonucGoster("Hazır iksirin yok!");
             return;
         }
 
-        if (teslimEdilenIksir == aktifMusteri.istenenIksir)
+        bool dogruIksir =
+            teslimEdilenIksir == aktifMusteri.istenenIksir;
+
+        musteriAyriliyor = true;
+
+        if (siparisYazisi != null)
+        {
+            siparisYazisi.text = "";
+        }
+
+        if (dogruIksir)
         {
             para += 10;
 
@@ -126,9 +204,9 @@ public class MusteriYoneticisi : MonoBehaviour
             SonucGoster("Bu ne?! Ben bunu istemedim!");
         }
 
-        ParaPuaniGuncelle();
+        MusteriTepkisiniGoster(dogruIksir);
 
-        musteriAyriliyor = true;
+        ParaPuaniGuncelle();
 
         StartCoroutine(MusterininAyrilmasiniBekle());
     }

@@ -26,12 +26,30 @@ public class IksirAraci : MonoBehaviour
             return;
         }
 
-        if (islemAdi == "Ezme")
+        if (islemAdi == "TozuAl")
         {
             if (havanYoneticisi != null)
             {
-                havanYoneticisi.MalzemeyiEz();
-                AnimasyonuBaslat();
+                havanYoneticisi.TozuAl();
+            }
+
+            return;
+        }
+
+        if (islemAdi == "Ezme")
+        {
+            if (havanYoneticisi != null &&
+                havanYoneticisi.EzmeyiBaslat())
+            {
+                if (hareketEdecekArac != null &&
+                    animasyonSuresi > 0)
+                {
+                    StartCoroutine(AraciHareketEttir());
+                }
+                else
+                {
+                    havanYoneticisi.MalzemeyiEz();
+                }
             }
         }
         else if (iksirYoneticisi != null)
@@ -45,26 +63,17 @@ public class IksirAraci : MonoBehaviour
                 }
 
                 iksirYoneticisi.IslemYap(islemAdi);
-                AnimasyonuBaslat();
+
+                if (hareketEdecekArac != null &&
+                    animasyonSuresi > 0)
+                {
+                    StartCoroutine(AraciHareketEttir());
+                }
             }
             else
             {
                 iksirYoneticisi.IslemYap(islemAdi);
             }
-        }
-    }
-
-    private void AnimasyonuBaslat()
-    {
-        if (hareketEdecekArac == null)
-        {
-            Debug.LogWarning("Hareket edecek arac baglanmamis!");
-            return;
-        }
-
-        if (animasyonSuresi > 0)
-        {
-            StartCoroutine(AraciHareketEttir());
         }
     }
 
@@ -111,6 +120,11 @@ public class IksirAraci : MonoBehaviour
         }
 
         HareketiSifirla();
+
+        if (islemAdi == "Ezme" && havanYoneticisi != null)
+        {
+            havanYoneticisi.MalzemeyiEz();
+        }
     }
 
     private void HareketiSifirla()
@@ -130,6 +144,11 @@ public class IksirAraci : MonoBehaviour
         {
             StopAllCoroutines();
             HareketiSifirla();
+
+            if (islemAdi == "Ezme" && havanYoneticisi != null)
+            {
+                havanYoneticisi.EzmeyiIptalEt();
+            }
         }
     }
 }
