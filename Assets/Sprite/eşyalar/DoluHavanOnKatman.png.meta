@@ -1,0 +1,1250 @@
+fileFormatVersion: 2
+guid: e29cf5469d4a9474ebfcc82ea9126fd8
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5532484238762119411
+    second: DoluHavanOnKatman_0
+  - first:
+      213: 8790316980287212696
+    second: DoluHavanOnKatman_1
+  - first:
+      213: -936206351265936354
+    second: DoluHavanOnKatman_2
+  - first:
+      213: 2874172176921313422
+    second: DoluHavanOnKatman_3
+  - first:
+      213: 7496158856085727565
+    second: DoluHavanOnKatman_4
+  - first:
+      213: 7973120503038821614
+    second: DoluHavanOnKatman_5
+  - first:
+      213: 1630113562714974025
+    second: DoluHavanOnKatman_6
+  - first:
+      213: -5451356625356762831
+    second: DoluHavanOnKatman_7
+  - first:
+      213: 4828147408974162149
+    second: DoluHavanOnKatman_8
+  - first:
+      213: -3883821031661288515
+    second: DoluHavanOnKatman_9
+  - first:
+      213: -4074611688660900907
+    second: DoluHavanOnKatman_10
+  - first:
+      213: -4505858140020213632
+    second: DoluHavanOnKatman_11
+  - first:
+      213: -8348232478907707711
+    second: DoluHavanOnKatman_12
+  - first:
+      213: 9139921712649879389
+    second: DoluHavanOnKatman_13
+  - first:
+      213: 7508249300350413308
+    second: DoluHavanOnKatman_14
+  - first:
+      213: -5222044432014468677
+    second: DoluHavanOnKatman_15
+  - first:
+      213: -3056812591532856838
+    second: DoluHavanOnKatman_16
+  - first:
+      213: -597347255560424132
+    second: DoluHavanOnKatman_17
+  - first:
+      213: 4813470545476753638
+    second: DoluHavanOnKatman_18
+  - first:
+      213: 1367572556523259366
+    second: DoluHavanOnKatman_19
+  - first:
+      213: -1357575794042292079
+    second: DoluHavanOnKatman_20
+  - first:
+      213: -5817579562932282706
+    second: DoluHavanOnKatman_21
+  - first:
+      213: 6983486355083087587
+    second: DoluHavanOnKatman_22
+  - first:
+      213: 8420039675328764122
+    second: DoluHavanOnKatman_23
+  - first:
+      213: -8028617623252583925
+    second: DoluHavanOnKatman_24
+  - first:
+      213: -362893136748471800
+    second: DoluHavanOnKatman_25
+  - first:
+      213: -5676008239912430450
+    second: DoluHavanOnKatman_26
+  - first:
+      213: -7003652265589818477
+    second: DoluHavanOnKatman_27
+  - first:
+      213: -2468818818719603699
+    second: DoluHavanOnKatman_28
+  - first:
+      213: -474019591764075219
+    second: DoluHavanOnKatman_29
+  - first:
+      213: 7065695047041134927
+    second: DoluHavanOnKatman_30
+  - first:
+      213: -4651929515344830813
+    second: DoluHavanOnKatman_31
+  - first:
+      213: -1108384292809265265
+    second: DoluHavanOnKatman_32
+  - first:
+      213: -4882840374951611586
+    second: DoluHavanOnKatman_33
+  - first:
+      213: 523542266726901442
+    second: DoluHavanOnKatman_34
+  - first:
+      213: -8730860942623114122
+    second: DoluHavanOnKatman_35
+  - first:
+      213: 2116833653259456236
+    second: DoluHavanOnKatman_36
+  - first:
+      213: 5906667101152564355
+    second: DoluHavanOnKatman_37
+  - first:
+      213: 7379678114682872798
+    second: DoluHavanOnKatman_38
+  - first:
+      213: -5354874331626480701
+    second: DoluHavanOnKatman_39
+  - first:
+      213: 4492589274262399557
+    second: DoluHavanOnKatman_40
+  - first:
+      213: -5451429483277612656
+    second: DoluHavanOnKatman_41
+  - first:
+      213: -7035473927603589919
+    second: DoluHavanOnKatman_42
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: DoluHavanOnKatman_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 349
+        width: 145
+        height: 394
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0fe22fa5eaa833b0800000000000000
+      internalID: -5532484238762119411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DoluHavanOnKatman_1
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 706
+        width: 49
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89c8a1178ba7df970800000000000000
+      internalID: 8790316980287212696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DoluHavanOnKatman_2
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 0
+        width: 1261
+        height: 755
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1c4454a84de103f0800000000000000
+      internalID: -936206351265936354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DoluHavanOnKatman_3
+      rect:
+        serializedVersion: 2
+        x: 1258
+        y: 245
+        width: 278
+        height: 510
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e80c4bced5c13e720800000000000000
+      internalID: 2874172176921313422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DoluHavanOnKatman_4
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 671
+        width: 51
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4963e463c4b70860800000000000000
+      internalID: 7496158856085727565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DoluHavanOnKatman_5
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 629
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee44307aad636ae60800000000000000
+      internalID: 7973120503038821614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DoluHavanOnKatman_6
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 631
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9472c2906a35f9610800000000000000
+      internalID: 1630113562714974025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DoluHavanOnKatman_7
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 609
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13153a12804e854b0800000000000000
+      internalID: -5451356625356762831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DoluHavanOnKatman_8
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 555
+        width: 12
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e8a023ec76010340800000000000000
+      internalID: 4828147408974162149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DoluHavanOnKatman_9
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 563
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db343ac5955e91ac0800000000000000
+      internalID: -3883821031661288515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DoluHavanOnKatman_10
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 557
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d366b3e1421477c0800000000000000
+      internalID: -4074611688660900907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DoluHavanOnKatman_11
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 543
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 088facb05e9f771c0800000000000000
+      internalID: -4505858140020213632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DoluHavanOnKatman_12
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 541
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cec3509ace152c80800000000000000
+      internalID: -8348232478907707711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DoluHavanOnKatman_13
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 511
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5f306d4f5687de70800000000000000
+      internalID: 9139921712649879389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DoluHavanOnKatman_14
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 248
+        width: 69
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf9267055f8a23860800000000000000
+      internalID: 7508249300350413308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DoluHavanOnKatman_15
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 321
+        width: 17
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb99874b1429787b0800000000000000
+      internalID: -5222044432014468677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DoluHavanOnKatman_16
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 322
+        width: 23
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af92eb8c4250495d0800000000000000
+      internalID: -3056812591532856838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DoluHavanOnKatman_17
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 225
+        height: 256
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3534c006dbc5b7f0800000000000000
+      internalID: -597347255560424132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DoluHavanOnKatman_18
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 241
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e892ff45f1ecc240800000000000000
+      internalID: 4813470545476753638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DoluHavanOnKatman_19
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 215
+        width: 49
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e544249ef79af210800000000000000
+      internalID: 1367572556523259366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DoluHavanOnKatman_20
+      rect:
+        serializedVersion: 2
+        x: 1308
+        y: 115
+        width: 147
+        height: 188
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 198b070120ce82de0800000000000000
+      internalID: -1357575794042292079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DoluHavanOnKatman_21
+      rect:
+        serializedVersion: 2
+        x: 1446
+        y: 212
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eaa59dad53ec34fa0800000000000000
+      internalID: -5817579562932282706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DoluHavanOnKatman_22
+      rect:
+        serializedVersion: 2
+        x: 1454
+        y: 175
+        width: 82
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3eec38007d35ae060800000000000000
+      internalID: 6983486355083087587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DoluHavanOnKatman_23
+      rect:
+        serializedVersion: 2
+        x: 1424
+        y: 193
+        width: 41
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad89aa2397df9d470800000000000000
+      internalID: 8420039675328764122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DoluHavanOnKatman_24
+      rect:
+        serializedVersion: 2
+        x: 1366
+        y: 107
+        width: 41
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0ab6902fce949090800000000000000
+      internalID: -8028617623252583925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DoluHavanOnKatman_25
+      rect:
+        serializedVersion: 2
+        x: 1428
+        y: 125
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80a1ea46d9eb6faf0800000000000000
+      internalID: -362893136748471800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DoluHavanOnKatman_26
+      rect:
+        serializedVersion: 2
+        x: 1437
+        y: 123
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8454dd1494ca31b0800000000000000
+      internalID: -5676008239912430450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DoluHavanOnKatman_27
+      rect:
+        serializedVersion: 2
+        x: 1452
+        y: 95
+        width: 33
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39bb8231f570ece90800000000000000
+      internalID: -7003652265589818477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DoluHavanOnKatman_28
+      rect:
+        serializedVersion: 2
+        x: 1477
+        y: 99
+        width: 57
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d042b6f5d5efcbdd0800000000000000
+      internalID: -2468818818719603699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DoluHavanOnKatman_29
+      rect:
+        serializedVersion: 2
+        x: 1486
+        y: 133
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2d935851b1fb69f0800000000000000
+      internalID: -474019591764075219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DoluHavanOnKatman_30
+      rect:
+        serializedVersion: 2
+        x: 1500
+        y: 116
+        width: 36
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f41bf1aa5346e0260800000000000000
+      internalID: 7065695047041134927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DoluHavanOnKatman_31
+      rect:
+        serializedVersion: 2
+        x: 1350
+        y: 2
+        width: 101
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ae57b5b0c6017fb0800000000000000
+      internalID: -4651929515344830813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DoluHavanOnKatman_32
+      rect:
+        serializedVersion: 2
+        x: 1434
+        y: 99
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8f2b70bb5a3e90f0800000000000000
+      internalID: -1108384292809265265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DoluHavanOnKatman_33
+      rect:
+        serializedVersion: 2
+        x: 1488
+        y: 91
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e33f214ac8aac3cb0800000000000000
+      internalID: -4882840374951611586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DoluHavanOnKatman_34
+      rect:
+        serializedVersion: 2
+        x: 1404
+        y: 0
+        width: 129
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c6e821faeef34700800000000000000
+      internalID: 523542266726901442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DoluHavanOnKatman_35
+      rect:
+        serializedVersion: 2
+        x: 1438
+        y: 71
+        width: 23
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67cfd931b30c5d680800000000000000
+      internalID: -8730860942623114122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DoluHavanOnKatman_36
+      rect:
+        serializedVersion: 2
+        x: 1460
+        y: 82
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cee4f1ffdf0806d10800000000000000
+      internalID: 2116833653259456236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DoluHavanOnKatman_37
+      rect:
+        serializedVersion: 2
+        x: 1520
+        y: 78
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3845fa20f62b8f150800000000000000
+      internalID: 5906667101152564355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DoluHavanOnKatman_38
+      rect:
+        serializedVersion: 2
+        x: 1510
+        y: 45
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed3a5666522e96660800000000000000
+      internalID: 7379678114682872798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DoluHavanOnKatman_39
+      rect:
+        serializedVersion: 2
+        x: 1416
+        y: 10
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cbdb8eaa2aafa5b0800000000000000
+      internalID: -5354874331626480701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DoluHavanOnKatman_40
+      rect:
+        serializedVersion: 2
+        x: 1424
+        y: 7
+        width: 11
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54ae3266422e85e30800000000000000
+      internalID: 4492589274262399557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DoluHavanOnKatman_41
+      rect:
+        serializedVersion: 2
+        x: 1439
+        y: 23
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 099852394c1a854b0800000000000000
+      internalID: -5451429483277612656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DoluHavanOnKatman_42
+      rect:
+        serializedVersion: 2
+        x: 1444
+        y: 2
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ec6aa60db9fc5e90800000000000000
+      internalID: -7035473927603589919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      DoluHavanOnKatman_0: -5532484238762119411
+      DoluHavanOnKatman_1: 8790316980287212696
+      DoluHavanOnKatman_10: -4074611688660900907
+      DoluHavanOnKatman_11: -4505858140020213632
+      DoluHavanOnKatman_12: -8348232478907707711
+      DoluHavanOnKatman_13: 9139921712649879389
+      DoluHavanOnKatman_14: 7508249300350413308
+      DoluHavanOnKatman_15: -5222044432014468677
+      DoluHavanOnKatman_16: -3056812591532856838
+      DoluHavanOnKatman_17: -597347255560424132
+      DoluHavanOnKatman_18: 4813470545476753638
+      DoluHavanOnKatman_19: 1367572556523259366
+      DoluHavanOnKatman_2: -936206351265936354
+      DoluHavanOnKatman_20: -1357575794042292079
+      DoluHavanOnKatman_21: -5817579562932282706
+      DoluHavanOnKatman_22: 6983486355083087587
+      DoluHavanOnKatman_23: 8420039675328764122
+      DoluHavanOnKatman_24: -8028617623252583925
+      DoluHavanOnKatman_25: -362893136748471800
+      DoluHavanOnKatman_26: -5676008239912430450
+      DoluHavanOnKatman_27: -7003652265589818477
+      DoluHavanOnKatman_28: -2468818818719603699
+      DoluHavanOnKatman_29: -474019591764075219
+      DoluHavanOnKatman_3: 2874172176921313422
+      DoluHavanOnKatman_30: 7065695047041134927
+      DoluHavanOnKatman_31: -4651929515344830813
+      DoluHavanOnKatman_32: -1108384292809265265
+      DoluHavanOnKatman_33: -4882840374951611586
+      DoluHavanOnKatman_34: 523542266726901442
+      DoluHavanOnKatman_35: -8730860942623114122
+      DoluHavanOnKatman_36: 2116833653259456236
+      DoluHavanOnKatman_37: 5906667101152564355
+      DoluHavanOnKatman_38: 7379678114682872798
+      DoluHavanOnKatman_39: -5354874331626480701
+      DoluHavanOnKatman_4: 7496158856085727565
+      DoluHavanOnKatman_40: 4492589274262399557
+      DoluHavanOnKatman_41: -5451429483277612656
+      DoluHavanOnKatman_42: -7035473927603589919
+      DoluHavanOnKatman_5: 7973120503038821614
+      DoluHavanOnKatman_6: 1630113562714974025
+      DoluHavanOnKatman_7: -5451356625356762831
+      DoluHavanOnKatman_8: 4828147408974162149
+      DoluHavanOnKatman_9: -3883821031661288515
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

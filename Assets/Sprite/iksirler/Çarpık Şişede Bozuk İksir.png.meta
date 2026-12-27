@@ -1,0 +1,288 @@
+fileFormatVersion: 2
+guid: 5c57fa924ef5f4357b9f992b56a34fb8
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6593108297476138162
+    second: "C\u0327arp\u0131k S\u0327is\u0327ede Bozuk I\u0307ksir_0"
+  - first:
+      213: -5516062635462314217
+    second: "C\u0327arp\u0131k S\u0327is\u0327ede Bozuk I\u0307ksir_1"
+  - first:
+      213: 641958402116729008
+    second: "C\u0327arp\u0131k S\u0327is\u0327ede Bozuk I\u0307ksir_2"
+  - first:
+      213: -4840947433186579781
+    second: "C\u0327arp\u0131k S\u0327is\u0327ede Bozuk I\u0307ksir_3"
+  - first:
+      213: -7467725897900767414
+    second: "C\u0327arp\u0131k S\u0327is\u0327ede Bozuk I\u0307ksir_4"
+  - first:
+      213: -8870186408664262316
+    second: "C\u0327arp\u0131k S\u0327is\u0327ede Bozuk I\u0307ksir_5"
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "C\u0327arp\u0131k S\u0327is\u0327ede Bozuk I\u0307ksir_0"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1225
+        height: 1236
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4b114b6fe29084a0800000000000000
+      internalID: -6593108297476138162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "C\u0327arp\u0131k S\u0327is\u0327ede Bozuk I\u0307ksir_1"
+      rect:
+        serializedVersion: 2
+        x: 707
+        y: 1175
+        width: 16
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 717b67622420373b0800000000000000
+      internalID: -5516062635462314217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "C\u0327arp\u0131k S\u0327is\u0327ede Bozuk I\u0307ksir_2"
+      rect:
+        serializedVersion: 2
+        x: 804
+        y: 1074
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b8beb6f3c1b8e800800000000000000
+      internalID: 641958402116729008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "C\u0327arp\u0131k S\u0327is\u0327ede Bozuk I\u0307ksir_3"
+      rect:
+        serializedVersion: 2
+        x: 810
+        y: 1066
+        width: 6
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bba239c35ff71dcb0800000000000000
+      internalID: -4840947433186579781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "C\u0327arp\u0131k S\u0327is\u0327ede Bozuk I\u0307ksir_4"
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 120
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a47c3af8cde4d5890800000000000000
+      internalID: -7467725897900767414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "C\u0327arp\u0131k S\u0327is\u0327ede Bozuk I\u0307ksir_5"
+      rect:
+        serializedVersion: 2
+        x: 377
+        y: 55
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45991142574c6e480800000000000000
+      internalID: -8870186408664262316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      "C\u0327arp\u0131k S\u0327is\u0327ede Bozuk I\u0307ksir_0": -6593108297476138162
+      "C\u0327arp\u0131k S\u0327is\u0327ede Bozuk I\u0307ksir_1": -5516062635462314217
+      "C\u0327arp\u0131k S\u0327is\u0327ede Bozuk I\u0307ksir_2": 641958402116729008
+      "C\u0327arp\u0131k S\u0327is\u0327ede Bozuk I\u0307ksir_3": -4840947433186579781
+      "C\u0327arp\u0131k S\u0327is\u0327ede Bozuk I\u0307ksir_4": -7467725897900767414
+      "C\u0327arp\u0131k S\u0327is\u0327ede Bozuk I\u0307ksir_5": -8870186408664262316
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

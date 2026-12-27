@@ -13,6 +13,13 @@ public class IksirYoneticisi : MonoBehaviour
     public Image hazirIksirGorseli;
     public TMP_Text hazirIksirYazisi;
 
+    [Header("Iksir Gorselleri")]
+    public Sprite uykuIksiriGorseli;
+    public Sprite saglikIksiriGorseli;
+    public Sprite gorunmezlikIksiriGorseli;
+    public Sprite lanetCozucuIksirGorseli;
+    public Sprite hataliIksirGorseli;
+
     private string hazirlananIksirAdi;
 
     private void Start()
@@ -151,11 +158,39 @@ public class IksirYoneticisi : MonoBehaviour
 
     private void HazirIksiriGuncelle()
     {
-        bool iksirVar = !string.IsNullOrEmpty(hazirlananIksirAdi);
+        bool iksirVar =
+            !string.IsNullOrEmpty(hazirlananIksirAdi);
 
         if (hazirIksirGorseli != null)
         {
-            hazirIksirGorseli.enabled = iksirVar;
+            Sprite secilenGorsel = null;
+
+            switch (hazirlananIksirAdi)
+            {
+                case "Uyku Iksiri":
+                    secilenGorsel = uykuIksiriGorseli;
+                    break;
+
+                case "Saglik Iksiri":
+                    secilenGorsel = saglikIksiriGorseli;
+                    break;
+
+                case "Gorunmezlik Iksiri":
+                    secilenGorsel = gorunmezlikIksiriGorseli;
+                    break;
+
+                case "Lanet Cozucu Iksir":
+                    secilenGorsel = lanetCozucuIksirGorseli;
+                    break;
+
+                case "Hatali Iksir":
+                    secilenGorsel = hataliIksirGorseli;
+                    break;
+            }
+
+            hazirIksirGorseli.sprite = secilenGorsel;
+            hazirIksirGorseli.enabled =
+                iksirVar && secilenGorsel != null;
         }
 
         if (hazirIksirYazisi != null)
