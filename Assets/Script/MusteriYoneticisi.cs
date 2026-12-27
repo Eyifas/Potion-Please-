@@ -12,6 +12,7 @@ public class MusteriYoneticisi : MonoBehaviour
     public GameObject[] kizginMusteriGorselleri;
 
     public TMP_Text siparisYazisi;
+    public RectTransform konusmaBalonu;
 
     public IksirYoneticisi iksirYoneticisi;
     public GameObject karsilamaOdasi;
@@ -20,12 +21,21 @@ public class MusteriYoneticisi : MonoBehaviour
     public TMP_Text sonucYazisi;
 
     public float ayrilmaSuresi = 3f;
+    public float balonAnimasyonSuresi = 0.2f;
 
     private int para = 0;
     private bool musteriAyriliyor = false;
 
+    private Vector3 balonBoyutu;
+    private Coroutine balonAnimasyonu;
+
     private void Start()
     {
+        if (konusmaBalonu != null)
+        {
+            balonBoyutu = konusmaBalonu.localScale;
+        }
+
         MusterileriOlustur();
         MusteriyiGoster();
         ParaPuaniGuncelle();
@@ -70,10 +80,74 @@ public class MusteriYoneticisi : MonoBehaviour
         if (siparisYazisi != null)
         {
             siparisYazisi.text =
-                aktifMusteri.musteriAdi +
-                ": " +
-                aktifMusteri.istenenIksir +
-                " istiyorum!";
+                SiparisRepligiGetir(aktifMusteri);
+        }
+
+        BalonuAc();
+    }
+
+    private string SiparisRepligiGetir(Musteri musteri)
+    {
+        switch (musteri.istenenIksir)
+        {
+            case "Uyku Iksiri":
+
+                return "I haven't slept in 300 years. " +
+                       "A Sleep Potion, please.";
+
+            case "Gorunmezlik Iksiri":
+
+                return "My neighbors are unbearable. " +
+                       "An Invisibility Potion, please.";
+
+            case "Saglik Iksiri":
+
+                return "Rough full moon last night. " +
+                       "I need a Healing Potion.";
+
+            case "Lanet Cozucu Iksir":
+
+                return "My mother-in-law cursed me. " +
+                       "A Curse-Breaking Potion, please.";
+
+            default:
+                return "A potion, please!";
+        }
+    }
+
+    private string TepkiRepligiGetir(
+        Musteri musteri, bool dogruIksir)
+    {
+        switch (musteri.istenenIksir)
+        {
+            case "Uyku Iksiri":
+
+                return dogruIksir
+                    ? "Finally, I'll sleep like the dead!"
+                    : "Are you trying to kill me? Again?";
+
+            case "Gorunmezlik Iksiri":
+
+                return dogruIksir
+                    ? "Finally, some peace and quiet!"
+                    : "Oh, what a brilliant alchemist you are!";
+
+            case "Saglik Iksiri":
+
+                return dogruIksir
+                    ? "Good as new! Awooo!"
+                    : "You know I could kill you, right?";
+
+            case "Lanet Cozucu Iksir":
+
+                return dogruIksir
+                    ? "Much better! Now I just need a new mother-in-law."
+                    : "Congratulations. I think I'm cursed twice.";
+
+            default:
+                return dogruIksir
+                    ? "Thank you!"
+                    : "This is not what I ordered!";
         }
     }
 
@@ -100,7 +174,8 @@ public class MusteriYoneticisi : MonoBehaviour
         GorselleriGizle(kizginMusteriGorselleri);
     }
 
-    private bool GorseliGoster(GameObject[] gorseller, int indeks)
+    private bool GorseliGoster(
+        GameObject[] gorseller, int indeks)
     {
         if (gorseller == null ||
             indeks < 0 ||
@@ -157,13 +232,12 @@ public class MusteriYoneticisi : MonoBehaviour
 
         if (karsilamaOdasi == null || iksirYoneticisi == null)
         {
-            Debug.LogError("Yonetici baglantilari eksik!");
             return;
         }
 
         if (!karsilamaOdasi.activeInHierarchy)
         {
-            SonucGoster("Karşılama odasına dön!");
+            SonucGoster("Return to the reception!");
             return;
         }
 
@@ -179,7 +253,7 @@ public class MusteriYoneticisi : MonoBehaviour
 
         if (string.IsNullOrEmpty(teslimEdilenIksir))
         {
-            SonucGoster("Hazır iksirin yok!");
+            SonucGoster("You don't have a potion!");
             return;
         }
 
@@ -188,32 +262,91 @@ public class MusteriYoneticisi : MonoBehaviour
 
         musteriAyriliyor = true;
 
-        if (siparisYazisi != null)
-        {
-            siparisYazisi.text = "";
-        }
-
         if (dogruIksir)
         {
             para += 10;
 
-            SonucGoster("Teşekkürler! +10 altın");
+            SonucGoster("+10 Gold");
         }
         else
         {
-            SonucGoster("Bu ne?! Ben bunu istemedim!");
+            SonucGoster("No payment");
+        }
+
+        if (siparisYazisi != null)
+        {
+            siparisYazisi.text =
+                TepkiRepligiGetir(aktifMusteri, dogruIksir);
         }
 
         MusteriTepkisiniGoster(dogruIksir);
-
         ParaPuaniGuncelle();
 
         StartCoroutine(MusterininAyrilmasiniBekle());
     }
 
+    private void BalonuAc()
+    {
+        if (konusmaBalonu == null)
+        {
+            return;
+        }
+
+        if (balonAnimasyonu != null)
+        {
+            StopCoroutine(balonAnimasyonu);
+        }
+
+        konusmaBalonu.gameObject.SetActive(true);
+        konusmaBalonu.localScale = Vector3.zero;
+
+        balonAnimasyonu = StartCoroutine(
+            BalonuOlceklendir(Vector3.zero, balonBoyutu));
+    }
+
+    private IEnumerator BalonuOlceklendir(
+        Vector3 ilkBoyut, Vector3 sonBoyut)
+    {
+        float gecenSure = 0f;
+
+        while (gecenSure < balonAnimasyonSuresi)
+        {
+            float ilerleme =
+                gecenSure / balonAnimasyonSuresi;
+
+            konusmaBalonu.localScale = Vector3.Lerp(
+                ilkBoyut, sonBoyut, ilerleme);
+
+            gecenSure += Time.deltaTime;
+
+            yield return null;
+        }
+
+        konusmaBalonu.localScale = sonBoyut;
+    }
+
     private IEnumerator MusterininAyrilmasiniBekle()
     {
         yield return new WaitForSeconds(ayrilmaSuresi);
+
+        if (konusmaBalonu != null)
+        {
+            if (balonAnimasyonu != null)
+            {
+                StopCoroutine(balonAnimasyonu);
+                balonAnimasyonu = null;
+            }
+
+            yield return BalonuOlceklendir(
+                konusmaBalonu.localScale,
+                Vector3.zero);
+
+            konusmaBalonu.gameObject.SetActive(false);
+        }
+
+        TumMusterileriGizle();
+
+        yield return new WaitForSeconds(0.2f);
 
         SonrakiMusteri();
 
@@ -242,7 +375,7 @@ public class MusteriYoneticisi : MonoBehaviour
     {
         if (paraPuanYazisi != null)
         {
-            paraPuanYazisi.text = "Altın: " + para;
+            paraPuanYazisi.text = "Gold: " + para;
         }
     }
 
