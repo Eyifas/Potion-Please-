@@ -3,7 +3,8 @@ using UnityEngine.UI;
 
 public class EnvanterYoneticisi : MonoBehaviour
 {
-    private Malzeme[] malzemeler = new Malzeme[6];
+    private readonly EnvanterModeli<Malzeme> model =
+        new EnvanterModeli<Malzeme>(6, malzeme => malzeme == null);
 
     public Image[] malzemeGorselleri;
 
@@ -14,51 +15,29 @@ public class EnvanterYoneticisi : MonoBehaviour
 
     public bool MalzemeEkle(Malzeme yeniMalzeme)
     {
-      for(int i=0; i <malzemeler.Length; i++)
-      {
-         if(malzemeler[i] == null)
-         {
-            malzemeler[i] = yeniMalzeme;
-            EnvanteriGuncelle();
-            return true;
-         }
-      }
-      return false;
+        bool eklendi = model.Ekle(yeniMalzeme);
+        if (eklendi) EnvanteriGuncelle();
+        return eklendi;
     }
 
     private void EnvanteriGuncelle()
     {
-      for(int i=0; i < malzemeler.Length; i++)
-      {
-         if(malzemeler[i] !=null)
-         {
-            malzemeGorselleri[i].sprite = malzemeler[i].MalzemeGorseli;
-            malzemeGorselleri[i].enabled = true;
-         }
-         else
-         {
-         malzemeGorselleri[i].sprite = null;
-         malzemeGorselleri[i].enabled = false;
-         }
-      }
+        for (int i = 0; i < model.Kapasite; i++)
+        {
+            Malzeme malzeme = model.Getir(i);
+            malzemeGorselleri[i].sprite = malzeme != null ?
+                malzeme.MalzemeGorseli : null;
+            malzemeGorselleri[i].enabled = malzeme != null;
+        }
     }
-   
+
     public void MalzemeCikar(int indeks)
     {
-      if(indeks < malzemeler.Length && indeks >= 0 && malzemeler[indeks] != null)
-      {
-         malzemeler[indeks] = null;
-         EnvanteriGuncelle();
-      }   
+        if (model.Cikar(indeks)) EnvanteriGuncelle();
     }
 
     public Malzeme MalzemeyiGetir(int indeks)
     {
-      if(indeks < malzemeler.Length && indeks >= 0 )
-      {
-         return malzemeler[indeks];
-      }
-      
-      return null;
+        return model.Getir(indeks);
     }
 }

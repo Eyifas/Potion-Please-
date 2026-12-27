@@ -18,7 +18,7 @@ Başarılı teslimatlar 10 altın kazandırır; yanlış iksirde müşteri ödem
 
 | Veri yapısı | Sınıf | Kullanım | Gerekçe |
 |---|---|---|---|
-| Array (dizi) | `EnvanterYoneticisi`, `OdaYoneticisi` | Altı envanter kutucuğu ve üç oda | Sabit kapasiteli ve indeksle erişilebilen elemanlar |
+| Array (dizi) | `EnvanterModeli<T>`, `OdaYoneticisi` | Altı envanter kutucuğu ve üç oda | Sabit kapasiteli ve indeksle erişilebilen elemanlar |
 | Array Stack (dizi tabanlı yığın) | `DiziYigini<T>` | Kazan ve havandaki malzemeler | Son eklenen malzemenin ilk geri alınması (LIFO) |
 | Circular Queue (dairesel kuyruk) | `DaireselKuyruk<T>` | Normal müşterilerin sıralanması | İlk gelen müşterinin önce servis edilmesi (FIFO); diziyi kaydırmadan dolaşma |
 | Doubly Linked List (çift bağlı liste) | `CiftBagliTarifListesi`, `TarifDugumu` | Tarif kitabının sayfaları | Önceki ve sonraki sayfalara doğrudan referansla geçiş |
@@ -26,6 +26,31 @@ Başarılı teslimatlar 10 altın kazandırır; yanlış iksirde müşteri ödem
 | Priority Queue / Min-Heap (öncelik kuyruğu) | `OncelikKuyrugu<T>` | Acil müşterilerin seçimi | En küçük öncelik sayısına sahip müşteriyi önce seçme; eşit öncelikte geliş sırasını koruma |
 
 Temel koleksiyonlar hazır C# koleksiyonları yerine diziler ve düğüm bağlantıları kullanılarak yazılmıştır. Normal müşterilerin döngüsünde dairesel kuyruk, acil müşteriler için ise ayrı bir minimum yığın bulunur.
+
+## Yazılım mimarisi
+
+Assembly bağımlılıkları aşağıya doğrudur:
+
+```text
+OyunRuntime (Unity, MonoBehaviour, ScriptableObject, UI)
+    ↓
+Simulasyon (saf C# oyun mantığı)
+    ↓
+VeriYapilari (saf C# koleksiyonları)
+```
+
+`VeriYapilari` ve `Simulasyon` assembly'lerinde **No Engine References** etkindir. `EnvanterModeli<T>`, `KazanModeli<T>`, `HavanModeli<T>`, `IksirSimulasyonu` ve `MusteriSimulasyonu` oyun kurallarını ve çalışma zamanı durumunu yönetir. MonoBehaviour yöneticileri bu sınıfları çağırır; kullanıcı girdisi, görsel güncellemeler, Unity nesneleri, animasyonlar ve yaşam döngüsü bağlantılarını yönetir.
+
+### Veriye dayalı tasarım (ScriptableObject)
+
+`Assets/Resources/PotionPlease` altında tarif, malzeme ve müşteri tanımları ayrı ScriptableObject varlıkları olarak tutulur:
+
+- `TarifTanimi`: tarif kimliği, malzemeler, işlem sırası, görsel ve açıklama.
+- `MalzemeTanimi`: malzeme kimliği, görünen ad ve envanter görseli.
+- `MusteriTanimi`: talep edilen tarif, öncelik, görsel indeksi ve replikler.
+- `OyunVerileri`: dört tarif, temel malzeme tanımları, dört normal ve iki acil müşteri tanımını bir araya getirir.
+
+Tarif verileri oyunun başlangıcında çift bağlı listeye ve tek bağlı işlem listelerine aktarılır. Müşteri tanımlarından bağımsız çalışma zamanı nesneleri oluşturulur. ScriptableObject varlıkları oynanış sırasında değiştirilmeyen paylaşılan tanımlardır; para, aktif müşteri, yığın içeriği ve iksir işlemleri simülasyon nesnelerinde saklanır.
 
 ## Big-O karmaşıklık analizi
 
@@ -102,14 +127,15 @@ Alan karmaşıklığı: O(kapasite); dizi iki katına çıkarılır ve otomatik 
 Unity Test Runner üzerinden testler çalıştırılabilir:
 
 - **EditMode:** 35 veri yapısı testi (boş koleksiyon, kapasite büyütme, dairesel indeks geçişi, LIFO/FIFO, düğüm bağlantıları, eşit öncelik ve sınır durumları).
+- **Saf C# simülasyon testleri:** 7 test; envanter sınırları, malzeme kaybetmeden geri alma, tekrar eden malzeme eşleşmesi, havan durumu, iksir doğrulama ve müşteri önceliği/ödeme kontrolü.
 - **BannedApiTests:** 3 kaynak kodu denetim testi. `Assets/Script` altında yasaklı hazır koleksiyon ve sıralama çağrı kalıpları aranır. Bu bir kaynak düzeyi taramasıdır, tam kapsamlı bir C# derleyici analizi değildir.
 - **PlayMode:** 11 oyun mekaniği testi. Oda geçişleri, envanter, fiziksel bırakma alanı, kazan, havan, iksir üretimi, ateş ve müşteri tepkileri geçici test nesneleriyle denetlenir.
 
-Toplam **49 test** tanımlıdır. Testleri çalıştırmak için Unity'de Test Runner penceresinden ilgili sekmede Run All seçilir.
+Toplam **56 test** tanımlıdır: 45 EditMode (35 koleksiyon + 7 simülasyon + 3 yasak API) ve 11 PlayMode. Son yerel Unity Test Runner çalıştırmasının başarılı olduğu proje geliştiricisi tarafından doğrulanmıştır. Testleri çalıştırmak için Unity'de Test Runner penceresinden ilgili sekmede Run All seçilir.
 
 ## Performans ölçümü
 
-Unity Profiler ile Editor Play Mode içinde örnek oynanış kaydedilmiştir:
+Unity Profiler ile Editor Play Mode içinde, mimari düzenlemeden önce örnek oynanış kaydedilmiştir:
 
 | Ölçüm | Sonuç |
 |---|---:|
@@ -123,7 +149,21 @@ Unity Profiler ile Editor Play Mode içinde örnek oynanış kaydedilmiştir:
 | Seçilen örnek karede GC Alloc | 80 B |
 | Seçilen örnek karede GC Collect | 0,000 ms |
 
-Hedef 60 FPS için kare süresi bütçesi yaklaşık 16,67 ms'dir. Bu ölçümler Editor ortamından alınmıştır ve tüm oyun süresinde veya bağımsız build'de sıfır bellek tahsisi olduğunu kanıtlamaz. Veri yapılarının kapasite büyümesi ve kullanıcı eylemleri sırasında gerekli tahsislerle her karede yapılan tahsisler ayrı değerlendirilmelidir.
+Mimari ve ScriptableObject düzenlemesinden sonraki yeni Profiler kaydında seçilen **42.164. kare** (son kare numarası 43.506):
+
+| Ölçüm | Önceki örnek kare | Son örnek kare |
+|---|---:|---:|
+| CPU Active Time | 2,544 ms | 1,702 ms |
+| GPU Time | 2,264 ms | 1,751 ms |
+| GC Alloc | 80 B | 80 B |
+| Tahsis sayısı (GC allocations) | 2 | 2 |
+| GC Collect | 0,000 ms | 0,000 ms |
+
+Hedef 60 FPS için kare süresi bütçesi yaklaşık 16,67 ms'dir. Bu iki farklı örnek kare tek başına optimizasyonun nedensel bir kanıtı değildir. Ölçümler Editor ortamından alınmıştır ve tüm oyun süresinde veya bağımsız build'de sıfır bellek tahsisi olduğunu kanıtlamaz.
+
+### Zero-GC hedefi
+
+Güncel oyun scriptlerinde Update, LateUpdate veya FixedUpdate döngüsü bulunmamaktadır. Sürükleme ve animasyonun her kare çalışan bölümlerinde doğrudan yeni nesne oluşturma, LINQ veya string birleştirme yapılmamaktadır. Oyun olaylarında (malzeme ezme, tarif oluşturma, müşteriyi değiştirme) gereken tahsisler ve gerektiğinde büyüyen koleksiyonların tahsisleri her karede yapılan işlemlerden ayrıdır. Seçilen karelerdeki 80 B tahsis için Profiler'ın gösterdiği başlıca kaynaklar Unity'nin kendi render/deformasyon sistemleridir; tüm oyunda mutlak sıfır GC doğrulanmış değildir.
 
 ## Tasarım kapsamı
 
