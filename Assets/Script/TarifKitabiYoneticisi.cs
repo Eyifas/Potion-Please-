@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.UI;
 using TMPro;
 
 public class TarifKitabiYoneticisi : MonoBehaviour
@@ -9,6 +10,14 @@ public class TarifKitabiYoneticisi : MonoBehaviour
     public TMP_Text tarifBasligi;
     public TMP_Text tarifMalzemeleri;
     public TMP_Text tarifIslemleri;
+    public TMP_Text tarifAciklamasi;
+
+    public Image tarifIksirGorseli;
+
+    public Sprite gorunmezlikIksiri;
+    public Sprite lanetCozucuIksir;
+    public Sprite uykuIksiri;
+    public Sprite saglikIksiri;
 
     private CiftBagliTarifListesi tarifler =
         new CiftBagliTarifListesi();
@@ -128,18 +137,23 @@ public class TarifKitabiYoneticisi : MonoBehaviour
             return;
         }
 
-        tarifBasligi.text = aktifTarif.tarifAdi;
+        if (tarifBasligi != null)
+        {
+            tarifBasligi.text =
+                IksirAdiIngilizce(aktifTarif.tarifAdi);
+        }
 
         if (tarifMalzemeleri != null)
         {
-            string malzemeMetni = "Malzemeler\n\n";
+            string malzemeMetni = "Ingredients\n\n";
 
             for (int i = 0;
                  i < aktifTarif.gerekliMalzemeler.Length;
                  i++)
             {
                 malzemeMetni += "- " +
-                    aktifTarif.gerekliMalzemeler[i] + "\n";
+                    MalzemeAdiIngilizce(
+                        aktifTarif.gerekliMalzemeler[i]) + "\n";
             }
 
             tarifMalzemeleri.text = malzemeMetni;
@@ -147,35 +161,173 @@ public class TarifKitabiYoneticisi : MonoBehaviour
 
         if (tarifIslemleri != null)
         {
-            string islemMetni = "Hazırlanışı\n\n";
+            string islemMetni = "Preparation\n\n";
 
             IksirAdimlari adim = aktifTarif.ilkAdim;
 
-            if (adim != null && adim.islemAdi == "Ezme")
-            {
-                islemMetni +=
-                    "Malzemeleri havana yerleştir.\n\n";
-            }
-            else
-            {
-                islemMetni +=
-                    "Malzemeleri kazana yerleştir.\n\n";
-            }
-
             int adimSayisi = 1;
 
-            while (adim != null)
+            if (adim == null || adim.islemAdi != "Ezme")
             {
-                islemMetni += adimSayisi + ". " +
-                    adim.islemAdi + "\n";
+                islemMetni += adimSayisi +
+                    ". Place all ingredients in the cauldron.\n\n";
 
-                adim = adim.sonraki;
                 adimSayisi++;
             }
 
-            islemMetni += adimSayisi + ". Şişele";
+            while (adim != null)
+            {
+                switch (adim.islemAdi)
+                {
+                    case "Ezme":
+                        islemMetni += adimSayisi +
+                            ". Place all ingredients in the mortar.\n\n";
+
+                        adimSayisi++;
+
+                        islemMetni += adimSayisi +
+                            ". Crush the ingredients with the pestle.\n\n";
+
+                        adimSayisi++;
+
+                        islemMetni += adimSayisi +
+                            ". Collect the powder and drag it into the cauldron.\n\n";
+                        break;
+
+                    case "Karistirma":
+                        islemMetni += adimSayisi +
+                            ". Stir the mixture with the spoon.\n\n";
+                        break;
+
+                    case "Kaynatma":
+                        islemMetni += adimSayisi +
+                            ". Light the fire and boil the mixture.\n\n";
+                        break;
+                }
+
+                adimSayisi++;
+                adim = adim.sonraki;
+            }
+
+            islemMetni += adimSayisi +
+                ". Bottle the finished potion.";
 
             tarifIslemleri.text = islemMetni;
+        }
+
+        IksirGorseliniGuncelle();
+    }
+
+    public static string IksirAdiIngilizce(string ad)
+    {
+        switch (ad)
+        {
+            case "Gorunmezlik Iksiri":
+                return "Invisibility Potion";
+
+            case "Lanet Cozucu Iksir":
+                return "Curse-Breaking Potion";
+
+            case "Uyku Iksiri":
+                return "Sleep Potion";
+
+            case "Saglik Iksiri":
+                return "Healing Potion";
+
+            case "Hatali Iksir":
+                return "Failed Potion";
+
+            default:
+                return ad;
+        }
+    }
+
+    public static string MalzemeAdiIngilizce(string ad)
+    {
+        switch (ad)
+        {
+            case "Gece Zambagi":
+                return "Night Lily";
+
+            case "Karga Tuyu":
+                return "Raven Feather";
+
+            case "Peri Tozu":
+                return "Fairy Dust";
+
+            case "Kaya Tuzu":
+                return "Rock Salt";
+
+            case "Ejderha Pulu":
+                return "Dragon Scale";
+
+            case "Lavanta":
+                return "Lavender";
+
+            case "Mantar":
+                return "Mushroom";
+
+            case "Sifali Ot":
+                return "Healing Herb";
+
+            default:
+                return ad;
+        }
+    }
+
+    private void IksirGorseliniGuncelle()
+    {
+        Sprite gorsel = null;
+        string aciklama = "";
+
+        switch (aktifTarif.tarifAdi)
+        {
+            case "Gorunmezlik Iksiri":
+
+                gorsel = gorunmezlikIksiri;
+
+                aciklama =
+                    "Perfect for avoiding awkward conversations.";
+
+                break;
+
+            case "Lanet Cozucu Iksir":
+
+                gorsel = lanetCozucuIksir;
+
+                aciklama =
+                    "Because not every curse is a family tradition.";
+
+                break;
+
+            case "Uyku Iksiri":
+
+                gorsel = uykuIksiri;
+
+                aciklama =
+                    "Even creatures of the night need their beauty sleep.";
+
+                break;
+
+            case "Saglik Iksiri":
+
+                gorsel = saglikIksiri;
+
+                aciklama =
+                    "For wounds, bruises and unfortunate full moons.";
+
+                break;
+        }
+
+        if (tarifIksirGorseli != null)
+        {
+            tarifIksirGorseli.sprite = gorsel;
+            tarifIksirGorseli.enabled = gorsel != null;
+        }
+
+        if (tarifAciklamasi != null)
+        {
+            tarifAciklamasi.text = aciklama;
         }
     }
 }
