@@ -1,0 +1,1042 @@
+fileFormatVersion: 2
+guid: 23a839b5030db49b090c9cd3a9efd662
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7480720440612584148
+    second: "Koyu Zeminde Mor Bitki Kar\u0131s\u0327\u0131m\u0131_0"
+  - first:
+      213: 2694929079072554958
+    second: "Koyu Zeminde Mor Bitki Kar\u0131s\u0327\u0131m\u0131_1"
+  - first:
+      213: 4933358791738684179
+    second: "Koyu Zeminde Mor Bitki Kar\u0131s\u0327\u0131m\u0131_2"
+  - first:
+      213: 7745283095536567750
+    second: "Koyu Zeminde Mor Bitki Kar\u0131s\u0327\u0131m\u0131_3"
+  - first:
+      213: -4310658017951139694
+    second: "Koyu Zeminde Mor Bitki Kar\u0131s\u0327\u0131m\u0131_4"
+  - first:
+      213: 1833310134155587385
+    second: "Koyu Zeminde Mor Bitki Kar\u0131s\u0327\u0131m\u0131_5"
+  - first:
+      213: 6740997576048766853
+    second: "Koyu Zeminde Mor Bitki Kar\u0131s\u0327\u0131m\u0131_6"
+  - first:
+      213: 7705791855736886200
+    second: "Koyu Zeminde Mor Bitki Kar\u0131s\u0327\u0131m\u0131_7"
+  - first:
+      213: 406624941806636622
+    second: "Koyu Zeminde Mor Bitki Kar\u0131s\u0327\u0131m\u0131_8"
+  - first:
+      213: -4846737119545937942
+    second: "Koyu Zeminde Mor Bitki Kar\u0131s\u0327\u0131m\u0131_9"
+  - first:
+      213: -5718155928873250578
+    second: "Koyu Zeminde Mor Bitki Kar\u0131s\u0327\u0131m\u0131_10"
+  - first:
+      213: 6414929841104335391
+    second: "Koyu Zeminde Mor Bitki Kar\u0131s\u0327\u0131m\u0131_11"
+  - first:
+      213: 6464636849372387283
+    second: "Koyu Zeminde Mor Bitki Kar\u0131s\u0327\u0131m\u0131_12"
+  - first:
+      213: 2088057184061375364
+    second: "Koyu Zeminde Mor Bitki Kar\u0131s\u0327\u0131m\u0131_13"
+  - first:
+      213: -3001015429745000285
+    second: "Koyu Zeminde Mor Bitki Kar\u0131s\u0327\u0131m\u0131_14"
+  - first:
+      213: 4514399489095673656
+    second: "Koyu Zeminde Mor Bitki Kar\u0131s\u0327\u0131m\u0131_15"
+  - first:
+      213: -5812434775537209322
+    second: "Koyu Zeminde Mor Bitki Kar\u0131s\u0327\u0131m\u0131_16"
+  - first:
+      213: -2477263452971309308
+    second: "Koyu Zeminde Mor Bitki Kar\u0131s\u0327\u0131m\u0131_17"
+  - first:
+      213: -8533306691608768608
+    second: "Koyu Zeminde Mor Bitki Kar\u0131s\u0327\u0131m\u0131_18"
+  - first:
+      213: 7868233882619759020
+    second: "Koyu Zeminde Mor Bitki Kar\u0131s\u0327\u0131m\u0131_19"
+  - first:
+      213: -539303903669002673
+    second: "Koyu Zeminde Mor Bitki Kar\u0131s\u0327\u0131m\u0131_20"
+  - first:
+      213: 3883165088041331180
+    second: "Koyu Zeminde Mor Bitki Kar\u0131s\u0327\u0131m\u0131_21"
+  - first:
+      213: -313333488472186003
+    second: "Koyu Zeminde Mor Bitki Kar\u0131s\u0327\u0131m\u0131_22"
+  - first:
+      213: -5753422470429070472
+    second: "Koyu Zeminde Mor Bitki Kar\u0131s\u0327\u0131m\u0131_23"
+  - first:
+      213: -5671091594020872043
+    second: "Koyu Zeminde Mor Bitki Kar\u0131s\u0327\u0131m\u0131_24"
+  - first:
+      213: -9211444259349446969
+    second: "Koyu Zeminde Mor Bitki Kar\u0131s\u0327\u0131m\u0131_25"
+  - first:
+      213: -7654442505962817138
+    second: "Koyu Zeminde Mor Bitki Kar\u0131s\u0327\u0131m\u0131_26"
+  - first:
+      213: 4220174073232299029
+    second: "Koyu Zeminde Mor Bitki Kar\u0131s\u0327\u0131m\u0131_27"
+  - first:
+      213: 6597959186073813134
+    second: "Koyu Zeminde Mor Bitki Kar\u0131s\u0327\u0131m\u0131_28"
+  - first:
+      213: -749815706443137538
+    second: "Koyu Zeminde Mor Bitki Kar\u0131s\u0327\u0131m\u0131_29"
+  - first:
+      213: -919321458760492829
+    second: "Koyu Zeminde Mor Bitki Kar\u0131s\u0327\u0131m\u0131_30"
+  - first:
+      213: 8916394322362999255
+    second: "Koyu Zeminde Mor Bitki Kar\u0131s\u0327\u0131m\u0131_31"
+  - first:
+      213: -3989872590270332014
+    second: "Koyu Zeminde Mor Bitki Kar\u0131s\u0327\u0131m\u0131_32"
+  - first:
+      213: 1120621314522820717
+    second: "Koyu Zeminde Mor Bitki Kar\u0131s\u0327\u0131m\u0131_33"
+  - first:
+      213: -6422180680576160609
+    second: "Koyu Zeminde Mor Bitki Kar\u0131s\u0327\u0131m\u0131_34"
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "Koyu Zeminde Mor Bitki Kar\u0131s\u0327\u0131m\u0131_0"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1305
+        height: 992
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4da77be2b9bd0d760800000000000000
+      internalID: 7480720440612584148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Koyu Zeminde Mor Bitki Kar\u0131s\u0327\u0131m\u0131_1"
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 937
+        width: 95
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecf7df418bf466520800000000000000
+      internalID: 2694929079072554958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Koyu Zeminde Mor Bitki Kar\u0131s\u0327\u0131m\u0131_2"
+      rect:
+        serializedVersion: 2
+        x: 722
+        y: 919
+        width: 327
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 313722bdeafc67440800000000000000
+      internalID: 4933358791738684179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Koyu Zeminde Mor Bitki Kar\u0131s\u0327\u0131m\u0131_3"
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 39
+        width: 289
+        height: 965
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c58b4a60f5cc7b60800000000000000
+      internalID: 7745283095536567750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Koyu Zeminde Mor Bitki Kar\u0131s\u0327\u0131m\u0131_4"
+      rect:
+        serializedVersion: 2
+        x: 1412
+        y: 255
+        width: 111
+        height: 739
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29835db1f577d24c0800000000000000
+      internalID: -4310658017951139694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Koyu Zeminde Mor Bitki Kar\u0131s\u0327\u0131m\u0131_5"
+      rect:
+        serializedVersion: 2
+        x: 581
+        y: 849
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93fa77d8ad9317910800000000000000
+      internalID: 1833310134155587385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Koyu Zeminde Mor Bitki Kar\u0131s\u0327\u0131m\u0131_6"
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 855
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58fe7208495dc8d50800000000000000
+      internalID: 6740997576048766853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Koyu Zeminde Mor Bitki Kar\u0131s\u0327\u0131m\u0131_7"
+      rect:
+        serializedVersion: 2
+        x: 1124
+        y: 786
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b39b42add870fa60800000000000000
+      internalID: 7705791855736886200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Koyu Zeminde Mor Bitki Kar\u0131s\u0327\u0131m\u0131_8"
+      rect:
+        serializedVersion: 2
+        x: 1134
+        y: 799
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4ec23dea3f94a500800000000000000
+      internalID: 406624941806636622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Koyu Zeminde Mor Bitki Kar\u0131s\u0327\u0131m\u0131_9"
+      rect:
+        serializedVersion: 2
+        x: 728
+        y: 775
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aefa3c5d44eecbcb0800000000000000
+      internalID: -4846737119545937942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Koyu Zeminde Mor Bitki Kar\u0131s\u0327\u0131m\u0131_10"
+      rect:
+        serializedVersion: 2
+        x: 734
+        y: 774
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee057319a7705a0b0800000000000000
+      internalID: -5718155928873250578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Koyu Zeminde Mor Bitki Kar\u0131s\u0327\u0131m\u0131_11"
+      rect:
+        serializedVersion: 2
+        x: 1424
+        y: 743
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f12b316e3b8660950800000000000000
+      internalID: 6414929841104335391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Koyu Zeminde Mor Bitki Kar\u0131s\u0327\u0131m\u0131_12"
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 727
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d7ddb0a6f007b950800000000000000
+      internalID: 6464636849372387283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Koyu Zeminde Mor Bitki Kar\u0131s\u0327\u0131m\u0131_13"
+      rect:
+        serializedVersion: 2
+        x: 1376
+        y: 607
+        width: 19
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4834ea622f44afc10800000000000000
+      internalID: 2088057184061375364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Koyu Zeminde Mor Bitki Kar\u0131s\u0327\u0131m\u0131_14"
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 567
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a04590ed504a56d0800000000000000
+      internalID: -3001015429745000285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Koyu Zeminde Mor Bitki Kar\u0131s\u0327\u0131m\u0131_15"
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 568
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 837a0c1ca6e56ae30800000000000000
+      internalID: 4514399489095673656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Koyu Zeminde Mor Bitki Kar\u0131s\u0327\u0131m\u0131_16"
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 543
+        width: 11
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6103af30e55165fa0800000000000000
+      internalID: -5812434775537209322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Koyu Zeminde Mor Bitki Kar\u0131s\u0327\u0131m\u0131_17"
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 494
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 407669eb30efe9dd0800000000000000
+      internalID: -2477263452971309308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Koyu Zeminde Mor Bitki Kar\u0131s\u0327\u0131m\u0131_18"
+      rect:
+        serializedVersion: 2
+        x: 238
+        y: 487
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0af023f76ca939980800000000000000
+      internalID: -8533306691608768608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Koyu Zeminde Mor Bitki Kar\u0131s\u0327\u0131m\u0131_19"
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 495
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca94e3f4705913d60800000000000000
+      internalID: 7868233882619759020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Koyu Zeminde Mor Bitki Kar\u0131s\u0327\u0131m\u0131_20"
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 485
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4ed3dbf4f10488f0800000000000000
+      internalID: -539303903669002673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Koyu Zeminde Mor Bitki Kar\u0131s\u0327\u0131m\u0131_21"
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 357
+        width: 27
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce9e6ecd216c3e530800000000000000
+      internalID: 3883165088041331180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Koyu Zeminde Mor Bitki Kar\u0131s\u0327\u0131m\u0131_22"
+      rect:
+        serializedVersion: 2
+        x: 302
+        y: 357
+        width: 27
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d63a1633ad0d6abf0800000000000000
+      internalID: -313333488472186003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Koyu Zeminde Mor Bitki Kar\u0131s\u0327\u0131m\u0131_23"
+      rect:
+        serializedVersion: 2
+        x: 1211
+        y: 355
+        width: 60
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87b235ffebcb720b0800000000000000
+      internalID: -5753422470429070472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Koyu Zeminde Mor Bitki Kar\u0131s\u0327\u0131m\u0131_24"
+      rect:
+        serializedVersion: 2
+        x: 1278
+        y: 343
+        width: 17
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 590aea1fd3c3c41b0800000000000000
+      internalID: -5671091594020872043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Koyu Zeminde Mor Bitki Kar\u0131s\u0327\u0131m\u0131_25"
+      rect:
+        serializedVersion: 2
+        x: 1270
+        y: 319
+        width: 6
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ce3a2d10406a2080800000000000000
+      internalID: -9211444259349446969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Koyu Zeminde Mor Bitki Kar\u0131s\u0327\u0131m\u0131_26"
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 289
+        width: 13
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e897f668815f5c590800000000000000
+      internalID: -7654442505962817138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Koyu Zeminde Mor Bitki Kar\u0131s\u0327\u0131m\u0131_27"
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 302
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 514135dc5f1119a30800000000000000
+      internalID: 4220174073232299029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Koyu Zeminde Mor Bitki Kar\u0131s\u0327\u0131m\u0131_28"
+      rect:
+        serializedVersion: 2
+        x: 1278
+        y: 285
+        width: 9
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8084781ce8a09b50800000000000000
+      internalID: 6597959186073813134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Koyu Zeminde Mor Bitki Kar\u0131s\u0327\u0131m\u0131_29"
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 273
+        width: 25
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efdb272769e1895f0800000000000000
+      internalID: -749815706443137538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Koyu Zeminde Mor Bitki Kar\u0131s\u0327\u0131m\u0131_30"
+      rect:
+        serializedVersion: 2
+        x: 286
+        y: 247
+        width: 21
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e8df28010aed33f0800000000000000
+      internalID: -919321458760492829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Koyu Zeminde Mor Bitki Kar\u0131s\u0327\u0131m\u0131_31"
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 247
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d1a1c525656dbb70800000000000000
+      internalID: 8916394322362999255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Koyu Zeminde Mor Bitki Kar\u0131s\u0327\u0131m\u0131_32"
+      rect:
+        serializedVersion: 2
+        x: 650
+        y: 52
+        width: 21
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2938ed5b40021a8c0800000000000000
+      internalID: -3989872590270332014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Koyu Zeminde Mor Bitki Kar\u0131s\u0327\u0131m\u0131_33"
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 23
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d603dd3f52f3d8f00800000000000000
+      internalID: 1120621314522820717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Koyu Zeminde Mor Bitki Kar\u0131s\u0327\u0131m\u0131_34"
+      rect:
+        serializedVersion: 2
+        x: 534
+        y: 23
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9ca1ea72b4dfd6a0800000000000000
+      internalID: -6422180680576160609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      "Koyu Zeminde Mor Bitki Kar\u0131s\u0327\u0131m\u0131_0": 7480720440612584148
+      "Koyu Zeminde Mor Bitki Kar\u0131s\u0327\u0131m\u0131_1": 2694929079072554958
+      "Koyu Zeminde Mor Bitki Kar\u0131s\u0327\u0131m\u0131_10": -5718155928873250578
+      "Koyu Zeminde Mor Bitki Kar\u0131s\u0327\u0131m\u0131_11": 6414929841104335391
+      "Koyu Zeminde Mor Bitki Kar\u0131s\u0327\u0131m\u0131_12": 6464636849372387283
+      "Koyu Zeminde Mor Bitki Kar\u0131s\u0327\u0131m\u0131_13": 2088057184061375364
+      "Koyu Zeminde Mor Bitki Kar\u0131s\u0327\u0131m\u0131_14": -3001015429745000285
+      "Koyu Zeminde Mor Bitki Kar\u0131s\u0327\u0131m\u0131_15": 4514399489095673656
+      "Koyu Zeminde Mor Bitki Kar\u0131s\u0327\u0131m\u0131_16": -5812434775537209322
+      "Koyu Zeminde Mor Bitki Kar\u0131s\u0327\u0131m\u0131_17": -2477263452971309308
+      "Koyu Zeminde Mor Bitki Kar\u0131s\u0327\u0131m\u0131_18": -8533306691608768608
+      "Koyu Zeminde Mor Bitki Kar\u0131s\u0327\u0131m\u0131_19": 7868233882619759020
+      "Koyu Zeminde Mor Bitki Kar\u0131s\u0327\u0131m\u0131_2": 4933358791738684179
+      "Koyu Zeminde Mor Bitki Kar\u0131s\u0327\u0131m\u0131_20": -539303903669002673
+      "Koyu Zeminde Mor Bitki Kar\u0131s\u0327\u0131m\u0131_21": 3883165088041331180
+      "Koyu Zeminde Mor Bitki Kar\u0131s\u0327\u0131m\u0131_22": -313333488472186003
+      "Koyu Zeminde Mor Bitki Kar\u0131s\u0327\u0131m\u0131_23": -5753422470429070472
+      "Koyu Zeminde Mor Bitki Kar\u0131s\u0327\u0131m\u0131_24": -5671091594020872043
+      "Koyu Zeminde Mor Bitki Kar\u0131s\u0327\u0131m\u0131_25": -9211444259349446969
+      "Koyu Zeminde Mor Bitki Kar\u0131s\u0327\u0131m\u0131_26": -7654442505962817138
+      "Koyu Zeminde Mor Bitki Kar\u0131s\u0327\u0131m\u0131_27": 4220174073232299029
+      "Koyu Zeminde Mor Bitki Kar\u0131s\u0327\u0131m\u0131_28": 6597959186073813134
+      "Koyu Zeminde Mor Bitki Kar\u0131s\u0327\u0131m\u0131_29": -749815706443137538
+      "Koyu Zeminde Mor Bitki Kar\u0131s\u0327\u0131m\u0131_3": 7745283095536567750
+      "Koyu Zeminde Mor Bitki Kar\u0131s\u0327\u0131m\u0131_30": -919321458760492829
+      "Koyu Zeminde Mor Bitki Kar\u0131s\u0327\u0131m\u0131_31": 8916394322362999255
+      "Koyu Zeminde Mor Bitki Kar\u0131s\u0327\u0131m\u0131_32": -3989872590270332014
+      "Koyu Zeminde Mor Bitki Kar\u0131s\u0327\u0131m\u0131_33": 1120621314522820717
+      "Koyu Zeminde Mor Bitki Kar\u0131s\u0327\u0131m\u0131_34": -6422180680576160609
+      "Koyu Zeminde Mor Bitki Kar\u0131s\u0327\u0131m\u0131_4": -4310658017951139694
+      "Koyu Zeminde Mor Bitki Kar\u0131s\u0327\u0131m\u0131_5": 1833310134155587385
+      "Koyu Zeminde Mor Bitki Kar\u0131s\u0327\u0131m\u0131_6": 6740997576048766853
+      "Koyu Zeminde Mor Bitki Kar\u0131s\u0327\u0131m\u0131_7": 7705791855736886200
+      "Koyu Zeminde Mor Bitki Kar\u0131s\u0327\u0131m\u0131_8": 406624941806636622
+      "Koyu Zeminde Mor Bitki Kar\u0131s\u0327\u0131m\u0131_9": -4846737119545937942
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

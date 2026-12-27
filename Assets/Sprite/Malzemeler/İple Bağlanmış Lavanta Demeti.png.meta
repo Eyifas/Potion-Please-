@@ -1,0 +1,366 @@
+fileFormatVersion: 2
+guid: 31022a5258f804c74b31116e5c90d699
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6111471828180852030
+    second: "I\u0307ple Bag\u0306lanm\u0131s\u0327 Lavanta Demeti_0"
+  - first:
+      213: -8573548814319852651
+    second: "I\u0307ple Bag\u0306lanm\u0131s\u0327 Lavanta Demeti_1"
+  - first:
+      213: 6116374788190258453
+    second: "I\u0307ple Bag\u0306lanm\u0131s\u0327 Lavanta Demeti_2"
+  - first:
+      213: 3074899075707863695
+    second: "I\u0307ple Bag\u0306lanm\u0131s\u0327 Lavanta Demeti_3"
+  - first:
+      213: 6759470394301653140
+    second: "I\u0307ple Bag\u0306lanm\u0131s\u0327 Lavanta Demeti_4"
+  - first:
+      213: -2243585991699647330
+    second: "I\u0307ple Bag\u0306lanm\u0131s\u0327 Lavanta Demeti_5"
+  - first:
+      213: -3944090344204130311
+    second: "I\u0307ple Bag\u0306lanm\u0131s\u0327 Lavanta Demeti_6"
+  - first:
+      213: 1056493335904974689
+    second: "I\u0307ple Bag\u0306lanm\u0131s\u0327 Lavanta Demeti_7"
+  - first:
+      213: 8778765689388506865
+    second: "I\u0307ple Bag\u0306lanm\u0131s\u0327 Lavanta Demeti_8"
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "I\u0307ple Bag\u0306lanm\u0131s\u0327 Lavanta Demeti_0"
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 23
+        width: 1467
+        height: 972
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3dd68d6f3f40d450800000000000000
+      internalID: 6111471828180852030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "I\u0307ple Bag\u0306lanm\u0131s\u0327 Lavanta Demeti_1"
+      rect:
+        serializedVersion: 2
+        x: 770
+        y: 981
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5936ef927c2a40980800000000000000
+      internalID: -8573548814319852651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "I\u0307ple Bag\u0306lanm\u0131s\u0327 Lavanta Demeti_2"
+      rect:
+        serializedVersion: 2
+        x: 1032
+        y: 983
+        width: 39
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5154c33c67ab1e450800000000000000
+      internalID: 6116374788190258453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "I\u0307ple Bag\u0306lanm\u0131s\u0327 Lavanta Demeti_3"
+      rect:
+        serializedVersion: 2
+        x: 1070
+        y: 980
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f828eb7fa6c3caa20800000000000000
+      internalID: 3074899075707863695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "I\u0307ple Bag\u0306lanm\u0131s\u0327 Lavanta Demeti_4"
+      rect:
+        serializedVersion: 2
+        x: 1128
+        y: 814
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 490ae1aa2867ecd50800000000000000
+      internalID: 6759470394301653140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "I\u0307ple Bag\u0306lanm\u0131s\u0327 Lavanta Demeti_5"
+      rect:
+        serializedVersion: 2
+        x: 1118
+        y: 609
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9433b57d6e2dd0e0800000000000000
+      internalID: -2243585991699647330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "I\u0307ple Bag\u0306lanm\u0131s\u0327 Lavanta Demeti_6"
+      rect:
+        serializedVersion: 2
+        x: 1134
+        y: 621
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f72aa78ab6c349c0800000000000000
+      internalID: -3944090344204130311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "I\u0307ple Bag\u0306lanm\u0131s\u0327 Lavanta Demeti_7"
+      rect:
+        serializedVersion: 2
+        x: 1138
+        y: 606
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 167fe2a671b69ae00800000000000000
+      internalID: 1056493335904974689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "I\u0307ple Bag\u0306lanm\u0131s\u0327 Lavanta Demeti_8"
+      rect:
+        serializedVersion: 2
+        x: 1118
+        y: 590
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fe9362f1e074d970800000000000000
+      internalID: 8778765689388506865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      "I\u0307ple Bag\u0306lanm\u0131s\u0327 Lavanta Demeti_0": 6111471828180852030
+      "I\u0307ple Bag\u0306lanm\u0131s\u0327 Lavanta Demeti_1": -8573548814319852651
+      "I\u0307ple Bag\u0306lanm\u0131s\u0327 Lavanta Demeti_2": 6116374788190258453
+      "I\u0307ple Bag\u0306lanm\u0131s\u0327 Lavanta Demeti_3": 3074899075707863695
+      "I\u0307ple Bag\u0306lanm\u0131s\u0327 Lavanta Demeti_4": 6759470394301653140
+      "I\u0307ple Bag\u0306lanm\u0131s\u0327 Lavanta Demeti_5": -2243585991699647330
+      "I\u0307ple Bag\u0306lanm\u0131s\u0327 Lavanta Demeti_6": -3944090344204130311
+      "I\u0307ple Bag\u0306lanm\u0131s\u0327 Lavanta Demeti_7": 1056493335904974689
+      "I\u0307ple Bag\u0306lanm\u0131s\u0327 Lavanta Demeti_8": 8778765689388506865
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,626 @@
+fileFormatVersion: 2
+guid: c9483a6adb768406b88885949964ea96
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -72225468600308449
+    second: "S\u0131cak Is\u0327\u0131kl\u0131 Beyaz Zambak Sand\u0131g\u0306\u0131_0"
+  - first:
+      213: -5285008202905898205
+    second: "S\u0131cak Is\u0327\u0131kl\u0131 Beyaz Zambak Sand\u0131g\u0306\u0131_1"
+  - first:
+      213: 199529444436309315
+    second: "S\u0131cak Is\u0327\u0131kl\u0131 Beyaz Zambak Sand\u0131g\u0306\u0131_2"
+  - first:
+      213: 4220897917322195274
+    second: "S\u0131cak Is\u0327\u0131kl\u0131 Beyaz Zambak Sand\u0131g\u0306\u0131_3"
+  - first:
+      213: -8706241428553844362
+    second: "S\u0131cak Is\u0327\u0131kl\u0131 Beyaz Zambak Sand\u0131g\u0306\u0131_4"
+  - first:
+      213: 8859808135737685116
+    second: "S\u0131cak Is\u0327\u0131kl\u0131 Beyaz Zambak Sand\u0131g\u0306\u0131_5"
+  - first:
+      213: -3741862437508960009
+    second: "S\u0131cak Is\u0327\u0131kl\u0131 Beyaz Zambak Sand\u0131g\u0306\u0131_6"
+  - first:
+      213: -1877946022845626216
+    second: "S\u0131cak Is\u0327\u0131kl\u0131 Beyaz Zambak Sand\u0131g\u0306\u0131_7"
+  - first:
+      213: 2743064594327204933
+    second: "S\u0131cak Is\u0327\u0131kl\u0131 Beyaz Zambak Sand\u0131g\u0306\u0131_8"
+  - first:
+      213: -7416838252714109928
+    second: "S\u0131cak Is\u0327\u0131kl\u0131 Beyaz Zambak Sand\u0131g\u0306\u0131_9"
+  - first:
+      213: -3289968251101904618
+    second: "S\u0131cak Is\u0327\u0131kl\u0131 Beyaz Zambak Sand\u0131g\u0306\u0131_10"
+  - first:
+      213: -1653796327207946869
+    second: "S\u0131cak Is\u0327\u0131kl\u0131 Beyaz Zambak Sand\u0131g\u0306\u0131_11"
+  - first:
+      213: -1658111003133965887
+    second: "S\u0131cak Is\u0327\u0131kl\u0131 Beyaz Zambak Sand\u0131g\u0306\u0131_12"
+  - first:
+      213: 7715081232238280797
+    second: "S\u0131cak Is\u0327\u0131kl\u0131 Beyaz Zambak Sand\u0131g\u0306\u0131_13"
+  - first:
+      213: 4287697424079291273
+    second: "S\u0131cak Is\u0327\u0131kl\u0131 Beyaz Zambak Sand\u0131g\u0306\u0131_14"
+  - first:
+      213: 5254878424668455250
+    second: "S\u0131cak Is\u0327\u0131kl\u0131 Beyaz Zambak Sand\u0131g\u0306\u0131_15"
+  - first:
+      213: 8740273563939246438
+    second: "S\u0131cak Is\u0327\u0131kl\u0131 Beyaz Zambak Sand\u0131g\u0306\u0131_16"
+  - first:
+      213: -9196822573467192294
+    second: "S\u0131cak Is\u0327\u0131kl\u0131 Beyaz Zambak Sand\u0131g\u0306\u0131_17"
+  - first:
+      213: -3644210913762692396
+    second: "S\u0131cak Is\u0327\u0131kl\u0131 Beyaz Zambak Sand\u0131g\u0306\u0131_18"
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "S\u0131cak Is\u0327\u0131kl\u0131 Beyaz Zambak Sand\u0131g\u0306\u0131_0"
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 962
+        width: 25
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1da758a1576ffef0800000000000000
+      internalID: -72225468600308449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "S\u0131cak Is\u0327\u0131kl\u0131 Beyaz Zambak Sand\u0131g\u0306\u0131_1"
+      rect:
+        serializedVersion: 2
+        x: 642
+        y: 1004
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 323b4c66a01e7a6b0800000000000000
+      internalID: -5285008202905898205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "S\u0131cak Is\u0327\u0131kl\u0131 Beyaz Zambak Sand\u0131g\u0306\u0131_2"
+      rect:
+        serializedVersion: 2
+        x: 650
+        y: 1009
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3457bd9f8fed4c200800000000000000
+      internalID: 199529444436309315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "S\u0131cak Is\u0327\u0131kl\u0131 Beyaz Zambak Sand\u0131g\u0306\u0131_3"
+      rect:
+        serializedVersion: 2
+        x: 650
+        y: 1011
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a41fc23ea44a39a30800000000000000
+      internalID: 4220897917322195274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "S\u0131cak Is\u0327\u0131kl\u0131 Beyaz Zambak Sand\u0131g\u0306\u0131_4"
+      rect:
+        serializedVersion: 2
+        x: 664
+        y: 1012
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67932426c873d2780800000000000000
+      internalID: -8706241428553844362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "S\u0131cak Is\u0327\u0131kl\u0131 Beyaz Zambak Sand\u0131g\u0306\u0131_5"
+      rect:
+        serializedVersion: 2
+        x: 766
+        y: 945
+        width: 45
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c74b2c4ee8c54fa70800000000000000
+      internalID: 8859808135737685116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "S\u0131cak Is\u0327\u0131kl\u0131 Beyaz Zambak Sand\u0131g\u0306\u0131_6"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1527
+        height: 1006
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f0b6e530fb321cc0800000000000000
+      internalID: -3741862437508960009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "S\u0131cak Is\u0327\u0131kl\u0131 Beyaz Zambak Sand\u0131g\u0306\u0131_7"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 887
+        width: 121
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 898cde0ca0230f5e0800000000000000
+      internalID: -1877946022845626216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "S\u0131cak Is\u0327\u0131kl\u0131 Beyaz Zambak Sand\u0131g\u0306\u0131_8"
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 967
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 544f2d417b2511620800000000000000
+      internalID: 2743064594327204933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "S\u0131cak Is\u0327\u0131kl\u0131 Beyaz Zambak Sand\u0131g\u0306\u0131_9"
+      rect:
+        serializedVersion: 2
+        x: 1086
+        y: 949
+        width: 17
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 814527eb7e8121990800000000000000
+      internalID: -7416838252714109928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "S\u0131cak Is\u0327\u0131kl\u0131 Beyaz Zambak Sand\u0131g\u0306\u0131_10"
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 927
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61102ce7e4fa752d0800000000000000
+      internalID: -3289968251101904618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "S\u0131cak Is\u0327\u0131kl\u0131 Beyaz Zambak Sand\u0131g\u0306\u0131_11"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 663
+        width: 107
+        height: 163
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b85bce9a0098c09e0800000000000000
+      internalID: -1653796327207946869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "S\u0131cak Is\u0327\u0131kl\u0131 Beyaz Zambak Sand\u0131g\u0306\u0131_12"
+      rect:
+        serializedVersion: 2
+        x: 1256
+        y: 696
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c98804e3d43df8e0800000000000000
+      internalID: -1658111003133965887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "S\u0131cak Is\u0327\u0131kl\u0131 Beyaz Zambak Sand\u0131g\u0306\u0131_13"
+      rect:
+        serializedVersion: 2
+        x: 1258
+        y: 731
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5088d42189711b60800000000000000
+      internalID: 7715081232238280797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "S\u0131cak Is\u0327\u0131kl\u0131 Beyaz Zambak Sand\u0131g\u0306\u0131_14"
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 551
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9838a9a0716f08b30800000000000000
+      internalID: 4287697424079291273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "S\u0131cak Is\u0327\u0131kl\u0131 Beyaz Zambak Sand\u0131g\u0306\u0131_15"
+      rect:
+        serializedVersion: 2
+        x: 1474
+        y: 543
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2514a30f5141de840800000000000000
+      internalID: 5254878424668455250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "S\u0131cak Is\u0327\u0131kl\u0131 Beyaz Zambak Sand\u0131g\u0306\u0131_16"
+      rect:
+        serializedVersion: 2
+        x: 1450
+        y: 247
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 661165a9f70bb4970800000000000000
+      internalID: 8740273563939246438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "S\u0131cak Is\u0327\u0131kl\u0131 Beyaz Zambak Sand\u0131g\u0306\u0131_17"
+      rect:
+        serializedVersion: 2
+        x: 1328
+        y: 23
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a14b136a8925e5080800000000000000
+      internalID: -9196822573467192294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "S\u0131cak Is\u0327\u0131kl\u0131 Beyaz Zambak Sand\u0131g\u0306\u0131_18"
+      rect:
+        serializedVersion: 2
+        x: 1510
+        y: 23
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d2b2965b792d6dc0800000000000000
+      internalID: -3644210913762692396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      "S\u0131cak Is\u0327\u0131kl\u0131 Beyaz Zambak Sand\u0131g\u0306\u0131_0": -72225468600308449
+      "S\u0131cak Is\u0327\u0131kl\u0131 Beyaz Zambak Sand\u0131g\u0306\u0131_1": -5285008202905898205
+      "S\u0131cak Is\u0327\u0131kl\u0131 Beyaz Zambak Sand\u0131g\u0306\u0131_10": -3289968251101904618
+      "S\u0131cak Is\u0327\u0131kl\u0131 Beyaz Zambak Sand\u0131g\u0306\u0131_11": -1653796327207946869
+      "S\u0131cak Is\u0327\u0131kl\u0131 Beyaz Zambak Sand\u0131g\u0306\u0131_12": -1658111003133965887
+      "S\u0131cak Is\u0327\u0131kl\u0131 Beyaz Zambak Sand\u0131g\u0306\u0131_13": 7715081232238280797
+      "S\u0131cak Is\u0327\u0131kl\u0131 Beyaz Zambak Sand\u0131g\u0306\u0131_14": 4287697424079291273
+      "S\u0131cak Is\u0327\u0131kl\u0131 Beyaz Zambak Sand\u0131g\u0306\u0131_15": 5254878424668455250
+      "S\u0131cak Is\u0327\u0131kl\u0131 Beyaz Zambak Sand\u0131g\u0306\u0131_16": 8740273563939246438
+      "S\u0131cak Is\u0327\u0131kl\u0131 Beyaz Zambak Sand\u0131g\u0306\u0131_17": -9196822573467192294
+      "S\u0131cak Is\u0327\u0131kl\u0131 Beyaz Zambak Sand\u0131g\u0306\u0131_18": -3644210913762692396
+      "S\u0131cak Is\u0327\u0131kl\u0131 Beyaz Zambak Sand\u0131g\u0306\u0131_2": 199529444436309315
+      "S\u0131cak Is\u0327\u0131kl\u0131 Beyaz Zambak Sand\u0131g\u0306\u0131_3": 4220897917322195274
+      "S\u0131cak Is\u0327\u0131kl\u0131 Beyaz Zambak Sand\u0131g\u0306\u0131_4": -8706241428553844362
+      "S\u0131cak Is\u0327\u0131kl\u0131 Beyaz Zambak Sand\u0131g\u0306\u0131_5": 8859808135737685116
+      "S\u0131cak Is\u0327\u0131kl\u0131 Beyaz Zambak Sand\u0131g\u0306\u0131_6": -3741862437508960009
+      "S\u0131cak Is\u0327\u0131kl\u0131 Beyaz Zambak Sand\u0131g\u0306\u0131_7": -1877946022845626216
+      "S\u0131cak Is\u0327\u0131kl\u0131 Beyaz Zambak Sand\u0131g\u0306\u0131_8": 2743064594327204933
+      "S\u0131cak Is\u0327\u0131kl\u0131 Beyaz Zambak Sand\u0131g\u0306\u0131_9": -7416838252714109928
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,366 @@
+fileFormatVersion: 2
+guid: 5c044f611ac894ad29e44575f34aba8b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7616918581606270746
+    second: "Siyah Zeminde K\u0131rm\u0131z\u0131 Benekli Mantar_0"
+  - first:
+      213: 5890078430639646859
+    second: "Siyah Zeminde K\u0131rm\u0131z\u0131 Benekli Mantar_1"
+  - first:
+      213: -5819775174825351910
+    second: "Siyah Zeminde K\u0131rm\u0131z\u0131 Benekli Mantar_2"
+  - first:
+      213: 1805152046693098573
+    second: "Siyah Zeminde K\u0131rm\u0131z\u0131 Benekli Mantar_3"
+  - first:
+      213: 8759573145875259616
+    second: "Siyah Zeminde K\u0131rm\u0131z\u0131 Benekli Mantar_4"
+  - first:
+      213: 4126838111091849647
+    second: "Siyah Zeminde K\u0131rm\u0131z\u0131 Benekli Mantar_5"
+  - first:
+      213: 7962770114399368441
+    second: "Siyah Zeminde K\u0131rm\u0131z\u0131 Benekli Mantar_6"
+  - first:
+      213: -6461816122636136438
+    second: "Siyah Zeminde K\u0131rm\u0131z\u0131 Benekli Mantar_7"
+  - first:
+      213: -5043862269817289709
+    second: "Siyah Zeminde K\u0131rm\u0131z\u0131 Benekli Mantar_8"
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "Siyah Zeminde K\u0131rm\u0131z\u0131 Benekli Mantar_0"
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 0
+        width: 269
+        height: 980
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e8394cf7e44b4690800000000000000
+      internalID: -7616918581606270746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Siyah Zeminde K\u0131rm\u0131z\u0131 Benekli Mantar_1"
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 0
+        width: 795
+        height: 1002
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b88677d2023cdb150800000000000000
+      internalID: 5890078430639646859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Siyah Zeminde K\u0131rm\u0131z\u0131 Benekli Mantar_2"
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 847
+        width: 43
+        height: 159
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a15e5ef10510c3fa0800000000000000
+      internalID: -5819775174825351910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Siyah Zeminde K\u0131rm\u0131z\u0131 Benekli Mantar_3"
+      rect:
+        serializedVersion: 2
+        x: 1030
+        y: 99
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4426bce8303d0910800000000000000
+      internalID: 1805152046693098573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Siyah Zeminde K\u0131rm\u0131z\u0131 Benekli Mantar_4"
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 401
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e022ffad51409970800000000000000
+      internalID: 8759573145875259616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Siyah Zeminde K\u0131rm\u0131z\u0131 Benekli Mantar_5"
+      rect:
+        serializedVersion: 2
+        x: 1063
+        y: 705
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa97c29a569754930800000000000000
+      internalID: 4126838111091849647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Siyah Zeminde K\u0131rm\u0131z\u0131 Benekli Mantar_6"
+      rect:
+        serializedVersion: 2
+        x: 1070
+        y: 31
+        width: 449
+        height: 973
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f4fed00b31718e60800000000000000
+      internalID: 7962770114399368441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Siyah Zeminde K\u0131rm\u0131z\u0131 Benekli Mantar_7"
+      rect:
+        serializedVersion: 2
+        x: 1072
+        y: 705
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a00916ef8740356a0800000000000000
+      internalID: -6461816122636136438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Siyah Zeminde K\u0131rm\u0131z\u0131 Benekli Mantar_8"
+      rect:
+        serializedVersion: 2
+        x: 1354
+        y: 34
+        width: 17
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3148b873df9900ab0800000000000000
+      internalID: -5043862269817289709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      "Siyah Zeminde K\u0131rm\u0131z\u0131 Benekli Mantar_0": -7616918581606270746
+      "Siyah Zeminde K\u0131rm\u0131z\u0131 Benekli Mantar_1": 5890078430639646859
+      "Siyah Zeminde K\u0131rm\u0131z\u0131 Benekli Mantar_2": -5819775174825351910
+      "Siyah Zeminde K\u0131rm\u0131z\u0131 Benekli Mantar_3": 1805152046693098573
+      "Siyah Zeminde K\u0131rm\u0131z\u0131 Benekli Mantar_4": 8759573145875259616
+      "Siyah Zeminde K\u0131rm\u0131z\u0131 Benekli Mantar_5": 4126838111091849647
+      "Siyah Zeminde K\u0131rm\u0131z\u0131 Benekli Mantar_6": 7962770114399368441
+      "Siyah Zeminde K\u0131rm\u0131z\u0131 Benekli Mantar_7": -6461816122636136438
+      "Siyah Zeminde K\u0131rm\u0131z\u0131 Benekli Mantar_8": -5043862269817289709
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

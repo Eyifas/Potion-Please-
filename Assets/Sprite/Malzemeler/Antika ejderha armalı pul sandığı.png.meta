@@ -1,0 +1,496 @@
+fileFormatVersion: 2
+guid: 48dbdc2c8a14d4beea0572fa96cad6f3
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2972906146484352997
+    second: "Antika ejderha armal\u0131 pul sand\u0131g\u0306\u0131_0"
+  - first:
+      213: 3750698224615787065
+    second: "Antika ejderha armal\u0131 pul sand\u0131g\u0306\u0131_1"
+  - first:
+      213: 2142051652918220891
+    second: "Antika ejderha armal\u0131 pul sand\u0131g\u0306\u0131_2"
+  - first:
+      213: -9119517255405194354
+    second: "Antika ejderha armal\u0131 pul sand\u0131g\u0306\u0131_3"
+  - first:
+      213: -8717087586655004827
+    second: "Antika ejderha armal\u0131 pul sand\u0131g\u0306\u0131_4"
+  - first:
+      213: -5079874403829814540
+    second: "Antika ejderha armal\u0131 pul sand\u0131g\u0306\u0131_5"
+  - first:
+      213: -5820486998669562552
+    second: "Antika ejderha armal\u0131 pul sand\u0131g\u0306\u0131_6"
+  - first:
+      213: -6570209027698926543
+    second: "Antika ejderha armal\u0131 pul sand\u0131g\u0306\u0131_7"
+  - first:
+      213: 7780860269914822747
+    second: "Antika ejderha armal\u0131 pul sand\u0131g\u0306\u0131_8"
+  - first:
+      213: -4631620523516385033
+    second: "Antika ejderha armal\u0131 pul sand\u0131g\u0306\u0131_9"
+  - first:
+      213: -8069623145682027775
+    second: "Antika ejderha armal\u0131 pul sand\u0131g\u0306\u0131_10"
+  - first:
+      213: 6276151252426167883
+    second: "Antika ejderha armal\u0131 pul sand\u0131g\u0306\u0131_11"
+  - first:
+      213: -3422541244376305408
+    second: "Antika ejderha armal\u0131 pul sand\u0131g\u0306\u0131_12"
+  - first:
+      213: 6544153445642493027
+    second: "Antika ejderha armal\u0131 pul sand\u0131g\u0306\u0131_13"
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "Antika ejderha armal\u0131 pul sand\u0131g\u0306\u0131_0"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1485
+        height: 938
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e776cb9362e14920800000000000000
+      internalID: 2972906146484352997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Antika ejderha armal\u0131 pul sand\u0131g\u0306\u0131_1"
+      rect:
+        serializedVersion: 2
+        x: 1216
+        y: 881
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93a89e9c9282d0430800000000000000
+      internalID: 3750698224615787065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Antika ejderha armal\u0131 pul sand\u0131g\u0306\u0131_2"
+      rect:
+        serializedVersion: 2
+        x: 1230
+        y: 862
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b589ab611a81abd10800000000000000
+      internalID: 2142051652918220891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Antika ejderha armal\u0131 pul sand\u0131g\u0306\u0131_3"
+      rect:
+        serializedVersion: 2
+        x: 1238
+        y: 851
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e83378c9f57f07180800000000000000
+      internalID: -9119517255405194354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Antika ejderha armal\u0131 pul sand\u0131g\u0306\u0131_4"
+      rect:
+        serializedVersion: 2
+        x: 1409
+        y: 238
+        width: 27
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5671679660fa60780800000000000000
+      internalID: -8717087586655004827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Antika ejderha armal\u0131 pul sand\u0131g\u0306\u0131_5"
+      rect:
+        serializedVersion: 2
+        x: 1408
+        y: 225
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4faef10e429a089b0800000000000000
+      internalID: -5079874403829814540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Antika ejderha armal\u0131 pul sand\u0131g\u0306\u0131_6"
+      rect:
+        serializedVersion: 2
+        x: 744
+        y: 64
+        width: 7
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84d6588b9e9793fa0800000000000000
+      internalID: -5820486998669562552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Antika ejderha armal\u0131 pul sand\u0131g\u0306\u0131_7"
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 49
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13cd0f323bde1d4a0800000000000000
+      internalID: -6570209027698926543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Antika ejderha armal\u0131 pul sand\u0131g\u0306\u0131_8"
+      rect:
+        serializedVersion: 2
+        x: 422
+        y: 49
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b581933d03b2bfb60800000000000000
+      internalID: 7780860269914822747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Antika ejderha armal\u0131 pul sand\u0131g\u0306\u0131_9"
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 39
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f8a5695cad29bfb0800000000000000
+      internalID: -4631620523516385033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Antika ejderha armal\u0131 pul sand\u0131g\u0306\u0131_10"
+      rect:
+        serializedVersion: 2
+        x: 1222
+        y: 46
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10b3a52f080f20090800000000000000
+      internalID: -8069623145682027775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Antika ejderha armal\u0131 pul sand\u0131g\u0306\u0131_11"
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 31
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b461c75cf4e591750800000000000000
+      internalID: 6276151252426167883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Antika ejderha armal\u0131 pul sand\u0131g\u0306\u0131_12"
+      rect:
+        serializedVersion: 2
+        x: 834
+        y: 25
+        width: 13
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 001b3d32fd0b080d0800000000000000
+      internalID: -3422541244376305408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Antika ejderha armal\u0131 pul sand\u0131g\u0306\u0131_13"
+      rect:
+        serializedVersion: 2
+        x: 838
+        y: 15
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36c5b2be2e081da50800000000000000
+      internalID: 6544153445642493027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      "Antika ejderha armal\u0131 pul sand\u0131g\u0306\u0131_0": 2972906146484352997
+      "Antika ejderha armal\u0131 pul sand\u0131g\u0306\u0131_1": 3750698224615787065
+      "Antika ejderha armal\u0131 pul sand\u0131g\u0306\u0131_10": -8069623145682027775
+      "Antika ejderha armal\u0131 pul sand\u0131g\u0306\u0131_11": 6276151252426167883
+      "Antika ejderha armal\u0131 pul sand\u0131g\u0306\u0131_12": -3422541244376305408
+      "Antika ejderha armal\u0131 pul sand\u0131g\u0306\u0131_13": 6544153445642493027
+      "Antika ejderha armal\u0131 pul sand\u0131g\u0306\u0131_2": 2142051652918220891
+      "Antika ejderha armal\u0131 pul sand\u0131g\u0306\u0131_3": -9119517255405194354
+      "Antika ejderha armal\u0131 pul sand\u0131g\u0306\u0131_4": -8717087586655004827
+      "Antika ejderha armal\u0131 pul sand\u0131g\u0306\u0131_5": -5079874403829814540
+      "Antika ejderha armal\u0131 pul sand\u0131g\u0306\u0131_6": -5820486998669562552
+      "Antika ejderha armal\u0131 pul sand\u0131g\u0306\u0131_7": -6570209027698926543
+      "Antika ejderha armal\u0131 pul sand\u0131g\u0306\u0131_8": 7780860269914822747
+      "Antika ejderha armal\u0131 pul sand\u0131g\u0306\u0131_9": -4631620523516385033
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

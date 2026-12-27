@@ -1,0 +1,886 @@
+fileFormatVersion: 2
+guid: ab86b2beea10b406f9e3b6906cf6d8e3
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1853508947462762947
+    second: "U\u0308c\u0327 ayakl\u0131 bos\u0327 simya kazan\u0131_0"
+  - first:
+      213: -2955878644989887657
+    second: "U\u0308c\u0327 ayakl\u0131 bos\u0327 simya kazan\u0131_1"
+  - first:
+      213: 1574217485828446688
+    second: "U\u0308c\u0327 ayakl\u0131 bos\u0327 simya kazan\u0131_2"
+  - first:
+      213: -4058022524044696161
+    second: "U\u0308c\u0327 ayakl\u0131 bos\u0327 simya kazan\u0131_3"
+  - first:
+      213: 6789833019523865020
+    second: "U\u0308c\u0327 ayakl\u0131 bos\u0327 simya kazan\u0131_4"
+  - first:
+      213: 3367500907079730546
+    second: "U\u0308c\u0327 ayakl\u0131 bos\u0327 simya kazan\u0131_5"
+  - first:
+      213: 7805121901180586
+    second: "U\u0308c\u0327 ayakl\u0131 bos\u0327 simya kazan\u0131_6"
+  - first:
+      213: 6966300882930824071
+    second: "U\u0308c\u0327 ayakl\u0131 bos\u0327 simya kazan\u0131_7"
+  - first:
+      213: -2729532529083043469
+    second: "U\u0308c\u0327 ayakl\u0131 bos\u0327 simya kazan\u0131_8"
+  - first:
+      213: 25242739186013773
+    second: "U\u0308c\u0327 ayakl\u0131 bos\u0327 simya kazan\u0131_9"
+  - first:
+      213: -2984499603200027513
+    second: "U\u0308c\u0327 ayakl\u0131 bos\u0327 simya kazan\u0131_10"
+  - first:
+      213: -7757937693633976739
+    second: "U\u0308c\u0327 ayakl\u0131 bos\u0327 simya kazan\u0131_11"
+  - first:
+      213: -7718816683369454587
+    second: "U\u0308c\u0327 ayakl\u0131 bos\u0327 simya kazan\u0131_12"
+  - first:
+      213: 7723149038375157661
+    second: "U\u0308c\u0327 ayakl\u0131 bos\u0327 simya kazan\u0131_13"
+  - first:
+      213: -4725102970427811731
+    second: "U\u0308c\u0327 ayakl\u0131 bos\u0327 simya kazan\u0131_14"
+  - first:
+      213: -3614020883900130703
+    second: "U\u0308c\u0327 ayakl\u0131 bos\u0327 simya kazan\u0131_15"
+  - first:
+      213: -6988016429666792654
+    second: "U\u0308c\u0327 ayakl\u0131 bos\u0327 simya kazan\u0131_16"
+  - first:
+      213: -5581467115318777552
+    second: "U\u0308c\u0327 ayakl\u0131 bos\u0327 simya kazan\u0131_17"
+  - first:
+      213: -549203080900014586
+    second: "U\u0308c\u0327 ayakl\u0131 bos\u0327 simya kazan\u0131_18"
+  - first:
+      213: 3040750720557992246
+    second: "U\u0308c\u0327 ayakl\u0131 bos\u0327 simya kazan\u0131_19"
+  - first:
+      213: 3602150034506207583
+    second: "U\u0308c\u0327 ayakl\u0131 bos\u0327 simya kazan\u0131_20"
+  - first:
+      213: 6487254384489493880
+    second: "U\u0308c\u0327 ayakl\u0131 bos\u0327 simya kazan\u0131_21"
+  - first:
+      213: -7621623177846452875
+    second: "U\u0308c\u0327 ayakl\u0131 bos\u0327 simya kazan\u0131_22"
+  - first:
+      213: 1025487218760193346
+    second: "U\u0308c\u0327 ayakl\u0131 bos\u0327 simya kazan\u0131_23"
+  - first:
+      213: -9025768166924767834
+    second: "U\u0308c\u0327 ayakl\u0131 bos\u0327 simya kazan\u0131_24"
+  - first:
+      213: 4797175086050780721
+    second: "U\u0308c\u0327 ayakl\u0131 bos\u0327 simya kazan\u0131_25"
+  - first:
+      213: -8588835233862988863
+    second: "U\u0308c\u0327 ayakl\u0131 bos\u0327 simya kazan\u0131_26"
+  - first:
+      213: 9110229357935206030
+    second: "U\u0308c\u0327 ayakl\u0131 bos\u0327 simya kazan\u0131_27"
+  - first:
+      213: 8691503102732700735
+    second: "U\u0308c\u0327 ayakl\u0131 bos\u0327 simya kazan\u0131_28"
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "U\u0308c\u0327 ayakl\u0131 bos\u0327 simya kazan\u0131_0"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1293
+        height: 1168
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3e497ebe630746e0800000000000000
+      internalID: -1853508947462762947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "U\u0308c\u0327 ayakl\u0131 bos\u0327 simya kazan\u0131_1"
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 1152
+        width: 23
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75bf636880c9af6d0800000000000000
+      internalID: -2955878644989887657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "U\u0308c\u0327 ayakl\u0131 bos\u0327 simya kazan\u0131_2"
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 1131
+        width: 37
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e9530a767eb8d510800000000000000
+      internalID: 1574217485828446688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "U\u0308c\u0327 ayakl\u0131 bos\u0327 simya kazan\u0131_3"
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 1165
+        width: 47
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9528c3c3020fa7c0800000000000000
+      internalID: -4058022524044696161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "U\u0308c\u0327 ayakl\u0131 bos\u0327 simya kazan\u0131_4"
+      rect:
+        serializedVersion: 2
+        x: 645
+        y: 1152
+        width: 128
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb910fc38255a3e50800000000000000
+      internalID: 6789833019523865020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "U\u0308c\u0327 ayakl\u0131 bos\u0327 simya kazan\u0131_5"
+      rect:
+        serializedVersion: 2
+        x: 878
+        y: 1160
+        width: 115
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2750b43bb34cbbe20800000000000000
+      internalID: 3367500907079730546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "U\u0308c\u0327 ayakl\u0131 bos\u0327 simya kazan\u0131_6"
+      rect:
+        serializedVersion: 2
+        x: 722
+        y: 1143
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa6395e87babb1000800000000000000
+      internalID: 7805121901180586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "U\u0308c\u0327 ayakl\u0131 bos\u0327 simya kazan\u0131_7"
+      rect:
+        serializedVersion: 2
+        x: 782
+        y: 1119
+        width: 17
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 783f4957eb54da060800000000000000
+      internalID: 6966300882930824071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "U\u0308c\u0327 ayakl\u0131 bos\u0327 simya kazan\u0131_8"
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 1099
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 371b12160a0ce1ad0800000000000000
+      internalID: -2729532529083043469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "U\u0308c\u0327 ayakl\u0131 bos\u0327 simya kazan\u0131_9"
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 1085
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d461756332ea95000800000000000000
+      internalID: 25242739186013773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "U\u0308c\u0327 ayakl\u0131 bos\u0327 simya kazan\u0131_10"
+      rect:
+        serializedVersion: 2
+        x: 1214
+        y: 924
+        width: 27
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 784d7f66c6de496d0800000000000000
+      internalID: -2984499603200027513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "U\u0308c\u0327 ayakl\u0131 bos\u0327 simya kazan\u0131_11"
+      rect:
+        serializedVersion: 2
+        x: 1174
+        y: 844
+        width: 117
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d56655d55c4465490800000000000000
+      internalID: -7757937693633976739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "U\u0308c\u0327 ayakl\u0131 bos\u0327 simya kazan\u0131_12"
+      rect:
+        serializedVersion: 2
+        x: 1210
+        y: 811
+        width: 25
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 504a76d5f1141e490800000000000000
+      internalID: -7718816683369454587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "U\u0308c\u0327 ayakl\u0131 bos\u0327 simya kazan\u0131_13"
+      rect:
+        serializedVersion: 2
+        x: 1216
+        y: 808
+        width: 15
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9f30c3a1232e2b60800000000000000
+      internalID: 7723149038375157661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "U\u0308c\u0327 ayakl\u0131 bos\u0327 simya kazan\u0131_14"
+      rect:
+        serializedVersion: 2
+        x: 1210
+        y: 769
+        width: 59
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d68d18012ef0d6eb0800000000000000
+      internalID: -4725102970427811731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "U\u0308c\u0327 ayakl\u0131 bos\u0327 simya kazan\u0131_15"
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 628
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17a1a4c672b68ddc0800000000000000
+      internalID: -3614020883900130703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "U\u0308c\u0327 ayakl\u0131 bos\u0327 simya kazan\u0131_16"
+      rect:
+        serializedVersion: 2
+        x: 568
+        y: 86
+        width: 7
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23b0e11d414950f90800000000000000
+      internalID: -6988016429666792654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "U\u0308c\u0327 ayakl\u0131 bos\u0327 simya kazan\u0131_17"
+      rect:
+        serializedVersion: 2
+        x: 830
+        y: 80
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03966e10b35aa82b0800000000000000
+      internalID: -5581467115318777552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "U\u0308c\u0327 ayakl\u0131 bos\u0327 simya kazan\u0131_18"
+      rect:
+        serializedVersion: 2
+        x: 838
+        y: 88
+        width: 17
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60e876d25b6d068f0800000000000000
+      internalID: -549203080900014586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "U\u0308c\u0327 ayakl\u0131 bos\u0327 simya kazan\u0131_19"
+      rect:
+        serializedVersion: 2
+        x: 598
+        y: 54
+        width: 13
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6394f557baae23a20800000000000000
+      internalID: 3040750720557992246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "U\u0308c\u0327 ayakl\u0131 bos\u0327 simya kazan\u0131_20"
+      rect:
+        serializedVersion: 2
+        x: 614
+        y: 39
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5157621f586df130800000000000000
+      internalID: 3602150034506207583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "U\u0308c\u0327 ayakl\u0131 bos\u0327 simya kazan\u0131_21"
+      rect:
+        serializedVersion: 2
+        x: 630
+        y: 45
+        width: 9
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8757713ed7b570a50800000000000000
+      internalID: 6487254384489493880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "U\u0308c\u0327 ayakl\u0131 bos\u0327 simya kazan\u0131_22"
+      rect:
+        serializedVersion: 2
+        x: 694
+        y: 45
+        width: 11
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57d0490d91e8a3690800000000000000
+      internalID: -7621623177846452875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "U\u0308c\u0327 ayakl\u0131 bos\u0327 simya kazan\u0131_23"
+      rect:
+        serializedVersion: 2
+        x: 602
+        y: 37
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24597e331334b3e00800000000000000
+      internalID: 1025487218760193346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "U\u0308c\u0327 ayakl\u0131 bos\u0327 simya kazan\u0131_24"
+      rect:
+        serializedVersion: 2
+        x: 622
+        y: 37
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6adab693ca70eb280800000000000000
+      internalID: -9025768166924767834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "U\u0308c\u0327 ayakl\u0131 bos\u0327 simya kazan\u0131_25"
+      rect:
+        serializedVersion: 2
+        x: 888
+        y: 15
+        width: 21
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1362961035df29240800000000000000
+      internalID: 4797175086050780721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "U\u0308c\u0327 ayakl\u0131 bos\u0327 simya kazan\u0131_26"
+      rect:
+        serializedVersion: 2
+        x: 619
+        y: 0
+        width: 46
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cbcc334cd35ec880800000000000000
+      internalID: -8588835233862988863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "U\u0308c\u0327 ayakl\u0131 bos\u0327 simya kazan\u0131_27"
+      rect:
+        serializedVersion: 2
+        x: 642
+        y: 9
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8e101e35590e6e70800000000000000
+      internalID: 9110229357935206030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "U\u0308c\u0327 ayakl\u0131 bos\u0327 simya kazan\u0131_28"
+      rect:
+        serializedVersion: 2
+        x: 654
+        y: 7
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3c869ab50c6e9870800000000000000
+      internalID: 8691503102732700735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      "U\u0308c\u0327 ayakl\u0131 bos\u0327 simya kazan\u0131_0": -1853508947462762947
+      "U\u0308c\u0327 ayakl\u0131 bos\u0327 simya kazan\u0131_1": -2955878644989887657
+      "U\u0308c\u0327 ayakl\u0131 bos\u0327 simya kazan\u0131_10": -2984499603200027513
+      "U\u0308c\u0327 ayakl\u0131 bos\u0327 simya kazan\u0131_11": -7757937693633976739
+      "U\u0308c\u0327 ayakl\u0131 bos\u0327 simya kazan\u0131_12": -7718816683369454587
+      "U\u0308c\u0327 ayakl\u0131 bos\u0327 simya kazan\u0131_13": 7723149038375157661
+      "U\u0308c\u0327 ayakl\u0131 bos\u0327 simya kazan\u0131_14": -4725102970427811731
+      "U\u0308c\u0327 ayakl\u0131 bos\u0327 simya kazan\u0131_15": -3614020883900130703
+      "U\u0308c\u0327 ayakl\u0131 bos\u0327 simya kazan\u0131_16": -6988016429666792654
+      "U\u0308c\u0327 ayakl\u0131 bos\u0327 simya kazan\u0131_17": -5581467115318777552
+      "U\u0308c\u0327 ayakl\u0131 bos\u0327 simya kazan\u0131_18": -549203080900014586
+      "U\u0308c\u0327 ayakl\u0131 bos\u0327 simya kazan\u0131_19": 3040750720557992246
+      "U\u0308c\u0327 ayakl\u0131 bos\u0327 simya kazan\u0131_2": 1574217485828446688
+      "U\u0308c\u0327 ayakl\u0131 bos\u0327 simya kazan\u0131_20": 3602150034506207583
+      "U\u0308c\u0327 ayakl\u0131 bos\u0327 simya kazan\u0131_21": 6487254384489493880
+      "U\u0308c\u0327 ayakl\u0131 bos\u0327 simya kazan\u0131_22": -7621623177846452875
+      "U\u0308c\u0327 ayakl\u0131 bos\u0327 simya kazan\u0131_23": 1025487218760193346
+      "U\u0308c\u0327 ayakl\u0131 bos\u0327 simya kazan\u0131_24": -9025768166924767834
+      "U\u0308c\u0327 ayakl\u0131 bos\u0327 simya kazan\u0131_25": 4797175086050780721
+      "U\u0308c\u0327 ayakl\u0131 bos\u0327 simya kazan\u0131_26": -8588835233862988863
+      "U\u0308c\u0327 ayakl\u0131 bos\u0327 simya kazan\u0131_27": 9110229357935206030
+      "U\u0308c\u0327 ayakl\u0131 bos\u0327 simya kazan\u0131_28": 8691503102732700735
+      "U\u0308c\u0327 ayakl\u0131 bos\u0327 simya kazan\u0131_3": -4058022524044696161
+      "U\u0308c\u0327 ayakl\u0131 bos\u0327 simya kazan\u0131_4": 6789833019523865020
+      "U\u0308c\u0327 ayakl\u0131 bos\u0327 simya kazan\u0131_5": 3367500907079730546
+      "U\u0308c\u0327 ayakl\u0131 bos\u0327 simya kazan\u0131_6": 7805121901180586
+      "U\u0308c\u0327 ayakl\u0131 bos\u0327 simya kazan\u0131_7": 6966300882930824071
+      "U\u0308c\u0327 ayakl\u0131 bos\u0327 simya kazan\u0131_8": -2729532529083043469
+      "U\u0308c\u0327 ayakl\u0131 bos\u0327 simya kazan\u0131_9": 25242739186013773
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

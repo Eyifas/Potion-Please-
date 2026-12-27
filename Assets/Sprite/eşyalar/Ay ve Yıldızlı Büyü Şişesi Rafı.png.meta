@@ -1,0 +1,1536 @@
+fileFormatVersion: 2
+guid: ec02d0a5999994b9c84509d9e291915c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6253036137692376558
+    second: "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_0"
+  - first:
+      213: -1837285220398027859
+    second: "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_1"
+  - first:
+      213: -6706993998147173591
+    second: "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_2"
+  - first:
+      213: -4368151650955385480
+    second: "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_3"
+  - first:
+      213: -3325661604620179960
+    second: "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_4"
+  - first:
+      213: 9020047097516654857
+    second: "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_5"
+  - first:
+      213: -5300078377046048215
+    second: "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_6"
+  - first:
+      213: -2681489729493265170
+    second: "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_7"
+  - first:
+      213: 332750082118816735
+    second: "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_8"
+  - first:
+      213: -2286345840158189450
+    second: "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_9"
+  - first:
+      213: 7520850997607433116
+    second: "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_10"
+  - first:
+      213: -6051030610916112751
+    second: "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_11"
+  - first:
+      213: -3017118735819844401
+    second: "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_12"
+  - first:
+      213: 7975590005599394705
+    second: "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_13"
+  - first:
+      213: -1246435008520836280
+    second: "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_14"
+  - first:
+      213: -2518619572581831268
+    second: "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_15"
+  - first:
+      213: 8647026852948718477
+    second: "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_16"
+  - first:
+      213: 1456251628716241064
+    second: "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_17"
+  - first:
+      213: 3855913721083126634
+    second: "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_18"
+  - first:
+      213: 291507235328077929
+    second: "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_19"
+  - first:
+      213: 4467464409838033843
+    second: "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_20"
+  - first:
+      213: -8512543701008532872
+    second: "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_21"
+  - first:
+      213: 8302333818908923587
+    second: "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_22"
+  - first:
+      213: 3669809990038603745
+    second: "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_23"
+  - first:
+      213: 1843980732509329055
+    second: "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_24"
+  - first:
+      213: -6755231999589454388
+    second: "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_25"
+  - first:
+      213: 8468979755973470184
+    second: "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_26"
+  - first:
+      213: -7069441105102385858
+    second: "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_27"
+  - first:
+      213: -8064102264825279656
+    second: "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_28"
+  - first:
+      213: 3547687113880980628
+    second: "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_29"
+  - first:
+      213: 5954849935181096123
+    second: "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_30"
+  - first:
+      213: -8502189492602579865
+    second: "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_31"
+  - first:
+      213: -8654766311719324
+    second: "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_32"
+  - first:
+      213: -2320372159476776840
+    second: "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_33"
+  - first:
+      213: -6238465072630823409
+    second: "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_34"
+  - first:
+      213: -7541251072799409814
+    second: "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_35"
+  - first:
+      213: 6774860983203337906
+    second: "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_36"
+  - first:
+      213: 4432945734677498163
+    second: "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_37"
+  - first:
+      213: 1052680924311605739
+    second: "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_38"
+  - first:
+      213: 268232870269684418
+    second: "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_39"
+  - first:
+      213: 5944488599062527664
+    second: "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_40"
+  - first:
+      213: 4440962285693907460
+    second: "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_41"
+  - first:
+      213: -5635214469345501183
+    second: "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_42"
+  - first:
+      213: 8215694398252618222
+    second: "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_43"
+  - first:
+      213: 2764957086843957487
+    second: "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_44"
+  - first:
+      213: -3979726183809454619
+    second: "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_45"
+  - first:
+      213: -4967171313488035788
+    second: "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_46"
+  - first:
+      213: 6450571180731845704
+    second: "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_47"
+  - first:
+      213: -5346875287689086000
+    second: "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_48"
+  - first:
+      213: -4287882764879380126
+    second: "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_49"
+  - first:
+      213: 1711751613363533012
+    second: "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_50"
+  - first:
+      213: 3935931604567087804
+    second: "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_51"
+  - first:
+      213: -1010191742773794160
+    second: "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_52"
+  - first:
+      213: -6521081001574276180
+    second: "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_53"
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_0"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1521
+        height: 1004
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2125a2543c0c839a0800000000000000
+      internalID: -6253036137692376558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_1"
+      rect:
+        serializedVersion: 2
+        x: 824
+        y: 989
+        width: 59
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: daba91f83d6a086e0800000000000000
+      internalID: -1837285220398027859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_2"
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 977
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 923c2cd6e78fbe2a0800000000000000
+      internalID: -6706993998147173591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_3"
+      rect:
+        serializedVersion: 2
+        x: 1022
+        y: 901
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 875a4c787353163c0800000000000000
+      internalID: -4368151650955385480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_4"
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 899
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80665750460e8d1d0800000000000000
+      internalID: -3325661604620179960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_5"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 450
+        width: 5
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90106c08b05ad2d70800000000000000
+      internalID: 9020047097516654857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_6"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 213
+        width: 5
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 922017e0cc65276b0800000000000000
+      internalID: -5300078377046048215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_7"
+      rect:
+        serializedVersion: 2
+        x: 872
+        y: 127
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee412b45c4f69cad0800000000000000
+      internalID: -2681489729493265170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_8"
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 85
+        width: 37
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd39cabcf6a2e9400800000000000000
+      internalID: 332750082118816735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_9"
+      rect:
+        serializedVersion: 2
+        x: 382
+        y: 93
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 678ddab62944540e0800000000000000
+      internalID: -2286345840158189450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_10"
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 79
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c938809922e6f5860800000000000000
+      internalID: 7520850997607433116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_11"
+      rect:
+        serializedVersion: 2
+        x: 458
+        y: 89
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 196845718bb660ca0800000000000000
+      internalID: -6051030610916112751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_12"
+      rect:
+        serializedVersion: 2
+        x: 558
+        y: 61
+        width: 29
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc45842ce7a0126d0800000000000000
+      internalID: -3017118735819844401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_13"
+      rect:
+        serializedVersion: 2
+        x: 646
+        y: 65
+        width: 31
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19b58e58adcfeae60800000000000000
+      internalID: 7975590005599394705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_14"
+      rect:
+        serializedVersion: 2
+        x: 695
+        y: 67
+        width: 32
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84b2181b6f5c3bee0800000000000000
+      internalID: -1246435008520836280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_15"
+      rect:
+        serializedVersion: 2
+        x: 752
+        y: 97
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9de9ebc7d01c0dd0800000000000000
+      internalID: -2518619572581831268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_16"
+      rect:
+        serializedVersion: 2
+        x: 764
+        y: 81
+        width: 35
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d83b54ddb19600870800000000000000
+      internalID: 8647026852948718477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_17"
+      rect:
+        serializedVersion: 2
+        x: 830
+        y: 63
+        width: 35
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a037390425a53410800000000000000
+      internalID: 1456251628716241064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_18"
+      rect:
+        serializedVersion: 2
+        x: 894
+        y: 69
+        width: 18
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a63e6bd8915f28530800000000000000
+      internalID: 3855913721083126634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_19"
+      rect:
+        serializedVersion: 2
+        x: 1052
+        y: 81
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 960bf2b3944ab0400800000000000000
+      internalID: 291507235328077929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_20"
+      rect:
+        serializedVersion: 2
+        x: 462
+        y: 87
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bb981b063f9ffd30800000000000000
+      internalID: 4467464409838033843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_21"
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 61
+        width: 17
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87ab566fa9e5dd980800000000000000
+      internalID: -8512543701008532872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_22"
+      rect:
+        serializedVersion: 2
+        x: 534
+        y: 77
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c657c2ee90d73370800000000000000
+      internalID: 8302333818908923587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_23"
+      rect:
+        serializedVersion: 2
+        x: 862
+        y: 77
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e74e611eb8cde230800000000000000
+      internalID: 3669809990038603745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_24"
+      rect:
+        serializedVersion: 2
+        x: 1096
+        y: 73
+        width: 7
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9612e5d4b2279910800000000000000
+      internalID: 1843980732509329055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_25"
+      rect:
+        serializedVersion: 2
+        x: 1118
+        y: 71
+        width: 19
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccd6e1189489042a0800000000000000
+      internalID: -6755231999589454388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_26"
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 73
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e7e5cca73cd78570800000000000000
+      internalID: 8468979755973470184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_27"
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 65
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3dc3d935cc44ed90800000000000000
+      internalID: -7069441105102385858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_28"
+      rect:
+        serializedVersion: 2
+        x: 726
+        y: 64
+        width: 9
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85b8aa037bd861090800000000000000
+      internalID: -8064102264825279656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_29"
+      rect:
+        serializedVersion: 2
+        x: 915
+        y: 67
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49c4b1532aaeb3130800000000000000
+      internalID: 3547687113880980628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_30"
+      rect:
+        serializedVersion: 2
+        x: 926
+        y: 47
+        width: 41
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb42a354770e3a250800000000000000
+      internalID: 5954849935181096123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_31"
+      rect:
+        serializedVersion: 2
+        x: 968
+        y: 63
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7645d58f3b7220a80800000000000000
+      internalID: -8502189492602579865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_32"
+      rect:
+        serializedVersion: 2
+        x: 1151
+        y: 65
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46e3060398041eff0800000000000000
+      internalID: -8654766311719324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_33"
+      rect:
+        serializedVersion: 2
+        x: 458
+        y: 53
+        width: 9
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8704ea790d16ccfd0800000000000000
+      internalID: -2320372159476776840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_34"
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 29
+        width: 43
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f06882ab1158c69a0800000000000000
+      internalID: -6238465072630823409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_35"
+      rect:
+        serializedVersion: 2
+        x: 589
+        y: 63
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a69f1c3ca18185790800000000000000
+      internalID: -7541251072799409814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_36"
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 65
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b61d726b24250e50800000000000000
+      internalID: 6774860983203337906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_37"
+      rect:
+        serializedVersion: 2
+        x: 1196
+        y: 47
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3390900b8acf48d30800000000000000
+      internalID: 4432945734677498163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_38"
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 45
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be15c6b29bfdb9e00800000000000000
+      internalID: 1052680924311605739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_39"
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 39
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ca0285df54f8b300800000000000000
+      internalID: 268232870269684418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_40"
+      rect:
+        serializedVersion: 2
+        x: 734
+        y: 13
+        width: 37
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0be3b76b2e01f7250800000000000000
+      internalID: 5944488599062527664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_41"
+      rect:
+        serializedVersion: 2
+        x: 438
+        y: 11
+        width: 43
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40231bb6ba771ad30800000000000000
+      internalID: 4440962285693907460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_42"
+      rect:
+        serializedVersion: 2
+        x: 548
+        y: 15
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1002589fb42bbc1b0800000000000000
+      internalID: -5635214469345501183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_43"
+      rect:
+        serializedVersion: 2
+        x: 860
+        y: 31
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee1930fc682040270800000000000000
+      internalID: 8215694398252618222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_44"
+      rect:
+        serializedVersion: 2
+        x: 872
+        y: 31
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe0788432d91f5620800000000000000
+      internalID: 2764957086843957487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_45"
+      rect:
+        serializedVersion: 2
+        x: 935
+        y: 15
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ed67be0f1c25c8c0800000000000000
+      internalID: -3979726183809454619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_46"
+      rect:
+        serializedVersion: 2
+        x: 1030
+        y: 22
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4300901f100111bb0800000000000000
+      internalID: -4967171313488035788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_47"
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 15
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84cc4e1ff48058950800000000000000
+      internalID: 6450571180731845704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_48"
+      rect:
+        serializedVersion: 2
+        x: 318
+        y: 15
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0db3afa31451cc5b0800000000000000
+      internalID: -5346875287689086000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_49"
+      rect:
+        serializedVersion: 2
+        x: 414
+        y: 14
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26148d0f7516e74c0800000000000000
+      internalID: -4287882764879380126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_50"
+      rect:
+        serializedVersion: 2
+        x: 558
+        y: 15
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d43c3ae50d51c710800000000000000
+      internalID: 1711751613363533012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_51"
+      rect:
+        serializedVersion: 2
+        x: 1154
+        y: 17
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cba547ed0fc3f9630800000000000000
+      internalID: 3935931604567087804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_52"
+      rect:
+        serializedVersion: 2
+        x: 1166
+        y: 17
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09a6fe056f31bf1f0800000000000000
+      internalID: -1010191742773794160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_53"
+      rect:
+        serializedVersion: 2
+        x: 1224
+        y: 0
+        width: 33
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca3ed9511677085a0800000000000000
+      internalID: -6521081001574276180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_0": -6253036137692376558
+      "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_1": -1837285220398027859
+      "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_10": 7520850997607433116
+      "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_11": -6051030610916112751
+      "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_12": -3017118735819844401
+      "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_13": 7975590005599394705
+      "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_14": -1246435008520836280
+      "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_15": -2518619572581831268
+      "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_16": 8647026852948718477
+      "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_17": 1456251628716241064
+      "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_18": 3855913721083126634
+      "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_19": 291507235328077929
+      "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_2": -6706993998147173591
+      "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_20": 4467464409838033843
+      "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_21": -8512543701008532872
+      "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_22": 8302333818908923587
+      "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_23": 3669809990038603745
+      "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_24": 1843980732509329055
+      "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_25": -6755231999589454388
+      "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_26": 8468979755973470184
+      "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_27": -7069441105102385858
+      "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_28": -8064102264825279656
+      "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_29": 3547687113880980628
+      "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_3": -4368151650955385480
+      "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_30": 5954849935181096123
+      "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_31": -8502189492602579865
+      "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_32": -8654766311719324
+      "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_33": -2320372159476776840
+      "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_34": -6238465072630823409
+      "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_35": -7541251072799409814
+      "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_36": 6774860983203337906
+      "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_37": 4432945734677498163
+      "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_38": 1052680924311605739
+      "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_39": 268232870269684418
+      "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_4": -3325661604620179960
+      "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_40": 5944488599062527664
+      "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_41": 4440962285693907460
+      "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_42": -5635214469345501183
+      "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_43": 8215694398252618222
+      "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_44": 2764957086843957487
+      "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_45": -3979726183809454619
+      "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_46": -4967171313488035788
+      "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_47": 6450571180731845704
+      "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_48": -5346875287689086000
+      "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_49": -4287882764879380126
+      "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_5": 9020047097516654857
+      "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_50": 1711751613363533012
+      "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_51": 3935931604567087804
+      "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_52": -1010191742773794160
+      "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_53": -6521081001574276180
+      "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_6": -5300078377046048215
+      "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_7": -2681489729493265170
+      "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_8": 332750082118816735
+      "Ay ve Y\u0131ld\u0131zl\u0131 Bu\u0308yu\u0308 S\u0327is\u0327esi Raf\u0131_9": -2286345840158189450
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

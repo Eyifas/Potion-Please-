@@ -1,0 +1,704 @@
+fileFormatVersion: 2
+guid: 4dd999f1b07d94648a092b74a771d13c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4099791380416949719
+    second: "Karanl\u0131kta Zarif Kuzgun Tu\u0308yu\u0308_0"
+  - first:
+      213: 7943515437900683694
+    second: "Karanl\u0131kta Zarif Kuzgun Tu\u0308yu\u0308_1"
+  - first:
+      213: 2801387284695027227
+    second: "Karanl\u0131kta Zarif Kuzgun Tu\u0308yu\u0308_2"
+  - first:
+      213: 7568902254639866506
+    second: "Karanl\u0131kta Zarif Kuzgun Tu\u0308yu\u0308_3"
+  - first:
+      213: -7842958242079236662
+    second: "Karanl\u0131kta Zarif Kuzgun Tu\u0308yu\u0308_4"
+  - first:
+      213: 5698195702792171519
+    second: "Karanl\u0131kta Zarif Kuzgun Tu\u0308yu\u0308_5"
+  - first:
+      213: 4842838350585177153
+    second: "Karanl\u0131kta Zarif Kuzgun Tu\u0308yu\u0308_6"
+  - first:
+      213: 5901232726372662952
+    second: "Karanl\u0131kta Zarif Kuzgun Tu\u0308yu\u0308_7"
+  - first:
+      213: 4600680569925198054
+    second: "Karanl\u0131kta Zarif Kuzgun Tu\u0308yu\u0308_8"
+  - first:
+      213: -3293474102201472454
+    second: "Karanl\u0131kta Zarif Kuzgun Tu\u0308yu\u0308_9"
+  - first:
+      213: -3439150609178970663
+    second: "Karanl\u0131kta Zarif Kuzgun Tu\u0308yu\u0308_10"
+  - first:
+      213: -4402354529048486158
+    second: "Karanl\u0131kta Zarif Kuzgun Tu\u0308yu\u0308_11"
+  - first:
+      213: 521600797930519181
+    second: "Karanl\u0131kta Zarif Kuzgun Tu\u0308yu\u0308_12"
+  - first:
+      213: 1000958647422532878
+    second: "Karanl\u0131kta Zarif Kuzgun Tu\u0308yu\u0308_13"
+  - first:
+      213: -3022205955019211927
+    second: "Karanl\u0131kta Zarif Kuzgun Tu\u0308yu\u0308_14"
+  - first:
+      213: 7232190461637619369
+    second: "Karanl\u0131kta Zarif Kuzgun Tu\u0308yu\u0308_15"
+  - first:
+      213: 7227886675156802400
+    second: "Karanl\u0131kta Zarif Kuzgun Tu\u0308yu\u0308_16"
+  - first:
+      213: -8296817377499504051
+    second: "Karanl\u0131kta Zarif Kuzgun Tu\u0308yu\u0308_17"
+  - first:
+      213: -170146020213368109
+    second: "Karanl\u0131kta Zarif Kuzgun Tu\u0308yu\u0308_18"
+  - first:
+      213: 2992365915796560696
+    second: "Karanl\u0131kta Zarif Kuzgun Tu\u0308yu\u0308_19"
+  - first:
+      213: 5814151040893871822
+    second: "Karanl\u0131kta Zarif Kuzgun Tu\u0308yu\u0308_20"
+  - first:
+      213: 2528870177061427607
+    second: "Karanl\u0131kta Zarif Kuzgun Tu\u0308yu\u0308_21"
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "Karanl\u0131kta Zarif Kuzgun Tu\u0308yu\u0308_0"
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 23
+        width: 1435
+        height: 974
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9221a0d067d9a17c0800000000000000
+      internalID: -4099791380416949719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Karanl\u0131kta Zarif Kuzgun Tu\u0308yu\u0308_1"
+      rect:
+        serializedVersion: 2
+        x: 885
+        y: 975
+        width: 130
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea9d6e744390d3e60800000000000000
+      internalID: 7943515437900683694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Karanl\u0131kta Zarif Kuzgun Tu\u0308yu\u0308_2"
+      rect:
+        serializedVersion: 2
+        x: 1022
+        y: 975
+        width: 67
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1e0b8e94e680e620800000000000000
+      internalID: 2801387284695027227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Karanl\u0131kta Zarif Kuzgun Tu\u0308yu\u0308_3"
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 942
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a826673bf742a0960800000000000000
+      internalID: 7568902254639866506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Karanl\u0131kta Zarif Kuzgun Tu\u0308yu\u0308_4"
+      rect:
+        serializedVersion: 2
+        x: 1092
+        y: 945
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acd15a85807382390800000000000000
+      internalID: -7842958242079236662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Karanl\u0131kta Zarif Kuzgun Tu\u0308yu\u0308_5"
+      rect:
+        serializedVersion: 2
+        x: 1191
+        y: 796
+        width: 22
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fffa5952dce041f40800000000000000
+      internalID: 5698195702792171519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Karanl\u0131kta Zarif Kuzgun Tu\u0308yu\u0308_6"
+      rect:
+        serializedVersion: 2
+        x: 1184
+        y: 759
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 144a44742d7353340800000000000000
+      internalID: 4842838350585177153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Karanl\u0131kta Zarif Kuzgun Tu\u0308yu\u0308_7"
+      rect:
+        serializedVersion: 2
+        x: 1214
+        y: 711
+        width: 211
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ae3a5806e365e150800000000000000
+      internalID: 5901232726372662952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Karanl\u0131kta Zarif Kuzgun Tu\u0308yu\u0308_8"
+      rect:
+        serializedVersion: 2
+        x: 1210
+        y: 719
+        width: 39
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e0ee675a96e8df30800000000000000
+      internalID: 4600680569925198054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Karanl\u0131kta Zarif Kuzgun Tu\u0308yu\u0308_9"
+      rect:
+        serializedVersion: 2
+        x: 1194
+        y: 678
+        width: 23
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3a255de0ca3b42d0800000000000000
+      internalID: -3293474102201472454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Karanl\u0131kta Zarif Kuzgun Tu\u0308yu\u0308_10"
+      rect:
+        serializedVersion: 2
+        x: 1190
+        y: 637
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d5b1da0ebea540d0800000000000000
+      internalID: -3439150609178970663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Karanl\u0131kta Zarif Kuzgun Tu\u0308yu\u0308_11"
+      rect:
+        serializedVersion: 2
+        x: 1198
+        y: 623
+        width: 13
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fe9bb861e1b7e2c0800000000000000
+      internalID: -4402354529048486158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Karanl\u0131kta Zarif Kuzgun Tu\u0308yu\u0308_12"
+      rect:
+        serializedVersion: 2
+        x: 1182
+        y: 612
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8a753389291d3700800000000000000
+      internalID: 521600797930519181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Karanl\u0131kta Zarif Kuzgun Tu\u0308yu\u0308_13"
+      rect:
+        serializedVersion: 2
+        x: 1216
+        y: 559
+        width: 17
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0db976269e14ed00800000000000000
+      internalID: 1000958647422532878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Karanl\u0131kta Zarif Kuzgun Tu\u0308yu\u0308_14"
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 311
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96b720d32b7fe06d0800000000000000
+      internalID: -3022205955019211927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Karanl\u0131kta Zarif Kuzgun Tu\u0308yu\u0308_15"
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 183
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9aee0e538e6ed5460800000000000000
+      internalID: 7232190461637619369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Karanl\u0131kta Zarif Kuzgun Tu\u0308yu\u0308_16"
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 137
+        width: 15
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06b1085d2ac9e4460800000000000000
+      internalID: 7227886675156802400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Karanl\u0131kta Zarif Kuzgun Tu\u0308yu\u0308_17"
+      rect:
+        serializedVersion: 2
+        x: 574
+        y: 127
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d42aad7bd88cbdc80800000000000000
+      internalID: -8296817377499504051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Karanl\u0131kta Zarif Kuzgun Tu\u0308yu\u0308_18"
+      rect:
+        serializedVersion: 2
+        x: 586
+        y: 129
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3da5c39981583adf0800000000000000
+      internalID: -170146020213368109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Karanl\u0131kta Zarif Kuzgun Tu\u0308yu\u0308_19"
+      rect:
+        serializedVersion: 2
+        x: 688
+        y: 95
+        width: 35
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83b5a0932f4078920800000000000000
+      internalID: 2992365915796560696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Karanl\u0131kta Zarif Kuzgun Tu\u0308yu\u0308_20"
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 119
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec662f6219300b050800000000000000
+      internalID: 5814151040893871822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Karanl\u0131kta Zarif Kuzgun Tu\u0308yu\u0308_21"
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 65
+        width: 27
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79953da070a581320800000000000000
+      internalID: 2528870177061427607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      "Karanl\u0131kta Zarif Kuzgun Tu\u0308yu\u0308_0": -4099791380416949719
+      "Karanl\u0131kta Zarif Kuzgun Tu\u0308yu\u0308_1": 7943515437900683694
+      "Karanl\u0131kta Zarif Kuzgun Tu\u0308yu\u0308_10": -3439150609178970663
+      "Karanl\u0131kta Zarif Kuzgun Tu\u0308yu\u0308_11": -4402354529048486158
+      "Karanl\u0131kta Zarif Kuzgun Tu\u0308yu\u0308_12": 521600797930519181
+      "Karanl\u0131kta Zarif Kuzgun Tu\u0308yu\u0308_13": 1000958647422532878
+      "Karanl\u0131kta Zarif Kuzgun Tu\u0308yu\u0308_14": -3022205955019211927
+      "Karanl\u0131kta Zarif Kuzgun Tu\u0308yu\u0308_15": 7232190461637619369
+      "Karanl\u0131kta Zarif Kuzgun Tu\u0308yu\u0308_16": 7227886675156802400
+      "Karanl\u0131kta Zarif Kuzgun Tu\u0308yu\u0308_17": -8296817377499504051
+      "Karanl\u0131kta Zarif Kuzgun Tu\u0308yu\u0308_18": -170146020213368109
+      "Karanl\u0131kta Zarif Kuzgun Tu\u0308yu\u0308_19": 2992365915796560696
+      "Karanl\u0131kta Zarif Kuzgun Tu\u0308yu\u0308_2": 2801387284695027227
+      "Karanl\u0131kta Zarif Kuzgun Tu\u0308yu\u0308_20": 5814151040893871822
+      "Karanl\u0131kta Zarif Kuzgun Tu\u0308yu\u0308_21": 2528870177061427607
+      "Karanl\u0131kta Zarif Kuzgun Tu\u0308yu\u0308_3": 7568902254639866506
+      "Karanl\u0131kta Zarif Kuzgun Tu\u0308yu\u0308_4": -7842958242079236662
+      "Karanl\u0131kta Zarif Kuzgun Tu\u0308yu\u0308_5": 5698195702792171519
+      "Karanl\u0131kta Zarif Kuzgun Tu\u0308yu\u0308_6": 4842838350585177153
+      "Karanl\u0131kta Zarif Kuzgun Tu\u0308yu\u0308_7": 5901232726372662952
+      "Karanl\u0131kta Zarif Kuzgun Tu\u0308yu\u0308_8": 4600680569925198054
+      "Karanl\u0131kta Zarif Kuzgun Tu\u0308yu\u0308_9": -3293474102201472454
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

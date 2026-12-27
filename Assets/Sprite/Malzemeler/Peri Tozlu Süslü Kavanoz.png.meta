@@ -1,0 +1,1510 @@
+fileFormatVersion: 2
+guid: 26b00e2785ec942d7b65184074b83394
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3231154269886606215
+    second: "Peri Tozlu Su\u0308slu\u0308 Kavanoz_0"
+  - first:
+      213: -2541675837592084894
+    second: "Peri Tozlu Su\u0308slu\u0308 Kavanoz_1"
+  - first:
+      213: 2114771233336391040
+    second: "Peri Tozlu Su\u0308slu\u0308 Kavanoz_2"
+  - first:
+      213: -6461570096144592842
+    second: "Peri Tozlu Su\u0308slu\u0308 Kavanoz_3"
+  - first:
+      213: 8180100995207928288
+    second: "Peri Tozlu Su\u0308slu\u0308 Kavanoz_4"
+  - first:
+      213: 8577142090443717242
+    second: "Peri Tozlu Su\u0308slu\u0308 Kavanoz_5"
+  - first:
+      213: 6725535024435923114
+    second: "Peri Tozlu Su\u0308slu\u0308 Kavanoz_6"
+  - first:
+      213: -8228515659150413989
+    second: "Peri Tozlu Su\u0308slu\u0308 Kavanoz_7"
+  - first:
+      213: 6752549839774647935
+    second: "Peri Tozlu Su\u0308slu\u0308 Kavanoz_8"
+  - first:
+      213: -9046818004517831652
+    second: "Peri Tozlu Su\u0308slu\u0308 Kavanoz_9"
+  - first:
+      213: -4266429229957756488
+    second: "Peri Tozlu Su\u0308slu\u0308 Kavanoz_10"
+  - first:
+      213: 9037055203680624997
+    second: "Peri Tozlu Su\u0308slu\u0308 Kavanoz_11"
+  - first:
+      213: -8268784471768385937
+    second: "Peri Tozlu Su\u0308slu\u0308 Kavanoz_12"
+  - first:
+      213: 3720123665347417525
+    second: "Peri Tozlu Su\u0308slu\u0308 Kavanoz_13"
+  - first:
+      213: 2624819286095232147
+    second: "Peri Tozlu Su\u0308slu\u0308 Kavanoz_14"
+  - first:
+      213: -2596114110308711636
+    second: "Peri Tozlu Su\u0308slu\u0308 Kavanoz_15"
+  - first:
+      213: 7063096065350583577
+    second: "Peri Tozlu Su\u0308slu\u0308 Kavanoz_16"
+  - first:
+      213: -1339811510325923032
+    second: "Peri Tozlu Su\u0308slu\u0308 Kavanoz_17"
+  - first:
+      213: -6767170876714555964
+    second: "Peri Tozlu Su\u0308slu\u0308 Kavanoz_18"
+  - first:
+      213: -8241481187143167376
+    second: "Peri Tozlu Su\u0308slu\u0308 Kavanoz_19"
+  - first:
+      213: 1202161731665351211
+    second: "Peri Tozlu Su\u0308slu\u0308 Kavanoz_20"
+  - first:
+      213: 8650061695051639850
+    second: "Peri Tozlu Su\u0308slu\u0308 Kavanoz_21"
+  - first:
+      213: 618572244395767609
+    second: "Peri Tozlu Su\u0308slu\u0308 Kavanoz_22"
+  - first:
+      213: 6025851941125719078
+    second: "Peri Tozlu Su\u0308slu\u0308 Kavanoz_23"
+  - first:
+      213: -634622554966931571
+    second: "Peri Tozlu Su\u0308slu\u0308 Kavanoz_24"
+  - first:
+      213: -8003013824867341670
+    second: "Peri Tozlu Su\u0308slu\u0308 Kavanoz_25"
+  - first:
+      213: -7672199234804085779
+    second: "Peri Tozlu Su\u0308slu\u0308 Kavanoz_26"
+  - first:
+      213: 5195019674342636055
+    second: "Peri Tozlu Su\u0308slu\u0308 Kavanoz_27"
+  - first:
+      213: 9124607854771875370
+    second: "Peri Tozlu Su\u0308slu\u0308 Kavanoz_28"
+  - first:
+      213: 7965141096099684050
+    second: "Peri Tozlu Su\u0308slu\u0308 Kavanoz_29"
+  - first:
+      213: 5266548060330296453
+    second: "Peri Tozlu Su\u0308slu\u0308 Kavanoz_30"
+  - first:
+      213: 4823645090884081166
+    second: "Peri Tozlu Su\u0308slu\u0308 Kavanoz_31"
+  - first:
+      213: 6641790853785645661
+    second: "Peri Tozlu Su\u0308slu\u0308 Kavanoz_32"
+  - first:
+      213: 5976151294589728416
+    second: "Peri Tozlu Su\u0308slu\u0308 Kavanoz_33"
+  - first:
+      213: -3662942593483543472
+    second: "Peri Tozlu Su\u0308slu\u0308 Kavanoz_34"
+  - first:
+      213: -6899955069736185018
+    second: "Peri Tozlu Su\u0308slu\u0308 Kavanoz_35"
+  - first:
+      213: -3220778711868605816
+    second: "Peri Tozlu Su\u0308slu\u0308 Kavanoz_36"
+  - first:
+      213: 2311096827900872299
+    second: "Peri Tozlu Su\u0308slu\u0308 Kavanoz_37"
+  - first:
+      213: -5673695936266244955
+    second: "Peri Tozlu Su\u0308slu\u0308 Kavanoz_38"
+  - first:
+      213: -7123862471447993380
+    second: "Peri Tozlu Su\u0308slu\u0308 Kavanoz_39"
+  - first:
+      213: 1777394742466393224
+    second: "Peri Tozlu Su\u0308slu\u0308 Kavanoz_40"
+  - first:
+      213: -388370889315067917
+    second: "Peri Tozlu Su\u0308slu\u0308 Kavanoz_41"
+  - first:
+      213: -8138239053725342766
+    second: "Peri Tozlu Su\u0308slu\u0308 Kavanoz_42"
+  - first:
+      213: 2840043306625008599
+    second: "Peri Tozlu Su\u0308slu\u0308 Kavanoz_43"
+  - first:
+      213: -4547996714953113558
+    second: "Peri Tozlu Su\u0308slu\u0308 Kavanoz_44"
+  - first:
+      213: 5458807359604343352
+    second: "Peri Tozlu Su\u0308slu\u0308 Kavanoz_45"
+  - first:
+      213: 6970924729304736510
+    second: "Peri Tozlu Su\u0308slu\u0308 Kavanoz_46"
+  - first:
+      213: -2274005147598875853
+    second: "Peri Tozlu Su\u0308slu\u0308 Kavanoz_47"
+  - first:
+      213: -848127871036367252
+    second: "Peri Tozlu Su\u0308slu\u0308 Kavanoz_48"
+  - first:
+      213: 932396764491201814
+    second: "Peri Tozlu Su\u0308slu\u0308 Kavanoz_49"
+  - first:
+      213: 3333157484592266328
+    second: "Peri Tozlu Su\u0308slu\u0308 Kavanoz_50"
+  - first:
+      213: 1718572656131724071
+    second: "Peri Tozlu Su\u0308slu\u0308 Kavanoz_51"
+  - first:
+      213: 8267447676350558611
+    second: "Peri Tozlu Su\u0308slu\u0308 Kavanoz_52"
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "Peri Tozlu Su\u0308slu\u0308 Kavanoz_0"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1283
+        height: 1191
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78be31760bd57dc20800000000000000
+      internalID: 3231154269886606215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Peri Tozlu Su\u0308slu\u0308 Kavanoz_1"
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 1160
+        width: 30
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26e5126ca472abcd0800000000000000
+      internalID: -2541675837592084894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Peri Tozlu Su\u0308slu\u0308 Kavanoz_2"
+      rect:
+        serializedVersion: 2
+        x: 452
+        y: 1155
+        width: 107
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 085fa307b3d295d10800000000000000
+      internalID: 2114771233336391040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Peri Tozlu Su\u0308slu\u0308 Kavanoz_3"
+      rect:
+        serializedVersion: 2
+        x: 630
+        y: 1163
+        width: 27
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 630d3008b34e356a0800000000000000
+      internalID: -6461570096144592842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Peri Tozlu Su\u0308slu\u0308 Kavanoz_4"
+      rect:
+        serializedVersion: 2
+        x: 639
+        y: 1182
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e9103ed38e858170800000000000000
+      internalID: 8180100995207928288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Peri Tozlu Su\u0308slu\u0308 Kavanoz_5"
+      rect:
+        serializedVersion: 2
+        x: 705
+        y: 1182
+        width: 16
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7af2f0a941280770800000000000000
+      internalID: 8577142090443717242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Peri Tozlu Su\u0308slu\u0308 Kavanoz_6"
+      rect:
+        serializedVersion: 2
+        x: 898
+        y: 1179
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa883f7a876e55d50800000000000000
+      internalID: 6725535024435923114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Peri Tozlu Su\u0308slu\u0308 Kavanoz_7"
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 987
+        width: 23
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5fa993ca907ecd80800000000000000
+      internalID: -8228515659150413989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Peri Tozlu Su\u0308slu\u0308 Kavanoz_8"
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 886
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7683ef7d40e5bd50800000000000000
+      internalID: 6752549839774647935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Peri Tozlu Su\u0308slu\u0308 Kavanoz_9"
+      rect:
+        serializedVersion: 2
+        x: 1102
+        y: 900
+        width: 19
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1c3b1df4fe337280800000000000000
+      internalID: -9046818004517831652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Peri Tozlu Su\u0308slu\u0308 Kavanoz_10"
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 890
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b9460948399ac4c0800000000000000
+      internalID: -4266429229957756488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Peri Tozlu Su\u0308slu\u0308 Kavanoz_11"
+      rect:
+        serializedVersion: 2
+        x: 170
+        y: 866
+        width: 19
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 561aafec3d11a6d70800000000000000
+      internalID: 9037055203680624997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Peri Tozlu Su\u0308slu\u0308 Kavanoz_12"
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 848
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f66baf335506f3d80800000000000000
+      internalID: -8268784471768385937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Peri Tozlu Su\u0308slu\u0308 Kavanoz_13"
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 797
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b59e8973c880a330800000000000000
+      internalID: 3720123665347417525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Peri Tozlu Su\u0308slu\u0308 Kavanoz_14"
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 785
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39cfc4bdb3b3d6420800000000000000
+      internalID: 2624819286095232147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Peri Tozlu Su\u0308slu\u0308 Kavanoz_15"
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 690
+        width: 28
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c238ba2b8ffb8fbd0800000000000000
+      internalID: -2596114110308711636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Peri Tozlu Su\u0308slu\u0308 Kavanoz_16"
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 728
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9154ea51378250260800000000000000
+      internalID: 7063096065350583577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Peri Tozlu Su\u0308slu\u0308 Kavanoz_17"
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 718
+        width: 17
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8233b0da788086de0800000000000000
+      internalID: -1339811510325923032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Peri Tozlu Su\u0308slu\u0308 Kavanoz_18"
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 677
+        width: 13
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c56f0f01fd2612a0800000000000000
+      internalID: -6767170876714555964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Peri Tozlu Su\u0308slu\u0308 Kavanoz_19"
+      rect:
+        serializedVersion: 2
+        x: 1094
+        y: 685
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0725449868060ad80800000000000000
+      internalID: -8241481187143167376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Peri Tozlu Su\u0308slu\u0308 Kavanoz_20"
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 671
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b225b72c9bfeea010800000000000000
+      internalID: 1202161731665351211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Peri Tozlu Su\u0308slu\u0308 Kavanoz_21"
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 671
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2c24ca18413b0870800000000000000
+      internalID: 8650061695051639850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Peri Tozlu Su\u0308slu\u0308 Kavanoz_22"
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 639
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 937302fcd2c959800800000000000000
+      internalID: 618572244395767609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Peri Tozlu Su\u0308slu\u0308 Kavanoz_23"
+      rect:
+        serializedVersion: 2
+        x: 1100
+        y: 613
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62485e30a6020a350800000000000000
+      internalID: 6025851941125719078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Peri Tozlu Su\u0308slu\u0308 Kavanoz_24"
+      rect:
+        serializedVersion: 2
+        x: 1104
+        y: 617
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d87cebc062e5137f0800000000000000
+      internalID: -634622554966931571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Peri Tozlu Su\u0308slu\u0308 Kavanoz_25"
+      rect:
+        serializedVersion: 2
+        x: 1110
+        y: 613
+        width: 11
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9aed3cf3559fe090800000000000000
+      internalID: -8003013824867341670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Peri Tozlu Su\u0308slu\u0308 Kavanoz_26"
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 602
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: deb8a7be17fd68590800000000000000
+      internalID: -7672199234804085779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Peri Tozlu Su\u0308slu\u0308 Kavanoz_27"
+      rect:
+        serializedVersion: 2
+        x: 1100
+        y: 548
+        width: 17
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71abb529eda681840800000000000000
+      internalID: 5195019674342636055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Peri Tozlu Su\u0308slu\u0308 Kavanoz_28"
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 526
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2eaa6aef7e11ae70800000000000000
+      internalID: 9124607854771875370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Peri Tozlu Su\u0308slu\u0308 Kavanoz_29"
+      rect:
+        serializedVersion: 2
+        x: 1104
+        y: 485
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2de13e230add98e60800000000000000
+      internalID: 7965141096099684050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Peri Tozlu Su\u0308slu\u0308 Kavanoz_30"
+      rect:
+        serializedVersion: 2
+        x: 1150
+        y: 493
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5848288be89861940800000000000000
+      internalID: 5266548060330296453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Peri Tozlu Su\u0308slu\u0308 Kavanoz_31"
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 469
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e06d3b447a701f240800000000000000
+      internalID: 4823645090884081166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Peri Tozlu Su\u0308slu\u0308 Kavanoz_32"
+      rect:
+        serializedVersion: 2
+        x: 1102
+        y: 420
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d52f45087916c2c50800000000000000
+      internalID: 6641790853785645661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Peri Tozlu Su\u0308slu\u0308 Kavanoz_33"
+      rect:
+        serializedVersion: 2
+        x: 1097
+        y: 407
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a6f20e70fd8fe250800000000000000
+      internalID: 5976151294589728416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Peri Tozlu Su\u0308slu\u0308 Kavanoz_34"
+      rect:
+        serializedVersion: 2
+        x: 1102
+        y: 401
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05ce3ca4e1d9a2dc0800000000000000
+      internalID: -3662942593483543472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Peri Tozlu Su\u0308slu\u0308 Kavanoz_35"
+      rect:
+        serializedVersion: 2
+        x: 1094
+        y: 388
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 643183eeb6f6e30a0800000000000000
+      internalID: -6899955069736185018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Peri Tozlu Su\u0308slu\u0308 Kavanoz_36"
+      rect:
+        serializedVersion: 2
+        x: 1104
+        y: 299
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88a7ee273de7d43d0800000000000000
+      internalID: -3220778711868605816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Peri Tozlu Su\u0308slu\u0308 Kavanoz_37"
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 30
+        width: 25
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b66409cf15aa21020800000000000000
+      internalID: 2311096827900872299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Peri Tozlu Su\u0308slu\u0308 Kavanoz_38"
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 31
+        width: 31
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ace5434b9bf241b0800000000000000
+      internalID: -5673695936266244955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Peri Tozlu Su\u0308slu\u0308 Kavanoz_39"
+      rect:
+        serializedVersion: 2
+        x: 446
+        y: 17
+        width: 17
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd32b9873d4f22d90800000000000000
+      internalID: -7123862471447993380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Peri Tozlu Su\u0308slu\u0308 Kavanoz_40"
+      rect:
+        serializedVersion: 2
+        x: 798
+        y: 7
+        width: 57
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8843b5ae9139aa810800000000000000
+      internalID: 1777394742466393224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Peri Tozlu Su\u0308slu\u0308 Kavanoz_41"
+      rect:
+        serializedVersion: 2
+        x: 870
+        y: 23
+        width: 25
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f7d54ddbba3c9af0800000000000000
+      internalID: -388370889315067917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Peri Tozlu Su\u0308slu\u0308 Kavanoz_42"
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 31
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d36d79e2ba2f0f80800000000000000
+      internalID: -8138239053725342766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Peri Tozlu Su\u0308slu\u0308 Kavanoz_43"
+      rect:
+        serializedVersion: 2
+        x: 942
+        y: 45
+        width: 43
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d30c16175cd96720800000000000000
+      internalID: 2840043306625008599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Peri Tozlu Su\u0308slu\u0308 Kavanoz_44"
+      rect:
+        serializedVersion: 2
+        x: 380
+        y: 15
+        width: 21
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a208395851542e0c0800000000000000
+      internalID: -4547996714953113558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Peri Tozlu Su\u0308slu\u0308 Kavanoz_45"
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 31
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 832418e1f5491cb40800000000000000
+      internalID: 5458807359604343352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Peri Tozlu Su\u0308slu\u0308 Kavanoz_46"
+      rect:
+        serializedVersion: 2
+        x: 510
+        y: 17
+        width: 17
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef2e1369b13bdb060800000000000000
+      internalID: 6970924729304736510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Peri Tozlu Su\u0308slu\u0308 Kavanoz_47"
+      rect:
+        serializedVersion: 2
+        x: 860
+        y: 31
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33395ffcd5c1170e0800000000000000
+      internalID: -2274005147598875853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Peri Tozlu Su\u0308slu\u0308 Kavanoz_48"
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 15
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6ed4c2e138da34f0800000000000000
+      internalID: -848127871036367252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Peri Tozlu Su\u0308slu\u0308 Kavanoz_49"
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 11
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61db831dae980fc00800000000000000
+      internalID: 932396764491201814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Peri Tozlu Su\u0308slu\u0308 Kavanoz_50"
+      rect:
+        serializedVersion: 2
+        x: 698
+        y: 17
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85c7e898211c14e20800000000000000
+      internalID: 3333157484592266328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Peri Tozlu Su\u0308slu\u0308 Kavanoz_51"
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 7
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7235e61b9b899d710800000000000000
+      internalID: 1718572656131724071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Peri Tozlu Su\u0308slu\u0308 Kavanoz_52"
+      rect:
+        serializedVersion: 2
+        x: 786
+        y: 2
+        width: 11
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 391f00cdbdfdbb270800000000000000
+      internalID: 8267447676350558611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      "Peri Tozlu Su\u0308slu\u0308 Kavanoz_0": 3231154269886606215
+      "Peri Tozlu Su\u0308slu\u0308 Kavanoz_1": -2541675837592084894
+      "Peri Tozlu Su\u0308slu\u0308 Kavanoz_10": -4266429229957756488
+      "Peri Tozlu Su\u0308slu\u0308 Kavanoz_11": 9037055203680624997
+      "Peri Tozlu Su\u0308slu\u0308 Kavanoz_12": -8268784471768385937
+      "Peri Tozlu Su\u0308slu\u0308 Kavanoz_13": 3720123665347417525
+      "Peri Tozlu Su\u0308slu\u0308 Kavanoz_14": 2624819286095232147
+      "Peri Tozlu Su\u0308slu\u0308 Kavanoz_15": -2596114110308711636
+      "Peri Tozlu Su\u0308slu\u0308 Kavanoz_16": 7063096065350583577
+      "Peri Tozlu Su\u0308slu\u0308 Kavanoz_17": -1339811510325923032
+      "Peri Tozlu Su\u0308slu\u0308 Kavanoz_18": -6767170876714555964
+      "Peri Tozlu Su\u0308slu\u0308 Kavanoz_19": -8241481187143167376
+      "Peri Tozlu Su\u0308slu\u0308 Kavanoz_2": 2114771233336391040
+      "Peri Tozlu Su\u0308slu\u0308 Kavanoz_20": 1202161731665351211
+      "Peri Tozlu Su\u0308slu\u0308 Kavanoz_21": 8650061695051639850
+      "Peri Tozlu Su\u0308slu\u0308 Kavanoz_22": 618572244395767609
+      "Peri Tozlu Su\u0308slu\u0308 Kavanoz_23": 6025851941125719078
+      "Peri Tozlu Su\u0308slu\u0308 Kavanoz_24": -634622554966931571
+      "Peri Tozlu Su\u0308slu\u0308 Kavanoz_25": -8003013824867341670
+      "Peri Tozlu Su\u0308slu\u0308 Kavanoz_26": -7672199234804085779
+      "Peri Tozlu Su\u0308slu\u0308 Kavanoz_27": 5195019674342636055
+      "Peri Tozlu Su\u0308slu\u0308 Kavanoz_28": 9124607854771875370
+      "Peri Tozlu Su\u0308slu\u0308 Kavanoz_29": 7965141096099684050
+      "Peri Tozlu Su\u0308slu\u0308 Kavanoz_3": -6461570096144592842
+      "Peri Tozlu Su\u0308slu\u0308 Kavanoz_30": 5266548060330296453
+      "Peri Tozlu Su\u0308slu\u0308 Kavanoz_31": 4823645090884081166
+      "Peri Tozlu Su\u0308slu\u0308 Kavanoz_32": 6641790853785645661
+      "Peri Tozlu Su\u0308slu\u0308 Kavanoz_33": 5976151294589728416
+      "Peri Tozlu Su\u0308slu\u0308 Kavanoz_34": -3662942593483543472
+      "Peri Tozlu Su\u0308slu\u0308 Kavanoz_35": -6899955069736185018
+      "Peri Tozlu Su\u0308slu\u0308 Kavanoz_36": -3220778711868605816
+      "Peri Tozlu Su\u0308slu\u0308 Kavanoz_37": 2311096827900872299
+      "Peri Tozlu Su\u0308slu\u0308 Kavanoz_38": -5673695936266244955
+      "Peri Tozlu Su\u0308slu\u0308 Kavanoz_39": -7123862471447993380
+      "Peri Tozlu Su\u0308slu\u0308 Kavanoz_4": 8180100995207928288
+      "Peri Tozlu Su\u0308slu\u0308 Kavanoz_40": 1777394742466393224
+      "Peri Tozlu Su\u0308slu\u0308 Kavanoz_41": -388370889315067917
+      "Peri Tozlu Su\u0308slu\u0308 Kavanoz_42": -8138239053725342766
+      "Peri Tozlu Su\u0308slu\u0308 Kavanoz_43": 2840043306625008599
+      "Peri Tozlu Su\u0308slu\u0308 Kavanoz_44": -4547996714953113558
+      "Peri Tozlu Su\u0308slu\u0308 Kavanoz_45": 5458807359604343352
+      "Peri Tozlu Su\u0308slu\u0308 Kavanoz_46": 6970924729304736510
+      "Peri Tozlu Su\u0308slu\u0308 Kavanoz_47": -2274005147598875853
+      "Peri Tozlu Su\u0308slu\u0308 Kavanoz_48": -848127871036367252
+      "Peri Tozlu Su\u0308slu\u0308 Kavanoz_49": 932396764491201814
+      "Peri Tozlu Su\u0308slu\u0308 Kavanoz_5": 8577142090443717242
+      "Peri Tozlu Su\u0308slu\u0308 Kavanoz_50": 3333157484592266328
+      "Peri Tozlu Su\u0308slu\u0308 Kavanoz_51": 1718572656131724071
+      "Peri Tozlu Su\u0308slu\u0308 Kavanoz_52": 8267447676350558611
+      "Peri Tozlu Su\u0308slu\u0308 Kavanoz_6": 6725535024435923114
+      "Peri Tozlu Su\u0308slu\u0308 Kavanoz_7": -8228515659150413989
+      "Peri Tozlu Su\u0308slu\u0308 Kavanoz_8": 6752549839774647935
+      "Peri Tozlu Su\u0308slu\u0308 Kavanoz_9": -9046818004517831652
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

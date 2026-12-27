@@ -1,0 +1,2420 @@
+fileFormatVersion: 2
+guid: df4f81fb8307741adbe55a1041d2d155
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5413281135067158964
+    second: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_0"
+  - first:
+      213: -4945209920972992747
+    second: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_1"
+  - first:
+      213: -4762648860751036172
+    second: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_2"
+  - first:
+      213: 362867686909156221
+    second: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_3"
+  - first:
+      213: -1401725183937039275
+    second: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_4"
+  - first:
+      213: -2277205330707688612
+    second: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_5"
+  - first:
+      213: -1684784849371460098
+    second: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_6"
+  - first:
+      213: 5585190724086111025
+    second: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_7"
+  - first:
+      213: -8963271612272076417
+    second: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_8"
+  - first:
+      213: 7581330164723850719
+    second: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_9"
+  - first:
+      213: -2738668924112385837
+    second: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_10"
+  - first:
+      213: 938240111021785134
+    second: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_11"
+  - first:
+      213: 5986215519592314605
+    second: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_12"
+  - first:
+      213: -6147096090575583503
+    second: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_13"
+  - first:
+      213: -771583759323107786
+    second: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_14"
+  - first:
+      213: 9133710730431425970
+    second: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_15"
+  - first:
+      213: -611199847334173406
+    second: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_16"
+  - first:
+      213: 3667316563799882042
+    second: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_17"
+  - first:
+      213: 8642556455340401447
+    second: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_18"
+  - first:
+      213: -5892559715393872553
+    second: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_19"
+  - first:
+      213: -1976118356342492237
+    second: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_20"
+  - first:
+      213: -2423060074227010992
+    second: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_21"
+  - first:
+      213: -5647735474466430661
+    second: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_22"
+  - first:
+      213: -8137877090680300542
+    second: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_23"
+  - first:
+      213: 312259390013834363
+    second: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_24"
+  - first:
+      213: 7356062601950259384
+    second: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_25"
+  - first:
+      213: 6223028805708382726
+    second: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_26"
+  - first:
+      213: 7603747838100352738
+    second: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_27"
+  - first:
+      213: -1513984682848845270
+    second: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_28"
+  - first:
+      213: 7966248556487901228
+    second: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_29"
+  - first:
+      213: -2796724173147147488
+    second: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_30"
+  - first:
+      213: -7042826454039873177
+    second: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_31"
+  - first:
+      213: -1324636165394197158
+    second: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_32"
+  - first:
+      213: 8643394287463651671
+    second: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_33"
+  - first:
+      213: 8158682081588117637
+    second: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_34"
+  - first:
+      213: -4535007636449336000
+    second: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_35"
+  - first:
+      213: -3842476713390650077
+    second: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_36"
+  - first:
+      213: 2700251643206925919
+    second: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_37"
+  - first:
+      213: 3459477508127149587
+    second: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_38"
+  - first:
+      213: -5761710861524957063
+    second: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_39"
+  - first:
+      213: 48990094544810989
+    second: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_40"
+  - first:
+      213: 3212860235153256260
+    second: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_41"
+  - first:
+      213: -9166609258439255061
+    second: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_42"
+  - first:
+      213: -2966767580911748501
+    second: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_43"
+  - first:
+      213: 4307675994091017432
+    second: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_44"
+  - first:
+      213: 4656005172599245709
+    second: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_45"
+  - first:
+      213: 4222415465310413311
+    second: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_46"
+  - first:
+      213: 21653330921606221
+    second: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_47"
+  - first:
+      213: -4262726394332864013
+    second: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_48"
+  - first:
+      213: 2004771314519636447
+    second: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_49"
+  - first:
+      213: 7060033338059310990
+    second: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_50"
+  - first:
+      213: -5018291942693422195
+    second: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_51"
+  - first:
+      213: -4384377577426765289
+    second: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_52"
+  - first:
+      213: 8545761779077789484
+    second: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_53"
+  - first:
+      213: 4977935081617345081
+    second: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_54"
+  - first:
+      213: 5818917902298799800
+    second: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_55"
+  - first:
+      213: 2784942273608959465
+    second: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_56"
+  - first:
+      213: -3733891198112014410
+    second: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_57"
+  - first:
+      213: -2609311154725268848
+    second: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_58"
+  - first:
+      213: -3882827361315568978
+    second: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_59"
+  - first:
+      213: -1609839279555768168
+    second: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_60"
+  - first:
+      213: -3429302784601082327
+    second: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_61"
+  - first:
+      213: -7126331609791949979
+    second: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_62"
+  - first:
+      213: -753338456593936318
+    second: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_63"
+  - first:
+      213: 7894738720579076566
+    second: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_64"
+  - first:
+      213: -5802606033352698576
+    second: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_65"
+  - first:
+      213: 4007786727819918760
+    second: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_66"
+  - first:
+      213: -1030398077921267494
+    second: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_67"
+  - first:
+      213: 1303618488116388077
+    second: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_68"
+  - first:
+      213: -497220465401428202
+    second: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_69"
+  - first:
+      213: 7390772435568554834
+    second: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_70"
+  - first:
+      213: -2020832908044412761
+    second: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_71"
+  - first:
+      213: -6672938435315927550
+    second: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_72"
+  - first:
+      213: -5421215229903264183
+    second: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_73"
+  - first:
+      213: 1291366082065937431
+    second: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_74"
+  - first:
+      213: -6826271714567266314
+    second: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_75"
+  - first:
+      213: 7976715975081575858
+    second: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_76"
+  - first:
+      213: 1691913402317840041
+    second: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_77"
+  - first:
+      213: -3173959842498805045
+    second: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_78"
+  - first:
+      213: -7636999109656608585
+    second: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_79"
+  - first:
+      213: -6329952723628708421
+    second: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_80"
+  - first:
+      213: 4561615825057823702
+    second: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_81"
+  - first:
+      213: -7841447139780396530
+    second: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_82"
+  - first:
+      213: -6732950030553965166
+    second: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_83"
+  - first:
+      213: 3781721687890008538
+    second: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_84"
+  - first:
+      213: -8605636565082248529
+    second: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_85"
+  - first:
+      213: -6851628811906750269
+    second: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_86"
+  - first:
+      213: -8162967161537679491
+    second: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_87"
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_0"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1299
+        height: 1007
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b95005f286df1b40800000000000000
+      internalID: 5413281135067158964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_1"
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 977
+        width: 37
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51fcaa817c51f5bb0800000000000000
+      internalID: -4945209920972992747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_2"
+      rect:
+        serializedVersion: 2
+        x: 1248
+        y: 0
+        width: 271
+        height: 1008
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f00401481ca7edb0800000000000000
+      internalID: -4762648860751036172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_3"
+      rect:
+        serializedVersion: 2
+        x: 550
+        y: 919
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7b10ba1d3a290500800000000000000
+      internalID: 362867686909156221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_4"
+      rect:
+        serializedVersion: 2
+        x: 814
+        y: 853
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 554b6b23f521c8ce0800000000000000
+      internalID: -1401725183937039275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_5"
+      rect:
+        serializedVersion: 2
+        x: 846
+        y: 849
+        width: 17
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c53da8e11ddb560e0800000000000000
+      internalID: -2277205330707688612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_6"
+      rect:
+        serializedVersion: 2
+        x: 862
+        y: 854
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efd014a1b117e98e0800000000000000
+      internalID: -1684784849371460098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_7"
+      rect:
+        serializedVersion: 2
+        x: 1512
+        y: 775
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13b95f73f55928d40800000000000000
+      internalID: 5585190724086111025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_8"
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 529
+        width: 135
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f791e2545ff0c9380800000000000000
+      internalID: -8963271612272076417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_9"
+      rect:
+        serializedVersion: 2
+        x: 1366
+        y: 671
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdd91510e9b463960800000000000000
+      internalID: 7581330164723850719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_10"
+      rect:
+        serializedVersion: 2
+        x: 1296
+        y: 593
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d841e4af1b4ef9d0800000000000000
+      internalID: -2738668924112385837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_11"
+      rect:
+        serializedVersion: 2
+        x: 1302
+        y: 593
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e200a73f86c450d00800000000000000
+      internalID: 938240111021785134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_12"
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 453
+        width: 49
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de6fa3a7c4f431350800000000000000
+      internalID: 5986215519592314605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_13"
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 521
+        width: 11
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f6cc01aca021baa0800000000000000
+      internalID: -6147096090575583503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_14"
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 441
+        width: 53
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63ee51fa8a8ca45f0800000000000000
+      internalID: -771583759323107786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_15"
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 486
+        width: 11
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bde980548571ce70800000000000000
+      internalID: 9133710730431425970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_16"
+      rect:
+        serializedVersion: 2
+        x: 1276
+        y: 447
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 225afd42af49487f0800000000000000
+      internalID: -611199847334173406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_17"
+      rect:
+        serializedVersion: 2
+        x: 1286
+        y: 447
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a39b2380cfce4e230800000000000000
+      internalID: 3667316563799882042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_18"
+      rect:
+        serializedVersion: 2
+        x: 318
+        y: 387
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 723e2df4e4780f770800000000000000
+      internalID: 8642556455340401447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_19"
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 382
+        width: 27
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75ddb22b82c693ea0800000000000000
+      internalID: -5892559715393872553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_20"
+      rect:
+        serializedVersion: 2
+        x: 1246
+        y: 367
+        width: 41
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b3b31823da6394e0800000000000000
+      internalID: -1976118356342492237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_21"
+      rect:
+        serializedVersion: 2
+        x: 1286
+        y: 385
+        width: 25
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 052744e43bf8f5ed0800000000000000
+      internalID: -2423060074227010992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_22"
+      rect:
+        serializedVersion: 2
+        x: 1286
+        y: 357
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b316e0b42863f91b0800000000000000
+      internalID: -5647735474466430661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_23"
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 321
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20c163007e3701f80800000000000000
+      internalID: -8137877090680300542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_24"
+      rect:
+        serializedVersion: 2
+        x: 238
+        y: 318
+        width: 21
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b740e83c24e555400800000000000000
+      internalID: 312259390013834363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_25"
+      rect:
+        serializedVersion: 2
+        x: 302
+        y: 335
+        width: 23
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b8e7ce56fbf51660800000000000000
+      internalID: 7356062601950259384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_26"
+      rect:
+        serializedVersion: 2
+        x: 1122
+        y: 231
+        width: 69
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 602854f4ab3ac5650800000000000000
+      internalID: 6223028805708382726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_27"
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 281
+        width: 35
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2eead935f50f58960800000000000000
+      internalID: 7603747838100352738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_28"
+      rect:
+        serializedVersion: 2
+        x: 454
+        y: 237
+        width: 75
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a22896fc3fe3dfae0800000000000000
+      internalID: -1513984682848845270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_29"
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 287
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c200ee9eadccd8e60800000000000000
+      internalID: 7966248556487901228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_30"
+      rect:
+        serializedVersion: 2
+        x: 788
+        y: 289
+        width: 25
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 023f0d4ae2a0039d0800000000000000
+      internalID: -2796724173147147488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_31"
+      rect:
+        serializedVersion: 2
+        x: 1038
+        y: 271
+        width: 9
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 769ba3097aad24e90800000000000000
+      internalID: -7042826454039873177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_32"
+      rect:
+        serializedVersion: 2
+        x: 1084
+        y: 287
+        width: 19
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a551b010d62fd9de0800000000000000
+      internalID: -1324636165394197158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_33"
+      rect:
+        serializedVersion: 2
+        x: 1264
+        y: 273
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75959ed4f4183f770800000000000000
+      internalID: 8643394287463651671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_34"
+      rect:
+        serializedVersion: 2
+        x: 1270
+        y: 270
+        width: 9
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 580876c6026793170800000000000000
+      internalID: 8158682081588117637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_35"
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 261
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 045e0c7059a6011c0800000000000000
+      internalID: -4535007636449336000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_36"
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 271
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32dc3a899c7ccaac0800000000000000
+      internalID: -3842476713390650077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_37"
+      rect:
+        serializedVersion: 2
+        x: 1014
+        y: 225
+        width: 23
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5e738d1098397520800000000000000
+      internalID: 2700251643206925919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_38"
+      rect:
+        serializedVersion: 2
+        x: 1038
+        y: 241
+        width: 33
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31e4f5ce678820030800000000000000
+      internalID: 3459477508127149587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_39"
+      rect:
+        serializedVersion: 2
+        x: 1108
+        y: 253
+        width: 19
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9788b409f7a4a00b0800000000000000
+      internalID: -5761710861524957063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_40"
+      rect:
+        serializedVersion: 2
+        x: 1194
+        y: 239
+        width: 21
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de33bde3b3c0ea000800000000000000
+      internalID: 48990094544810989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_41"
+      rect:
+        serializedVersion: 2
+        x: 1240
+        y: 271
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44fa9458c5f569c20800000000000000
+      internalID: 3212860235153256260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_42"
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 229
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bebdbeb3279a9c080800000000000000
+      internalID: -9166609258439255061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_43"
+      rect:
+        serializedVersion: 2
+        x: 387
+        y: 237
+        width: 16
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6a3c909a9ce3d6d0800000000000000
+      internalID: -2966767580911748501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_44"
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 185
+        width: 33
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d4d54b5e70f7cb30800000000000000
+      internalID: 4307675994091017432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_45"
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 233
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8bc82139047d9040800000000000000
+      internalID: 4656005172599245709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_46"
+      rect:
+        serializedVersion: 2
+        x: 534
+        y: 239
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff161ff8e78099a30800000000000000
+      internalID: 4222415465310413311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_47"
+      rect:
+        serializedVersion: 2
+        x: 724
+        y: 173
+        width: 71
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4c49c9f69dec4000800000000000000
+      internalID: 21653330921606221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_48"
+      rect:
+        serializedVersion: 2
+        x: 1114
+        y: 243
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f1ab13ede0c7d4c0800000000000000
+      internalID: -4262726394332864013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_49"
+      rect:
+        serializedVersion: 2
+        x: 1166
+        y: 231
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd9f5d983e062db10800000000000000
+      internalID: 2004771314519636447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_50"
+      rect:
+        serializedVersion: 2
+        x: 616
+        y: 214
+        width: 7
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e87c0715ae64af160800000000000000
+      internalID: 7060033338059310990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_51"
+      rect:
+        serializedVersion: 2
+        x: 622
+        y: 213
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8bbd80f0127b5ab0800000000000000
+      internalID: -5018291942693422195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_52"
+      rect:
+        serializedVersion: 2
+        x: 790
+        y: 227
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71a3a40a2df8723c0800000000000000
+      internalID: -4384377577426765289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_53"
+      rect:
+        serializedVersion: 2
+        x: 814
+        y: 141
+        width: 85
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c27ba098f05a89670800000000000000
+      internalID: 8545761779077789484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_54"
+      rect:
+        serializedVersion: 2
+        x: 984
+        y: 215
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93ac1ce159d251540800000000000000
+      internalID: 4977935081617345081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_55"
+      rect:
+        serializedVersion: 2
+        x: 1072
+        y: 229
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8be5eaf8003f0c050800000000000000
+      internalID: 5818917902298799800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_56"
+      rect:
+        serializedVersion: 2
+        x: 366
+        y: 196
+        width: 13
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e54e6a1e3a16a620800000000000000
+      internalID: 2784942273608959465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_57"
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 213
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bf53920dbd8e2cc0800000000000000
+      internalID: -3733891198112014410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_58"
+      rect:
+        serializedVersion: 2
+        x: 468
+        y: 191
+        width: 26
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 092d22a545dd9cbd0800000000000000
+      internalID: -2609311154725268848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_59"
+      rect:
+        serializedVersion: 2
+        x: 486
+        y: 207
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea24e94461d6d1ac0800000000000000
+      internalID: -3882827361315568978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_60"
+      rect:
+        serializedVersion: 2
+        x: 630
+        y: 209
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8909b9c54b3b8a9e0800000000000000
+      internalID: -1609839279555768168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_61"
+      rect:
+        serializedVersion: 2
+        x: 808
+        y: 209
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9263890694ba860d0800000000000000
+      internalID: -3429302784601082327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_62"
+      rect:
+        serializedVersion: 2
+        x: 910
+        y: 205
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56396b6682f2a1d90800000000000000
+      internalID: -7126331609791949979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_63"
+      rect:
+        serializedVersion: 2
+        x: 970
+        y: 209
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 240d3134aaa9b85f0800000000000000
+      internalID: -753338456593936318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_64"
+      rect:
+        serializedVersion: 2
+        x: 1054
+        y: 207
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d143aac90fbf8d60800000000000000
+      internalID: 7894738720579076566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_65"
+      rect:
+        serializedVersion: 2
+        x: 1246
+        y: 203
+        width: 17
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03559726e80097fa0800000000000000
+      internalID: -5802606033352698576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_66"
+      rect:
+        serializedVersion: 2
+        x: 438
+        y: 183
+        width: 17
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ad3b377bc48e9730800000000000000
+      internalID: 4007786727819918760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_67"
+      rect:
+        serializedVersion: 2
+        x: 490
+        y: 195
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad0f14c486a43b1f0800000000000000
+      internalID: -1030398077921267494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_68"
+      rect:
+        serializedVersion: 2
+        x: 502
+        y: 173
+        width: 19
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de02fcaab12671210800000000000000
+      internalID: 1303618488116388077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_69"
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 187
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61781b00f948919f0800000000000000
+      internalID: -497220465401428202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_70"
+      rect:
+        serializedVersion: 2
+        x: 542
+        y: 189
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 253ffc54f5c419660800000000000000
+      internalID: 7390772435568554834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_71"
+      rect:
+        serializedVersion: 2
+        x: 582
+        y: 190
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a8d79d4d2f84f3e0800000000000000
+      internalID: -2020832908044412761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_72"
+      rect:
+        serializedVersion: 2
+        x: 638
+        y: 165
+        width: 15
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20671fa09d5f463a0800000000000000
+      internalID: -6672938435315927550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_73"
+      rect:
+        serializedVersion: 2
+        x: 690
+        y: 169
+        width: 19
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 946ada2a879f3c4b0800000000000000
+      internalID: -5421215229903264183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_74"
+      rect:
+        serializedVersion: 2
+        x: 902
+        y: 189
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71437841c9adbe110800000000000000
+      internalID: 1291366082065937431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_75"
+      rect:
+        serializedVersion: 2
+        x: 1006
+        y: 173
+        width: 23
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ffdbe0fa063441a0800000000000000
+      internalID: -6826271714567266314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_76"
+      rect:
+        serializedVersion: 2
+        x: 498
+        y: 187
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b5cbe8baecf2be60800000000000000
+      internalID: 7976715975081575858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_77"
+      rect:
+        serializedVersion: 2
+        x: 934
+        y: 174
+        width: 9
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ae90e77642ea7710800000000000000
+      internalID: 1691913402317840041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_78"
+      rect:
+        serializedVersion: 2
+        x: 558
+        y: 156
+        width: 25
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc20180f654d3f3d0800000000000000
+      internalID: -3173959842498805045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_79"
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 145
+        width: 17
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b081f6b5cde30690800000000000000
+      internalID: -7636999109656608585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_80"
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 141
+        width: 41
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbd281f098d7728a0800000000000000
+      internalID: -6329952723628708421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_81"
+      rect:
+        serializedVersion: 2
+        x: 806
+        y: 151
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6db3f56ac6d1e4f30800000000000000
+      internalID: 4561615825057823702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_82"
+      rect:
+        serializedVersion: 2
+        x: 892
+        y: 163
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0af2644f559d2390800000000000000
+      internalID: -7841447139780396530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_83"
+      rect:
+        serializedVersion: 2
+        x: 902
+        y: 167
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29d1062be91cf82a0800000000000000
+      internalID: -6732950030553965166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_84"
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 159
+        width: 11
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad91316b6df5b7430800000000000000
+      internalID: 3781721687890008538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_85"
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 135
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: faae8208323a29880800000000000000
+      internalID: -8605636565082248529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_86"
+      rect:
+        serializedVersion: 2
+        x: 846
+        y: 110
+        width: 9
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c86775a5ef1ae0a0800000000000000
+      internalID: -6851628811906750269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_87"
+      rect:
+        serializedVersion: 2
+        x: 874
+        y: 38
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7f2e57ad9057be80800000000000000
+      internalID: -8162967161537679491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_0": 5413281135067158964
+      "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_1": -4945209920972992747
+      "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_10": -2738668924112385837
+      "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_11": 938240111021785134
+      "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_12": 5986215519592314605
+      "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_13": -6147096090575583503
+      "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_14": -771583759323107786
+      "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_15": 9133710730431425970
+      "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_16": -611199847334173406
+      "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_17": 3667316563799882042
+      "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_18": 8642556455340401447
+      "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_19": -5892559715393872553
+      "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_2": -4762648860751036172
+      "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_20": -1976118356342492237
+      "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_21": -2423060074227010992
+      "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_22": -5647735474466430661
+      "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_23": -8137877090680300542
+      "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_24": 312259390013834363
+      "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_25": 7356062601950259384
+      "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_26": 6223028805708382726
+      "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_27": 7603747838100352738
+      "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_28": -1513984682848845270
+      "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_29": 7966248556487901228
+      "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_3": 362867686909156221
+      "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_30": -2796724173147147488
+      "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_31": -7042826454039873177
+      "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_32": -1324636165394197158
+      "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_33": 8643394287463651671
+      "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_34": 8158682081588117637
+      "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_35": -4535007636449336000
+      "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_36": -3842476713390650077
+      "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_37": 2700251643206925919
+      "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_38": 3459477508127149587
+      "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_39": -5761710861524957063
+      "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_4": -1401725183937039275
+      "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_40": 48990094544810989
+      "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_41": 3212860235153256260
+      "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_42": -9166609258439255061
+      "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_43": -2966767580911748501
+      "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_44": 4307675994091017432
+      "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_45": 4656005172599245709
+      "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_46": 4222415465310413311
+      "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_47": 21653330921606221
+      "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_48": -4262726394332864013
+      "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_49": 2004771314519636447
+      "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_5": -2277205330707688612
+      "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_50": 7060033338059310990
+      "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_51": -5018291942693422195
+      "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_52": -4384377577426765289
+      "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_53": 8545761779077789484
+      "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_54": 4977935081617345081
+      "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_55": 5818917902298799800
+      "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_56": 2784942273608959465
+      "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_57": -3733891198112014410
+      "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_58": -2609311154725268848
+      "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_59": -3882827361315568978
+      "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_6": -1684784849371460098
+      "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_60": -1609839279555768168
+      "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_61": -3429302784601082327
+      "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_62": -7126331609791949979
+      "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_63": -753338456593936318
+      "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_64": 7894738720579076566
+      "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_65": -5802606033352698576
+      "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_66": 4007786727819918760
+      "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_67": -1030398077921267494
+      "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_68": 1303618488116388077
+      "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_69": -497220465401428202
+      "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_7": 5585190724086111025
+      "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_70": 7390772435568554834
+      "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_71": -2020832908044412761
+      "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_72": -6672938435315927550
+      "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_73": -5421215229903264183
+      "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_74": 1291366082065937431
+      "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_75": -6826271714567266314
+      "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_76": 7976715975081575858
+      "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_77": 1691913402317840041
+      "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_78": -3173959842498805045
+      "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_79": -7636999109656608585
+      "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_8": -8963271612272076417
+      "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_80": -6329952723628708421
+      "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_81": 4561615825057823702
+      "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_82": -7841447139780396530
+      "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_83": -6732950030553965166
+      "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_84": 3781721687890008538
+      "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_85": -8605636565082248529
+      "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_86": -6851628811906750269
+      "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_87": -8162967161537679491
+      "Karanl\u0131kta Parlayan Alt\u0131n Peri Tozu_9": 7581330164723850719
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

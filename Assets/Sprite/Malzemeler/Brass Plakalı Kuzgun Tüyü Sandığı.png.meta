@@ -1,0 +1,1380 @@
+fileFormatVersion: 2
+guid: 4d23480f53b7e4efd8cad60c1829cea4
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7041369685150834843
+    second: "Brass Plakal\u0131 Kuzgun Tu\u0308yu\u0308 Sand\u0131g\u0306\u0131_0"
+  - first:
+      213: -5315784904458864299
+    second: "Brass Plakal\u0131 Kuzgun Tu\u0308yu\u0308 Sand\u0131g\u0306\u0131_1"
+  - first:
+      213: 8635503273522838718
+    second: "Brass Plakal\u0131 Kuzgun Tu\u0308yu\u0308 Sand\u0131g\u0306\u0131_2"
+  - first:
+      213: 2155217466206374116
+    second: "Brass Plakal\u0131 Kuzgun Tu\u0308yu\u0308 Sand\u0131g\u0306\u0131_3"
+  - first:
+      213: 5982010683001549504
+    second: "Brass Plakal\u0131 Kuzgun Tu\u0308yu\u0308 Sand\u0131g\u0306\u0131_4"
+  - first:
+      213: -4416164849467206945
+    second: "Brass Plakal\u0131 Kuzgun Tu\u0308yu\u0308 Sand\u0131g\u0306\u0131_5"
+  - first:
+      213: 329553921228122359
+    second: "Brass Plakal\u0131 Kuzgun Tu\u0308yu\u0308 Sand\u0131g\u0306\u0131_6"
+  - first:
+      213: -2891698853137929097
+    second: "Brass Plakal\u0131 Kuzgun Tu\u0308yu\u0308 Sand\u0131g\u0306\u0131_7"
+  - first:
+      213: 7843226587436401228
+    second: "Brass Plakal\u0131 Kuzgun Tu\u0308yu\u0308 Sand\u0131g\u0306\u0131_8"
+  - first:
+      213: 7495080671295285233
+    second: "Brass Plakal\u0131 Kuzgun Tu\u0308yu\u0308 Sand\u0131g\u0306\u0131_9"
+  - first:
+      213: -1386187527575284363
+    second: "Brass Plakal\u0131 Kuzgun Tu\u0308yu\u0308 Sand\u0131g\u0306\u0131_10"
+  - first:
+      213: -8990877269260514901
+    second: "Brass Plakal\u0131 Kuzgun Tu\u0308yu\u0308 Sand\u0131g\u0306\u0131_11"
+  - first:
+      213: 5893880448654791898
+    second: "Brass Plakal\u0131 Kuzgun Tu\u0308yu\u0308 Sand\u0131g\u0306\u0131_12"
+  - first:
+      213: -8933503512227626275
+    second: "Brass Plakal\u0131 Kuzgun Tu\u0308yu\u0308 Sand\u0131g\u0306\u0131_13"
+  - first:
+      213: -6847497243098338614
+    second: "Brass Plakal\u0131 Kuzgun Tu\u0308yu\u0308 Sand\u0131g\u0306\u0131_14"
+  - first:
+      213: 6803204294581562490
+    second: "Brass Plakal\u0131 Kuzgun Tu\u0308yu\u0308 Sand\u0131g\u0306\u0131_15"
+  - first:
+      213: -3379535324996916156
+    second: "Brass Plakal\u0131 Kuzgun Tu\u0308yu\u0308 Sand\u0131g\u0306\u0131_16"
+  - first:
+      213: 1316838728725392061
+    second: "Brass Plakal\u0131 Kuzgun Tu\u0308yu\u0308 Sand\u0131g\u0306\u0131_17"
+  - first:
+      213: -2312465241527214824
+    second: "Brass Plakal\u0131 Kuzgun Tu\u0308yu\u0308 Sand\u0131g\u0306\u0131_18"
+  - first:
+      213: 3511290047268718903
+    second: "Brass Plakal\u0131 Kuzgun Tu\u0308yu\u0308 Sand\u0131g\u0306\u0131_19"
+  - first:
+      213: -1870272337399120913
+    second: "Brass Plakal\u0131 Kuzgun Tu\u0308yu\u0308 Sand\u0131g\u0306\u0131_20"
+  - first:
+      213: 6273304799352740134
+    second: "Brass Plakal\u0131 Kuzgun Tu\u0308yu\u0308 Sand\u0131g\u0306\u0131_21"
+  - first:
+      213: -5100534983442403709
+    second: "Brass Plakal\u0131 Kuzgun Tu\u0308yu\u0308 Sand\u0131g\u0306\u0131_22"
+  - first:
+      213: -4173646140206862146
+    second: "Brass Plakal\u0131 Kuzgun Tu\u0308yu\u0308 Sand\u0131g\u0306\u0131_23"
+  - first:
+      213: -4233485204995327539
+    second: "Brass Plakal\u0131 Kuzgun Tu\u0308yu\u0308 Sand\u0131g\u0306\u0131_24"
+  - first:
+      213: 7322866241308790162
+    second: "Brass Plakal\u0131 Kuzgun Tu\u0308yu\u0308 Sand\u0131g\u0306\u0131_25"
+  - first:
+      213: 2325001335360621095
+    second: "Brass Plakal\u0131 Kuzgun Tu\u0308yu\u0308 Sand\u0131g\u0306\u0131_26"
+  - first:
+      213: 3250601726723230998
+    second: "Brass Plakal\u0131 Kuzgun Tu\u0308yu\u0308 Sand\u0131g\u0306\u0131_27"
+  - first:
+      213: 6884741231061000325
+    second: "Brass Plakal\u0131 Kuzgun Tu\u0308yu\u0308 Sand\u0131g\u0306\u0131_28"
+  - first:
+      213: -6242554796817400623
+    second: "Brass Plakal\u0131 Kuzgun Tu\u0308yu\u0308 Sand\u0131g\u0306\u0131_29"
+  - first:
+      213: 5755625546743385928
+    second: "Brass Plakal\u0131 Kuzgun Tu\u0308yu\u0308 Sand\u0131g\u0306\u0131_30"
+  - first:
+      213: 2917625144960550422
+    second: "Brass Plakal\u0131 Kuzgun Tu\u0308yu\u0308 Sand\u0131g\u0306\u0131_31"
+  - first:
+      213: 21679997446116419
+    second: "Brass Plakal\u0131 Kuzgun Tu\u0308yu\u0308 Sand\u0131g\u0306\u0131_32"
+  - first:
+      213: 3268423508143673065
+    second: "Brass Plakal\u0131 Kuzgun Tu\u0308yu\u0308 Sand\u0131g\u0306\u0131_33"
+  - first:
+      213: 4974678591736949592
+    second: "Brass Plakal\u0131 Kuzgun Tu\u0308yu\u0308 Sand\u0131g\u0306\u0131_34"
+  - first:
+      213: -4164027874168086087
+    second: "Brass Plakal\u0131 Kuzgun Tu\u0308yu\u0308 Sand\u0131g\u0306\u0131_35"
+  - first:
+      213: -7285566700839115528
+    second: "Brass Plakal\u0131 Kuzgun Tu\u0308yu\u0308 Sand\u0131g\u0306\u0131_36"
+  - first:
+      213: 5432240997164682313
+    second: "Brass Plakal\u0131 Kuzgun Tu\u0308yu\u0308 Sand\u0131g\u0306\u0131_37"
+  - first:
+      213: -2768932367149401575
+    second: "Brass Plakal\u0131 Kuzgun Tu\u0308yu\u0308 Sand\u0131g\u0306\u0131_38"
+  - first:
+      213: 3549789571357746730
+    second: "Brass Plakal\u0131 Kuzgun Tu\u0308yu\u0308 Sand\u0131g\u0306\u0131_39"
+  - first:
+      213: 1276589973064308041
+    second: "Brass Plakal\u0131 Kuzgun Tu\u0308yu\u0308 Sand\u0131g\u0306\u0131_40"
+  - first:
+      213: -11664723935271447
+    second: "Brass Plakal\u0131 Kuzgun Tu\u0308yu\u0308 Sand\u0131g\u0306\u0131_41"
+  - first:
+      213: 5793795462230381719
+    second: "Brass Plakal\u0131 Kuzgun Tu\u0308yu\u0308 Sand\u0131g\u0306\u0131_42"
+  - first:
+      213: 884708965990339598
+    second: "Brass Plakal\u0131 Kuzgun Tu\u0308yu\u0308 Sand\u0131g\u0306\u0131_43"
+  - first:
+      213: 1119423406251099562
+    second: "Brass Plakal\u0131 Kuzgun Tu\u0308yu\u0308 Sand\u0131g\u0306\u0131_44"
+  - first:
+      213: -9181559986868242004
+    second: "Brass Plakal\u0131 Kuzgun Tu\u0308yu\u0308 Sand\u0131g\u0306\u0131_45"
+  - first:
+      213: -4562353831336373178
+    second: "Brass Plakal\u0131 Kuzgun Tu\u0308yu\u0308 Sand\u0131g\u0306\u0131_46"
+  - first:
+      213: -9073201787797478754
+    second: "Brass Plakal\u0131 Kuzgun Tu\u0308yu\u0308 Sand\u0131g\u0306\u0131_47"
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "Brass Plakal\u0131 Kuzgun Tu\u0308yu\u0308 Sand\u0131g\u0306\u0131_0"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1477
+        height: 1024
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56f51600497084e90800000000000000
+      internalID: -7041369685150834843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Brass Plakal\u0131 Kuzgun Tu\u0308yu\u0308 Sand\u0131g\u0306\u0131_1"
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 975
+        width: 23
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 559785b2bc98a36b0800000000000000
+      internalID: -5315784904458864299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Brass Plakal\u0131 Kuzgun Tu\u0308yu\u0308 Sand\u0131g\u0306\u0131_2"
+      rect:
+        serializedVersion: 2
+        x: 983
+        y: 973
+        width: 58
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebc3d03797877d770800000000000000
+      internalID: 8635503273522838718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Brass Plakal\u0131 Kuzgun Tu\u0308yu\u0308 Sand\u0131g\u0306\u0131_3"
+      rect:
+        serializedVersion: 2
+        x: 1246
+        y: 751
+        width: 21
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e8c2feddded8ed10800000000000000
+      internalID: 2155217466206374116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Brass Plakal\u0131 Kuzgun Tu\u0308yu\u0308 Sand\u0131g\u0306\u0131_4"
+      rect:
+        serializedVersion: 2
+        x: 1262
+        y: 774
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c236eaa50f540350800000000000000
+      internalID: 5982010683001549504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Brass Plakal\u0131 Kuzgun Tu\u0308yu\u0308 Sand\u0131g\u0306\u0131_5"
+      rect:
+        serializedVersion: 2
+        x: 1232
+        y: 733
+        width: 29
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd2d0fd9771a6b2c0800000000000000
+      internalID: -4416164849467206945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Brass Plakal\u0131 Kuzgun Tu\u0308yu\u0308 Sand\u0131g\u0306\u0131_6"
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 695
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f8a3299b8fc29400800000000000000
+      internalID: 329553921228122359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Brass Plakal\u0131 Kuzgun Tu\u0308yu\u0308 Sand\u0131g\u0306\u0131_7"
+      rect:
+        serializedVersion: 2
+        x: 238
+        y: 679
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77c2f45c63f9ed7d0800000000000000
+      internalID: -2891698853137929097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Brass Plakal\u0131 Kuzgun Tu\u0308yu\u0308 Sand\u0131g\u0306\u0131_8"
+      rect:
+        serializedVersion: 2
+        x: 1326
+        y: 661
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c42cb0da60db8dc60800000000000000
+      internalID: 7843226587436401228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Brass Plakal\u0131 Kuzgun Tu\u0308yu\u0308 Sand\u0131g\u0306\u0131_9"
+      rect:
+        serializedVersion: 2
+        x: 1240
+        y: 569
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f7a37fe820e30860800000000000000
+      internalID: 7495080671295285233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Brass Plakal\u0131 Kuzgun Tu\u0308yu\u0308 Sand\u0131g\u0306\u0131_10"
+      rect:
+        serializedVersion: 2
+        x: 1268
+        y: 567
+        width: 27
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5755ccab9c543cce0800000000000000
+      internalID: -1386187527575284363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Brass Plakal\u0131 Kuzgun Tu\u0308yu\u0308 Sand\u0131g\u0306\u0131_11"
+      rect:
+        serializedVersion: 2
+        x: 1248
+        y: 551
+        width: 17
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba9c79262ccf93380800000000000000
+      internalID: -8990877269260514901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Brass Plakal\u0131 Kuzgun Tu\u0308yu\u0308 Sand\u0131g\u0306\u0131_12"
+      rect:
+        serializedVersion: 2
+        x: 174
+        y: 535
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad450ba7a054bc150800000000000000
+      internalID: 5893880448654791898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Brass Plakal\u0131 Kuzgun Tu\u0308yu\u0308 Sand\u0131g\u0306\u0131_13"
+      rect:
+        serializedVersion: 2
+        x: 1328
+        y: 469
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd2c7f923e1d50480800000000000000
+      internalID: -8933503512227626275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Brass Plakal\u0131 Kuzgun Tu\u0308yu\u0308 Sand\u0131g\u0306\u0131_14"
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 399
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aca28a8798dc8f0a0800000000000000
+      internalID: -6847497243098338614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Brass Plakal\u0131 Kuzgun Tu\u0308yu\u0308 Sand\u0131g\u0306\u0131_15"
+      rect:
+        serializedVersion: 2
+        x: 1342
+        y: 382
+        width: 9
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7c22f0d246d96e50800000000000000
+      internalID: 6803204294581562490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Brass Plakal\u0131 Kuzgun Tu\u0308yu\u0308 Sand\u0131g\u0306\u0131_16"
+      rect:
+        serializedVersion: 2
+        x: 1326
+        y: 379
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44caca7078a7911d0800000000000000
+      internalID: -3379535324996916156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Brass Plakal\u0131 Kuzgun Tu\u0308yu\u0308 Sand\u0131g\u0306\u0131_17"
+      rect:
+        serializedVersion: 2
+        x: 1338
+        y: 358
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dba672cc8d9564210800000000000000
+      internalID: 1316838728725392061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Brass Plakal\u0131 Kuzgun Tu\u0308yu\u0308 Sand\u0131g\u0306\u0131_18"
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 319
+        width: 21
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81d15536d1978efd0800000000000000
+      internalID: -2312465241527214824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Brass Plakal\u0131 Kuzgun Tu\u0308yu\u0308 Sand\u0131g\u0306\u0131_19"
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 279
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73901d2c1bb9ab030800000000000000
+      internalID: 3511290047268718903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Brass Plakal\u0131 Kuzgun Tu\u0308yu\u0308 Sand\u0131g\u0306\u0131_20"
+      rect:
+        serializedVersion: 2
+        x: 1276
+        y: 125
+        width: 48
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: febf510e7357b06e0800000000000000
+      internalID: -1870272337399120913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Brass Plakal\u0131 Kuzgun Tu\u0308yu\u0308 Sand\u0131g\u0306\u0131_21"
+      rect:
+        serializedVersion: 2
+        x: 1455
+        y: 181
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6295c254a714f0750800000000000000
+      internalID: 6273304799352740134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Brass Plakal\u0131 Kuzgun Tu\u0308yu\u0308 Sand\u0131g\u0306\u0131_22"
+      rect:
+        serializedVersion: 2
+        x: 1239
+        y: 93
+        width: 46
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38e6673d4724739b0800000000000000
+      internalID: -5100534983442403709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Brass Plakal\u0131 Kuzgun Tu\u0308yu\u0308 Sand\u0131g\u0306\u0131_23"
+      rect:
+        serializedVersion: 2
+        x: 1256
+        y: 117
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb03acac2fa3416c0800000000000000
+      internalID: -4173646140206862146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Brass Plakal\u0131 Kuzgun Tu\u0308yu\u0308 Sand\u0131g\u0306\u0131_24"
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 31
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc9b162d2a3af35c0800000000000000
+      internalID: -4233485204995327539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Brass Plakal\u0131 Kuzgun Tu\u0308yu\u0308 Sand\u0131g\u0306\u0131_25"
+      rect:
+        serializedVersion: 2
+        x: 382
+        y: 37
+        width: 51
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29d09ea5c0c00a560800000000000000
+      internalID: 7322866241308790162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Brass Plakal\u0131 Kuzgun Tu\u0308yu\u0308 Sand\u0131g\u0306\u0131_26"
+      rect:
+        serializedVersion: 2
+        x: 484
+        y: 31
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72a8a786560144020800000000000000
+      internalID: 2325001335360621095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Brass Plakal\u0131 Kuzgun Tu\u0308yu\u0308 Sand\u0131g\u0306\u0131_27"
+      rect:
+        serializedVersion: 2
+        x: 520
+        y: 33
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61d0c9b4c057c1d20800000000000000
+      internalID: 3250601726723230998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Brass Plakal\u0131 Kuzgun Tu\u0308yu\u0308 Sand\u0131g\u0306\u0131_28"
+      rect:
+        serializedVersion: 2
+        x: 548
+        y: 27
+        width: 27
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58060e73ca38b8f50800000000000000
+      internalID: 6884741231061000325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Brass Plakal\u0131 Kuzgun Tu\u0308yu\u0308 Sand\u0131g\u0306\u0131_29"
+      rect:
+        serializedVersion: 2
+        x: 670
+        y: 18
+        width: 59
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1dcb9cc9c7dfd59a0800000000000000
+      internalID: -6242554796817400623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Brass Plakal\u0131 Kuzgun Tu\u0308yu\u0308 Sand\u0131g\u0306\u0131_30"
+      rect:
+        serializedVersion: 2
+        x: 738
+        y: 38
+        width: 29
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84f8dcda0f610ef40800000000000000
+      internalID: 5755625546743385928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Brass Plakal\u0131 Kuzgun Tu\u0308yu\u0308 Sand\u0131g\u0306\u0131_31"
+      rect:
+        serializedVersion: 2
+        x: 750
+        y: 29
+        width: 65
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6160f117c9c7d7820800000000000000
+      internalID: 2917625144960550422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Brass Plakal\u0131 Kuzgun Tu\u0308yu\u0308 Sand\u0131g\u0306\u0131_32"
+      rect:
+        serializedVersion: 2
+        x: 824
+        y: 23
+        width: 7
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 344d182c7d50d4000800000000000000
+      internalID: 21679997446116419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Brass Plakal\u0131 Kuzgun Tu\u0308yu\u0308 Sand\u0131g\u0306\u0131_33"
+      rect:
+        serializedVersion: 2
+        x: 838
+        y: 33
+        width: 67
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ee80722dd5cb5d20800000000000000
+      internalID: 3268423508143673065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Brass Plakal\u0131 Kuzgun Tu\u0308yu\u0308 Sand\u0131g\u0306\u0131_34"
+      rect:
+        serializedVersion: 2
+        x: 918
+        y: 33
+        width: 17
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85ba83c72db990540800000000000000
+      internalID: 4974678591736949592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Brass Plakal\u0131 Kuzgun Tu\u0308yu\u0308 Sand\u0131g\u0306\u0131_35"
+      rect:
+        serializedVersion: 2
+        x: 974
+        y: 31
+        width: 43
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b1e26dd5b66636c0800000000000000
+      internalID: -4164027874168086087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Brass Plakal\u0131 Kuzgun Tu\u0308yu\u0308 Sand\u0131g\u0306\u0131_36"
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 31
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f4e119afa774ea90800000000000000
+      internalID: -7285566700839115528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Brass Plakal\u0131 Kuzgun Tu\u0308yu\u0308 Sand\u0131g\u0306\u0131_37"
+      rect:
+        serializedVersion: 2
+        x: 1056
+        y: 31
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94c805ad762336b40800000000000000
+      internalID: 5432240997164682313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Brass Plakal\u0131 Kuzgun Tu\u0308yu\u0308 Sand\u0131g\u0306\u0131_38"
+      rect:
+        serializedVersion: 2
+        x: 1118
+        y: 31
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91a7af8bea6c299d0800000000000000
+      internalID: -2768932367149401575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Brass Plakal\u0131 Kuzgun Tu\u0308yu\u0308 Sand\u0131g\u0306\u0131_39"
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 7
+        width: 17
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a262a2cbec2634130800000000000000
+      internalID: 3549789571357746730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Brass Plakal\u0131 Kuzgun Tu\u0308yu\u0308 Sand\u0131g\u0306\u0131_40"
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 7
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 945d25c11db57b110800000000000000
+      internalID: 1276589973064308041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Brass Plakal\u0131 Kuzgun Tu\u0308yu\u0308 Sand\u0131g\u0306\u0131_41"
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 2
+        width: 23
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e56f61defe86dff0800000000000000
+      internalID: -11664723935271447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Brass Plakal\u0131 Kuzgun Tu\u0308yu\u0308 Sand\u0131g\u0306\u0131_42"
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 15
+        width: 17
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 794138ba642b76050800000000000000
+      internalID: 5793795462230381719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Brass Plakal\u0131 Kuzgun Tu\u0308yu\u0308 Sand\u0131g\u0306\u0131_43"
+      rect:
+        serializedVersion: 2
+        x: 636
+        y: 0
+        width: 157
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e04157ffd1e174c00800000000000000
+      internalID: 884708965990339598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Brass Plakal\u0131 Kuzgun Tu\u0308yu\u0308 Sand\u0131g\u0306\u0131_44"
+      rect:
+        serializedVersion: 2
+        x: 878
+        y: 0
+        width: 89
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa5cad238adf88f00800000000000000
+      internalID: 1119423406251099562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Brass Plakal\u0131 Kuzgun Tu\u0308yu\u0308 Sand\u0131g\u0306\u0131_45"
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 7
+        width: 11
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca937c286db849080800000000000000
+      internalID: -9181559986868242004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Brass Plakal\u0131 Kuzgun Tu\u0308yu\u0308 Sand\u0131g\u0306\u0131_46"
+      rect:
+        serializedVersion: 2
+        x: 1127
+        y: 15
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6449d8fdc534fa0c0800000000000000
+      internalID: -4562353831336373178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Brass Plakal\u0131 Kuzgun Tu\u0308yu\u0308 Sand\u0131g\u0306\u0131_47"
+      rect:
+        serializedVersion: 2
+        x: 1196
+        y: 0
+        width: 44
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9264eebb03851280800000000000000
+      internalID: -9073201787797478754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      "Brass Plakal\u0131 Kuzgun Tu\u0308yu\u0308 Sand\u0131g\u0306\u0131_0": -7041369685150834843
+      "Brass Plakal\u0131 Kuzgun Tu\u0308yu\u0308 Sand\u0131g\u0306\u0131_1": -5315784904458864299
+      "Brass Plakal\u0131 Kuzgun Tu\u0308yu\u0308 Sand\u0131g\u0306\u0131_10": -1386187527575284363
+      "Brass Plakal\u0131 Kuzgun Tu\u0308yu\u0308 Sand\u0131g\u0306\u0131_11": -8990877269260514901
+      "Brass Plakal\u0131 Kuzgun Tu\u0308yu\u0308 Sand\u0131g\u0306\u0131_12": 5893880448654791898
+      "Brass Plakal\u0131 Kuzgun Tu\u0308yu\u0308 Sand\u0131g\u0306\u0131_13": -8933503512227626275
+      "Brass Plakal\u0131 Kuzgun Tu\u0308yu\u0308 Sand\u0131g\u0306\u0131_14": -6847497243098338614
+      "Brass Plakal\u0131 Kuzgun Tu\u0308yu\u0308 Sand\u0131g\u0306\u0131_15": 6803204294581562490
+      "Brass Plakal\u0131 Kuzgun Tu\u0308yu\u0308 Sand\u0131g\u0306\u0131_16": -3379535324996916156
+      "Brass Plakal\u0131 Kuzgun Tu\u0308yu\u0308 Sand\u0131g\u0306\u0131_17": 1316838728725392061
+      "Brass Plakal\u0131 Kuzgun Tu\u0308yu\u0308 Sand\u0131g\u0306\u0131_18": -2312465241527214824
+      "Brass Plakal\u0131 Kuzgun Tu\u0308yu\u0308 Sand\u0131g\u0306\u0131_19": 3511290047268718903
+      "Brass Plakal\u0131 Kuzgun Tu\u0308yu\u0308 Sand\u0131g\u0306\u0131_2": 8635503273522838718
+      "Brass Plakal\u0131 Kuzgun Tu\u0308yu\u0308 Sand\u0131g\u0306\u0131_20": -1870272337399120913
+      "Brass Plakal\u0131 Kuzgun Tu\u0308yu\u0308 Sand\u0131g\u0306\u0131_21": 6273304799352740134
+      "Brass Plakal\u0131 Kuzgun Tu\u0308yu\u0308 Sand\u0131g\u0306\u0131_22": -5100534983442403709
+      "Brass Plakal\u0131 Kuzgun Tu\u0308yu\u0308 Sand\u0131g\u0306\u0131_23": -4173646140206862146
+      "Brass Plakal\u0131 Kuzgun Tu\u0308yu\u0308 Sand\u0131g\u0306\u0131_24": -4233485204995327539
+      "Brass Plakal\u0131 Kuzgun Tu\u0308yu\u0308 Sand\u0131g\u0306\u0131_25": 7322866241308790162
+      "Brass Plakal\u0131 Kuzgun Tu\u0308yu\u0308 Sand\u0131g\u0306\u0131_26": 2325001335360621095
+      "Brass Plakal\u0131 Kuzgun Tu\u0308yu\u0308 Sand\u0131g\u0306\u0131_27": 3250601726723230998
+      "Brass Plakal\u0131 Kuzgun Tu\u0308yu\u0308 Sand\u0131g\u0306\u0131_28": 6884741231061000325
+      "Brass Plakal\u0131 Kuzgun Tu\u0308yu\u0308 Sand\u0131g\u0306\u0131_29": -6242554796817400623
+      "Brass Plakal\u0131 Kuzgun Tu\u0308yu\u0308 Sand\u0131g\u0306\u0131_3": 2155217466206374116
+      "Brass Plakal\u0131 Kuzgun Tu\u0308yu\u0308 Sand\u0131g\u0306\u0131_30": 5755625546743385928
+      "Brass Plakal\u0131 Kuzgun Tu\u0308yu\u0308 Sand\u0131g\u0306\u0131_31": 2917625144960550422
+      "Brass Plakal\u0131 Kuzgun Tu\u0308yu\u0308 Sand\u0131g\u0306\u0131_32": 21679997446116419
+      "Brass Plakal\u0131 Kuzgun Tu\u0308yu\u0308 Sand\u0131g\u0306\u0131_33": 3268423508143673065
+      "Brass Plakal\u0131 Kuzgun Tu\u0308yu\u0308 Sand\u0131g\u0306\u0131_34": 4974678591736949592
+      "Brass Plakal\u0131 Kuzgun Tu\u0308yu\u0308 Sand\u0131g\u0306\u0131_35": -4164027874168086087
+      "Brass Plakal\u0131 Kuzgun Tu\u0308yu\u0308 Sand\u0131g\u0306\u0131_36": -7285566700839115528
+      "Brass Plakal\u0131 Kuzgun Tu\u0308yu\u0308 Sand\u0131g\u0306\u0131_37": 5432240997164682313
+      "Brass Plakal\u0131 Kuzgun Tu\u0308yu\u0308 Sand\u0131g\u0306\u0131_38": -2768932367149401575
+      "Brass Plakal\u0131 Kuzgun Tu\u0308yu\u0308 Sand\u0131g\u0306\u0131_39": 3549789571357746730
+      "Brass Plakal\u0131 Kuzgun Tu\u0308yu\u0308 Sand\u0131g\u0306\u0131_4": 5982010683001549504
+      "Brass Plakal\u0131 Kuzgun Tu\u0308yu\u0308 Sand\u0131g\u0306\u0131_40": 1276589973064308041
+      "Brass Plakal\u0131 Kuzgun Tu\u0308yu\u0308 Sand\u0131g\u0306\u0131_41": -11664723935271447
+      "Brass Plakal\u0131 Kuzgun Tu\u0308yu\u0308 Sand\u0131g\u0306\u0131_42": 5793795462230381719
+      "Brass Plakal\u0131 Kuzgun Tu\u0308yu\u0308 Sand\u0131g\u0306\u0131_43": 884708965990339598
+      "Brass Plakal\u0131 Kuzgun Tu\u0308yu\u0308 Sand\u0131g\u0306\u0131_44": 1119423406251099562
+      "Brass Plakal\u0131 Kuzgun Tu\u0308yu\u0308 Sand\u0131g\u0306\u0131_45": -9181559986868242004
+      "Brass Plakal\u0131 Kuzgun Tu\u0308yu\u0308 Sand\u0131g\u0306\u0131_46": -4562353831336373178
+      "Brass Plakal\u0131 Kuzgun Tu\u0308yu\u0308 Sand\u0131g\u0306\u0131_47": -9073201787797478754
+      "Brass Plakal\u0131 Kuzgun Tu\u0308yu\u0308 Sand\u0131g\u0306\u0131_5": -4416164849467206945
+      "Brass Plakal\u0131 Kuzgun Tu\u0308yu\u0308 Sand\u0131g\u0306\u0131_6": 329553921228122359
+      "Brass Plakal\u0131 Kuzgun Tu\u0308yu\u0308 Sand\u0131g\u0306\u0131_7": -2891698853137929097
+      "Brass Plakal\u0131 Kuzgun Tu\u0308yu\u0308 Sand\u0131g\u0306\u0131_8": 7843226587436401228
+      "Brass Plakal\u0131 Kuzgun Tu\u0308yu\u0308 Sand\u0131g\u0306\u0131_9": 7495080671295285233
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

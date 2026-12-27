@@ -1,0 +1,1900 @@
+fileFormatVersion: 2
+guid: 18b9adae1d8db4a23b8fa8de8542670c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8315148690309949436
+    second: "Su\u0308slemeli Kasede Pembe Kaya Tuzu_0"
+  - first:
+      213: -194830875896983773
+    second: "Su\u0308slemeli Kasede Pembe Kaya Tuzu_1"
+  - first:
+      213: 175463998067251795
+    second: "Su\u0308slemeli Kasede Pembe Kaya Tuzu_2"
+  - first:
+      213: 2360915771863666717
+    second: "Su\u0308slemeli Kasede Pembe Kaya Tuzu_3"
+  - first:
+      213: -3035034237938534864
+    second: "Su\u0308slemeli Kasede Pembe Kaya Tuzu_4"
+  - first:
+      213: -1625539451014440541
+    second: "Su\u0308slemeli Kasede Pembe Kaya Tuzu_5"
+  - first:
+      213: -1179615052110097506
+    second: "Su\u0308slemeli Kasede Pembe Kaya Tuzu_6"
+  - first:
+      213: 4284256077238531425
+    second: "Su\u0308slemeli Kasede Pembe Kaya Tuzu_7"
+  - first:
+      213: -5254496217379646650
+    second: "Su\u0308slemeli Kasede Pembe Kaya Tuzu_8"
+  - first:
+      213: -1737554759374927088
+    second: "Su\u0308slemeli Kasede Pembe Kaya Tuzu_9"
+  - first:
+      213: -274731647563707572
+    second: "Su\u0308slemeli Kasede Pembe Kaya Tuzu_10"
+  - first:
+      213: -4528773439749970123
+    second: "Su\u0308slemeli Kasede Pembe Kaya Tuzu_11"
+  - first:
+      213: 5506220804738902577
+    second: "Su\u0308slemeli Kasede Pembe Kaya Tuzu_12"
+  - first:
+      213: 8211480687741683319
+    second: "Su\u0308slemeli Kasede Pembe Kaya Tuzu_13"
+  - first:
+      213: 6273083227338998472
+    second: "Su\u0308slemeli Kasede Pembe Kaya Tuzu_14"
+  - first:
+      213: -307767930967571900
+    second: "Su\u0308slemeli Kasede Pembe Kaya Tuzu_15"
+  - first:
+      213: 604078208592419721
+    second: "Su\u0308slemeli Kasede Pembe Kaya Tuzu_16"
+  - first:
+      213: -2638729281781636407
+    second: "Su\u0308slemeli Kasede Pembe Kaya Tuzu_17"
+  - first:
+      213: 5045925346497417585
+    second: "Su\u0308slemeli Kasede Pembe Kaya Tuzu_18"
+  - first:
+      213: 5113701274714954804
+    second: "Su\u0308slemeli Kasede Pembe Kaya Tuzu_19"
+  - first:
+      213: 2387757653902862568
+    second: "Su\u0308slemeli Kasede Pembe Kaya Tuzu_20"
+  - first:
+      213: -1707050222900070138
+    second: "Su\u0308slemeli Kasede Pembe Kaya Tuzu_21"
+  - first:
+      213: -1340754266489955722
+    second: "Su\u0308slemeli Kasede Pembe Kaya Tuzu_22"
+  - first:
+      213: 1388373818253514576
+    second: "Su\u0308slemeli Kasede Pembe Kaya Tuzu_23"
+  - first:
+      213: -7049629243272335528
+    second: "Su\u0308slemeli Kasede Pembe Kaya Tuzu_24"
+  - first:
+      213: -9147319273131138986
+    second: "Su\u0308slemeli Kasede Pembe Kaya Tuzu_25"
+  - first:
+      213: -5703732156687993353
+    second: "Su\u0308slemeli Kasede Pembe Kaya Tuzu_26"
+  - first:
+      213: -2424004183888924026
+    second: "Su\u0308slemeli Kasede Pembe Kaya Tuzu_27"
+  - first:
+      213: -4665126092400373696
+    second: "Su\u0308slemeli Kasede Pembe Kaya Tuzu_28"
+  - first:
+      213: -5037874156578457329
+    second: "Su\u0308slemeli Kasede Pembe Kaya Tuzu_29"
+  - first:
+      213: 5405896236629502209
+    second: "Su\u0308slemeli Kasede Pembe Kaya Tuzu_30"
+  - first:
+      213: -5768776795972244057
+    second: "Su\u0308slemeli Kasede Pembe Kaya Tuzu_31"
+  - first:
+      213: -3508942540696858232
+    second: "Su\u0308slemeli Kasede Pembe Kaya Tuzu_32"
+  - first:
+      213: 4306157591567786009
+    second: "Su\u0308slemeli Kasede Pembe Kaya Tuzu_33"
+  - first:
+      213: 5795902706087363138
+    second: "Su\u0308slemeli Kasede Pembe Kaya Tuzu_34"
+  - first:
+      213: 7158227129359627359
+    second: "Su\u0308slemeli Kasede Pembe Kaya Tuzu_35"
+  - first:
+      213: -8395565870836323834
+    second: "Su\u0308slemeli Kasede Pembe Kaya Tuzu_36"
+  - first:
+      213: -6092554024856282272
+    second: "Su\u0308slemeli Kasede Pembe Kaya Tuzu_37"
+  - first:
+      213: -2384104717608797432
+    second: "Su\u0308slemeli Kasede Pembe Kaya Tuzu_38"
+  - first:
+      213: 2332522215595872408
+    second: "Su\u0308slemeli Kasede Pembe Kaya Tuzu_39"
+  - first:
+      213: 5605268961415236233
+    second: "Su\u0308slemeli Kasede Pembe Kaya Tuzu_40"
+  - first:
+      213: -8887313218566528622
+    second: "Su\u0308slemeli Kasede Pembe Kaya Tuzu_41"
+  - first:
+      213: -6670017264984435143
+    second: "Su\u0308slemeli Kasede Pembe Kaya Tuzu_42"
+  - first:
+      213: -189296021709535953
+    second: "Su\u0308slemeli Kasede Pembe Kaya Tuzu_43"
+  - first:
+      213: -5566260742653152925
+    second: "Su\u0308slemeli Kasede Pembe Kaya Tuzu_44"
+  - first:
+      213: -4609465270334230166
+    second: "Su\u0308slemeli Kasede Pembe Kaya Tuzu_45"
+  - first:
+      213: 3906510150750372713
+    second: "Su\u0308slemeli Kasede Pembe Kaya Tuzu_46"
+  - first:
+      213: 3877167874024884410
+    second: "Su\u0308slemeli Kasede Pembe Kaya Tuzu_47"
+  - first:
+      213: -6605314006922940061
+    second: "Su\u0308slemeli Kasede Pembe Kaya Tuzu_48"
+  - first:
+      213: 1683050690153039514
+    second: "Su\u0308slemeli Kasede Pembe Kaya Tuzu_49"
+  - first:
+      213: 2576798732694791563
+    second: "Su\u0308slemeli Kasede Pembe Kaya Tuzu_50"
+  - first:
+      213: 297666062150914703
+    second: "Su\u0308slemeli Kasede Pembe Kaya Tuzu_51"
+  - first:
+      213: 4888666912381821825
+    second: "Su\u0308slemeli Kasede Pembe Kaya Tuzu_52"
+  - first:
+      213: -4298648052603644385
+    second: "Su\u0308slemeli Kasede Pembe Kaya Tuzu_53"
+  - first:
+      213: -5983420362877604573
+    second: "Su\u0308slemeli Kasede Pembe Kaya Tuzu_54"
+  - first:
+      213: -7692620557984271873
+    second: "Su\u0308slemeli Kasede Pembe Kaya Tuzu_55"
+  - first:
+      213: 6288026650136673461
+    second: "Su\u0308slemeli Kasede Pembe Kaya Tuzu_56"
+  - first:
+      213: -4605631649072636414
+    second: "Su\u0308slemeli Kasede Pembe Kaya Tuzu_57"
+  - first:
+      213: 1690763509984366638
+    second: "Su\u0308slemeli Kasede Pembe Kaya Tuzu_58"
+  - first:
+      213: -4358704331251597143
+    second: "Su\u0308slemeli Kasede Pembe Kaya Tuzu_59"
+  - first:
+      213: -6959706980193378005
+    second: "Su\u0308slemeli Kasede Pembe Kaya Tuzu_60"
+  - first:
+      213: -4646937482148572032
+    second: "Su\u0308slemeli Kasede Pembe Kaya Tuzu_61"
+  - first:
+      213: -2610661248989629996
+    second: "Su\u0308slemeli Kasede Pembe Kaya Tuzu_62"
+  - first:
+      213: -8631451355110197348
+    second: "Su\u0308slemeli Kasede Pembe Kaya Tuzu_63"
+  - first:
+      213: -3191344353963766491
+    second: "Su\u0308slemeli Kasede Pembe Kaya Tuzu_64"
+  - first:
+      213: -796103417384002675
+    second: "Su\u0308slemeli Kasede Pembe Kaya Tuzu_65"
+  - first:
+      213: -6776420389909751124
+    second: "Su\u0308slemeli Kasede Pembe Kaya Tuzu_66"
+  - first:
+      213: 736345257163636854
+    second: "Su\u0308slemeli Kasede Pembe Kaya Tuzu_67"
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "Su\u0308slemeli Kasede Pembe Kaya Tuzu_0"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1403
+        height: 1024
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf7aa74ada7556370800000000000000
+      internalID: 8315148690309949436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Su\u0308slemeli Kasede Pembe Kaya Tuzu_1"
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 1019
+        width: 9
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32fc1e2c952db4df0800000000000000
+      internalID: -194830875896983773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Su\u0308slemeli Kasede Pembe Kaya Tuzu_2"
+      rect:
+        serializedVersion: 2
+        x: 804
+        y: 989
+        width: 53
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35a1bab939f5f6200800000000000000
+      internalID: 175463998067251795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Su\u0308slemeli Kasede Pembe Kaya Tuzu_3"
+      rect:
+        serializedVersion: 2
+        x: 622
+        y: 956
+        width: 21
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d101d86c268a3c020800000000000000
+      internalID: 2360915771863666717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Su\u0308slemeli Kasede Pembe Kaya Tuzu_4"
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 942
+        width: 31
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 036768ed07461e5d0800000000000000
+      internalID: -3035034237938534864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Su\u0308slemeli Kasede Pembe Kaya Tuzu_5"
+      rect:
+        serializedVersion: 2
+        x: 782
+        y: 975
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a996e55b7ce079e0800000000000000
+      internalID: -1625539451014440541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Su\u0308slemeli Kasede Pembe Kaya Tuzu_6"
+      rect:
+        serializedVersion: 2
+        x: 830
+        y: 975
+        width: 17
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9316472c5a21afe0800000000000000
+      internalID: -1179615052110097506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Su\u0308slemeli Kasede Pembe Kaya Tuzu_7"
+      rect:
+        serializedVersion: 2
+        x: 862
+        y: 942
+        width: 33
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1657c9a043cb47b30800000000000000
+      internalID: 4284256077238531425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Su\u0308slemeli Kasede Pembe Kaya Tuzu_8"
+      rect:
+        serializedVersion: 2
+        x: 1166
+        y: 966
+        width: 17
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 643d371a7874417b0800000000000000
+      internalID: -5254496217379646650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Su\u0308slemeli Kasede Pembe Kaya Tuzu_9"
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 849
+        width: 171
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01b0badf627f2e7e0800000000000000
+      internalID: -1737554759374927088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Su\u0308slemeli Kasede Pembe Kaya Tuzu_10"
+      rect:
+        serializedVersion: 2
+        x: 1328
+        y: 903
+        width: 7
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4b486aa505ff2cf0800000000000000
+      internalID: -274731647563707572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Su\u0308slemeli Kasede Pembe Kaya Tuzu_11"
+      rect:
+        serializedVersion: 2
+        x: 1348
+        y: 773
+        width: 69
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 537aa7f0d809621c0800000000000000
+      internalID: -4528773439749970123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Su\u0308slemeli Kasede Pembe Kaya Tuzu_12"
+      rect:
+        serializedVersion: 2
+        x: 1376
+        y: 671
+        width: 133
+        height: 155
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13ae35116a60a6c40800000000000000
+      internalID: 5506220804738902577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Su\u0308slemeli Kasede Pembe Kaya Tuzu_13"
+      rect:
+        serializedVersion: 2
+        x: 1390
+        y: 775
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 776c2d0ed2a05f170800000000000000
+      internalID: 8211480687741683319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Su\u0308slemeli Kasede Pembe Kaya Tuzu_14"
+      rect:
+        serializedVersion: 2
+        x: 1454
+        y: 806
+        width: 25
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c2800485f77e0750800000000000000
+      internalID: 6273083227338998472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Su\u0308slemeli Kasede Pembe Kaya Tuzu_15"
+      rect:
+        serializedVersion: 2
+        x: 1390
+        y: 743
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 442cb6982b69abbf0800000000000000
+      internalID: -307767930967571900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Su\u0308slemeli Kasede Pembe Kaya Tuzu_16"
+      rect:
+        serializedVersion: 2
+        x: 1312
+        y: 693
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98b94bf1eed126800800000000000000
+      internalID: 604078208592419721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Su\u0308slemeli Kasede Pembe Kaya Tuzu_17"
+      rect:
+        serializedVersion: 2
+        x: 1348
+        y: 695
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c2ebf4e2b9516bd0800000000000000
+      internalID: -2638729281781636407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Su\u0308slemeli Kasede Pembe Kaya Tuzu_18"
+      rect:
+        serializedVersion: 2
+        x: 1366
+        y: 615
+        width: 29
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1715e114e5ab60640800000000000000
+      internalID: 5045925346497417585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Su\u0308slemeli Kasede Pembe Kaya Tuzu_19"
+      rect:
+        serializedVersion: 2
+        x: 1398
+        y: 575
+        width: 43
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43cd8de373487f640800000000000000
+      internalID: 5113701274714954804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Su\u0308slemeli Kasede Pembe Kaya Tuzu_20"
+      rect:
+        serializedVersion: 2
+        x: 1470
+        y: 583
+        width: 47
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e8a9927fe4032120800000000000000
+      internalID: 2387757653902862568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Su\u0308slemeli Kasede Pembe Kaya Tuzu_21"
+      rect:
+        serializedVersion: 2
+        x: 1302
+        y: 525
+        width: 29
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6093a4addd65f48e0800000000000000
+      internalID: -1707050222900070138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Su\u0308slemeli Kasede Pembe Kaya Tuzu_22"
+      rect:
+        serializedVersion: 2
+        x: 1358
+        y: 262
+        width: 149
+        height: 273
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67ad6c6291fa46de0800000000000000
+      internalID: -1340754266489955722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Su\u0308slemeli Kasede Pembe Kaya Tuzu_23"
+      rect:
+        serializedVersion: 2
+        x: 1472
+        y: 496
+        width: 35
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 057147cb1ae744310800000000000000
+      internalID: 1388373818253514576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Su\u0308slemeli Kasede Pembe Kaya Tuzu_24"
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 423
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85feb84cd8faa2e90800000000000000
+      internalID: -7049629243272335528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Su\u0308slemeli Kasede Pembe Kaya Tuzu_25"
+      rect:
+        serializedVersion: 2
+        x: 1374
+        y: 433
+        width: 33
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6502fede5913e0180800000000000000
+      internalID: -9147319273131138986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Su\u0308slemeli Kasede Pembe Kaya Tuzu_26"
+      rect:
+        serializedVersion: 2
+        x: 1432
+        y: 431
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f5b3aab2d548d0b0800000000000000
+      internalID: -5703732156687993353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Su\u0308slemeli Kasede Pembe Kaya Tuzu_27"
+      rect:
+        serializedVersion: 2
+        x: 1362
+        y: 383
+        width: 17
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6827d35a9053c5ed0800000000000000
+      internalID: -2424004183888924026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Su\u0308slemeli Kasede Pembe Kaya Tuzu_28"
+      rect:
+        serializedVersion: 2
+        x: 1376
+        y: 343
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 040d11e2984224fb0800000000000000
+      internalID: -4665126092400373696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Su\u0308slemeli Kasede Pembe Kaya Tuzu_29"
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 323
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f09350a7520e51ab0800000000000000
+      internalID: -5037874156578457329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Su\u0308slemeli Kasede Pembe Kaya Tuzu_30"
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 317
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1092cec4cf9950b40800000000000000
+      internalID: 5405896236629502209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Su\u0308slemeli Kasede Pembe Kaya Tuzu_31"
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 327
+        width: 6
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7adee8f711031ffa0800000000000000
+      internalID: -5768776795972244057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Su\u0308slemeli Kasede Pembe Kaya Tuzu_32"
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 311
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 881d184b95bbd4fc0800000000000000
+      internalID: -3508942540696858232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Su\u0308slemeli Kasede Pembe Kaya Tuzu_33"
+      rect:
+        serializedVersion: 2
+        x: 1320
+        y: 263
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 910ef38b38b82cb30800000000000000
+      internalID: 4306157591567786009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Su\u0308slemeli Kasede Pembe Kaya Tuzu_34"
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 150
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 242001d9dce2f6050800000000000000
+      internalID: 5795902706087363138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Su\u0308slemeli Kasede Pembe Kaya Tuzu_35"
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 216
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f547b03f5a1275360800000000000000
+      internalID: 7158227129359627359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Su\u0308slemeli Kasede Pembe Kaya Tuzu_36"
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 221
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60a68647255fc7b80800000000000000
+      internalID: -8395565870836323834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Su\u0308slemeli Kasede Pembe Kaya Tuzu_37"
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 45
+        width: 9
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06b9095e466e27ba0800000000000000
+      internalID: -6092554024856282272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Su\u0308slemeli Kasede Pembe Kaya Tuzu_38"
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 15
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80b389f0465f9eed0800000000000000
+      internalID: -2384104717608797432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Su\u0308slemeli Kasede Pembe Kaya Tuzu_39"
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 70
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8909c4bc898ce5020800000000000000
+      internalID: 2332522215595872408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Su\u0308slemeli Kasede Pembe Kaya Tuzu_40"
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 167
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98a8da32c6ae9cd40800000000000000
+      internalID: 5605268961415236233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Su\u0308slemeli Kasede Pembe Kaya Tuzu_41"
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 134
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29165b7f6bbe9a480800000000000000
+      internalID: -8887313218566528622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Su\u0308slemeli Kasede Pembe Kaya Tuzu_42"
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 41
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93651e203a65f63a0800000000000000
+      internalID: -6670017264984435143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Su\u0308slemeli Kasede Pembe Kaya Tuzu_43"
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 31
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f25cb9c654c7f5df0800000000000000
+      internalID: -189296021709535953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Su\u0308slemeli Kasede Pembe Kaya Tuzu_44"
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 54
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 361f4fa885ba0c2b0800000000000000
+      internalID: -5566260742653152925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Su\u0308slemeli Kasede Pembe Kaya Tuzu_45"
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 35
+        width: 19
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a617a3532c3e700c0800000000000000
+      internalID: -4609465270334230166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Su\u0308slemeli Kasede Pembe Kaya Tuzu_46"
+      rect:
+        serializedVersion: 2
+        x: 558
+        y: 39
+        width: 24
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9630fe6d846b63630800000000000000
+      internalID: 3906510150750372713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Su\u0308slemeli Kasede Pembe Kaya Tuzu_47"
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 15
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab84fc9a3a77ec530800000000000000
+      internalID: 3877167874024884410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Su\u0308slemeli Kasede Pembe Kaya Tuzu_48"
+      rect:
+        serializedVersion: 2
+        x: 596
+        y: 18
+        width: 27
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 361327b38e53554a0800000000000000
+      internalID: -6605314006922940061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Su\u0308slemeli Kasede Pembe Kaya Tuzu_49"
+      rect:
+        serializedVersion: 2
+        x: 630
+        y: 55
+        width: 17
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a964c8d7fa56b5710800000000000000
+      internalID: 1683050690153039514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Su\u0308slemeli Kasede Pembe Kaya Tuzu_50"
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 39
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8523ff7bc0a2c320800000000000000
+      internalID: 2576798732694791563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Su\u0308slemeli Kasede Pembe Kaya Tuzu_51"
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 34
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f82d138d4b5812400800000000000000
+      internalID: 297666062150914703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Su\u0308slemeli Kasede Pembe Kaya Tuzu_52"
+      rect:
+        serializedVersion: 2
+        x: 682
+        y: 33
+        width: 31
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18369b1d7a808d340800000000000000
+      internalID: 4888666912381821825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Su\u0308slemeli Kasede Pembe Kaya Tuzu_53"
+      rect:
+        serializedVersion: 2
+        x: 708
+        y: 45
+        width: 43
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1692221f522854c0800000000000000
+      internalID: -4298648052603644385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Su\u0308slemeli Kasede Pembe Kaya Tuzu_54"
+      rect:
+        serializedVersion: 2
+        x: 716
+        y: 23
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32d67d8a1ee96fca0800000000000000
+      internalID: -5983420362877604573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Su\u0308slemeli Kasede Pembe Kaya Tuzu_55"
+      rect:
+        serializedVersion: 2
+        x: 734
+        y: 20
+        width: 21
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff1fa791c525e3590800000000000000
+      internalID: -7692620557984271873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Su\u0308slemeli Kasede Pembe Kaya Tuzu_56"
+      rect:
+        serializedVersion: 2
+        x: 760
+        y: 15
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bcf5934cee834750800000000000000
+      internalID: 6288026650136673461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Su\u0308slemeli Kasede Pembe Kaya Tuzu_57"
+      rect:
+        serializedVersion: 2
+        x: 826
+        y: 35
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20e9ab6ba628510c0800000000000000
+      internalID: -4605631649072636414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Su\u0308slemeli Kasede Pembe Kaya Tuzu_58"
+      rect:
+        serializedVersion: 2
+        x: 838
+        y: 31
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e209fcb447cc67710800000000000000
+      internalID: 1690763509984366638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Su\u0308slemeli Kasede Pembe Kaya Tuzu_59"
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 39
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a0cace0185c283c0800000000000000
+      internalID: -4358704331251597143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Su\u0308slemeli Kasede Pembe Kaya Tuzu_60"
+      rect:
+        serializedVersion: 2
+        x: 1134
+        y: 50
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2164c820672a6f90800000000000000
+      internalID: -6959706980193378005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Su\u0308slemeli Kasede Pembe Kaya Tuzu_61"
+      rect:
+        serializedVersion: 2
+        x: 1192
+        y: 47
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08416130bf2c28fb0800000000000000
+      internalID: -4646937482148572032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Su\u0308slemeli Kasede Pembe Kaya Tuzu_62"
+      rect:
+        serializedVersion: 2
+        x: 1272
+        y: 47
+        width: 23
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d178190d6115cbd0800000000000000
+      internalID: -2610661248989629996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Su\u0308slemeli Kasede Pembe Kaya Tuzu_63"
+      rect:
+        serializedVersion: 2
+        x: 1310
+        y: 183
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c97b79259bce63880800000000000000
+      internalID: -8631451355110197348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Su\u0308slemeli Kasede Pembe Kaya Tuzu_64"
+      rect:
+        serializedVersion: 2
+        x: 1358
+        y: 54
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52d8a02f73116b3d0800000000000000
+      internalID: -3191344353963766491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Su\u0308slemeli Kasede Pembe Kaya Tuzu_65"
+      rect:
+        serializedVersion: 2
+        x: 1374
+        y: 41
+        width: 15
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8b1a5ae82ca3f4f0800000000000000
+      internalID: -796103417384002675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Su\u0308slemeli Kasede Pembe Kaya Tuzu_66"
+      rect:
+        serializedVersion: 2
+        x: 1383
+        y: 135
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: caa17b2fe8155f1a0800000000000000
+      internalID: -6776420389909751124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Su\u0308slemeli Kasede Pembe Kaya Tuzu_67"
+      rect:
+        serializedVersion: 2
+        x: 1408
+        y: 0
+        width: 125
+        height: 258
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 670484d2c16083a00800000000000000
+      internalID: 736345257163636854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      "Su\u0308slemeli Kasede Pembe Kaya Tuzu_0": 8315148690309949436
+      "Su\u0308slemeli Kasede Pembe Kaya Tuzu_1": -194830875896983773
+      "Su\u0308slemeli Kasede Pembe Kaya Tuzu_10": -274731647563707572
+      "Su\u0308slemeli Kasede Pembe Kaya Tuzu_11": -4528773439749970123
+      "Su\u0308slemeli Kasede Pembe Kaya Tuzu_12": 5506220804738902577
+      "Su\u0308slemeli Kasede Pembe Kaya Tuzu_13": 8211480687741683319
+      "Su\u0308slemeli Kasede Pembe Kaya Tuzu_14": 6273083227338998472
+      "Su\u0308slemeli Kasede Pembe Kaya Tuzu_15": -307767930967571900
+      "Su\u0308slemeli Kasede Pembe Kaya Tuzu_16": 604078208592419721
+      "Su\u0308slemeli Kasede Pembe Kaya Tuzu_17": -2638729281781636407
+      "Su\u0308slemeli Kasede Pembe Kaya Tuzu_18": 5045925346497417585
+      "Su\u0308slemeli Kasede Pembe Kaya Tuzu_19": 5113701274714954804
+      "Su\u0308slemeli Kasede Pembe Kaya Tuzu_2": 175463998067251795
+      "Su\u0308slemeli Kasede Pembe Kaya Tuzu_20": 2387757653902862568
+      "Su\u0308slemeli Kasede Pembe Kaya Tuzu_21": -1707050222900070138
+      "Su\u0308slemeli Kasede Pembe Kaya Tuzu_22": -1340754266489955722
+      "Su\u0308slemeli Kasede Pembe Kaya Tuzu_23": 1388373818253514576
+      "Su\u0308slemeli Kasede Pembe Kaya Tuzu_24": -7049629243272335528
+      "Su\u0308slemeli Kasede Pembe Kaya Tuzu_25": -9147319273131138986
+      "Su\u0308slemeli Kasede Pembe Kaya Tuzu_26": -5703732156687993353
+      "Su\u0308slemeli Kasede Pembe Kaya Tuzu_27": -2424004183888924026
+      "Su\u0308slemeli Kasede Pembe Kaya Tuzu_28": -4665126092400373696
+      "Su\u0308slemeli Kasede Pembe Kaya Tuzu_29": -5037874156578457329
+      "Su\u0308slemeli Kasede Pembe Kaya Tuzu_3": 2360915771863666717
+      "Su\u0308slemeli Kasede Pembe Kaya Tuzu_30": 5405896236629502209
+      "Su\u0308slemeli Kasede Pembe Kaya Tuzu_31": -5768776795972244057
+      "Su\u0308slemeli Kasede Pembe Kaya Tuzu_32": -3508942540696858232
+      "Su\u0308slemeli Kasede Pembe Kaya Tuzu_33": 4306157591567786009
+      "Su\u0308slemeli Kasede Pembe Kaya Tuzu_34": 5795902706087363138
+      "Su\u0308slemeli Kasede Pembe Kaya Tuzu_35": 7158227129359627359
+      "Su\u0308slemeli Kasede Pembe Kaya Tuzu_36": -8395565870836323834
+      "Su\u0308slemeli Kasede Pembe Kaya Tuzu_37": -6092554024856282272
+      "Su\u0308slemeli Kasede Pembe Kaya Tuzu_38": -2384104717608797432
+      "Su\u0308slemeli Kasede Pembe Kaya Tuzu_39": 2332522215595872408
+      "Su\u0308slemeli Kasede Pembe Kaya Tuzu_4": -3035034237938534864
+      "Su\u0308slemeli Kasede Pembe Kaya Tuzu_40": 5605268961415236233
+      "Su\u0308slemeli Kasede Pembe Kaya Tuzu_41": -8887313218566528622
+      "Su\u0308slemeli Kasede Pembe Kaya Tuzu_42": -6670017264984435143
+      "Su\u0308slemeli Kasede Pembe Kaya Tuzu_43": -189296021709535953
+      "Su\u0308slemeli Kasede Pembe Kaya Tuzu_44": -5566260742653152925
+      "Su\u0308slemeli Kasede Pembe Kaya Tuzu_45": -4609465270334230166
+      "Su\u0308slemeli Kasede Pembe Kaya Tuzu_46": 3906510150750372713
+      "Su\u0308slemeli Kasede Pembe Kaya Tuzu_47": 3877167874024884410
+      "Su\u0308slemeli Kasede Pembe Kaya Tuzu_48": -6605314006922940061
+      "Su\u0308slemeli Kasede Pembe Kaya Tuzu_49": 1683050690153039514
+      "Su\u0308slemeli Kasede Pembe Kaya Tuzu_5": -1625539451014440541
+      "Su\u0308slemeli Kasede Pembe Kaya Tuzu_50": 2576798732694791563
+      "Su\u0308slemeli Kasede Pembe Kaya Tuzu_51": 297666062150914703
+      "Su\u0308slemeli Kasede Pembe Kaya Tuzu_52": 4888666912381821825
+      "Su\u0308slemeli Kasede Pembe Kaya Tuzu_53": -4298648052603644385
+      "Su\u0308slemeli Kasede Pembe Kaya Tuzu_54": -5983420362877604573
+      "Su\u0308slemeli Kasede Pembe Kaya Tuzu_55": -7692620557984271873
+      "Su\u0308slemeli Kasede Pembe Kaya Tuzu_56": 6288026650136673461
+      "Su\u0308slemeli Kasede Pembe Kaya Tuzu_57": -4605631649072636414
+      "Su\u0308slemeli Kasede Pembe Kaya Tuzu_58": 1690763509984366638
+      "Su\u0308slemeli Kasede Pembe Kaya Tuzu_59": -4358704331251597143
+      "Su\u0308slemeli Kasede Pembe Kaya Tuzu_6": -1179615052110097506
+      "Su\u0308slemeli Kasede Pembe Kaya Tuzu_60": -6959706980193378005
+      "Su\u0308slemeli Kasede Pembe Kaya Tuzu_61": -4646937482148572032
+      "Su\u0308slemeli Kasede Pembe Kaya Tuzu_62": -2610661248989629996
+      "Su\u0308slemeli Kasede Pembe Kaya Tuzu_63": -8631451355110197348
+      "Su\u0308slemeli Kasede Pembe Kaya Tuzu_64": -3191344353963766491
+      "Su\u0308slemeli Kasede Pembe Kaya Tuzu_65": -796103417384002675
+      "Su\u0308slemeli Kasede Pembe Kaya Tuzu_66": -6776420389909751124
+      "Su\u0308slemeli Kasede Pembe Kaya Tuzu_67": 736345257163636854
+      "Su\u0308slemeli Kasede Pembe Kaya Tuzu_7": 4284256077238531425
+      "Su\u0308slemeli Kasede Pembe Kaya Tuzu_8": -5254496217379646650
+      "Su\u0308slemeli Kasede Pembe Kaya Tuzu_9": -1737554759374927088
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
